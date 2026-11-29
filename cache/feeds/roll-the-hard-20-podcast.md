@@ -2,9 +2,9 @@
 
 - slug: `roll-the-hard-20-podcast`
 - source: `https://www.rollthehard20podcast.com/podcast-episode?format=rss`
-- fetched_at: `2026-11-27T23:31:00+00:00`
-- checked_at: `2026-11-27T23:31:00+00:00`
-- etag: `W/"bfd8a69aaab7255d0ff0267d671ff2c7"`
+- fetched_at: `2026-11-29T07:39:00+00:00`
+- checked_at: `2026-11-29T07:39:00+00:00`
+- etag: `W/"c972aee51518b1e8def9426e80baa5c0"`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://www.rollthehard20podcast.com/podcast-episode/",
   "description": "Dungeons and Dragons weekly actual play and discussions",
   "image_url": "https://images.squarespace-cdn.com/content/v1/5acd2c8bf407b409c6386368/9d3b0539-1955-4096-946d-2fe71cf34e12/TheHardTwenty-DeltaGreen-Greens+2.jpg?format=1500w",
-  "fetched_at": "2026-11-27T23:31:00+00:00",
+  "fetched_at": "2026-11-29T07:39:00+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -25,6 +25,25 @@
     "actual-play"
   ],
   "episodes": [
+    {
+      "key": "d16f967c04d11424efb124b668216b8701137ae1",
+      "title": "DELTA GREEN: (INTERLUDE) DARK PROPHESIES: EP 2",
+      "published_at": "2026-11-29T00:36:39+00:00",
+      "link": "https://www.rollthehard20podcast.com/podcast-episode/2026/11/28/delta-green-interlude-dark-prophesies-ep-2",
+      "description": "The Agents track 2 old adversaries into the Everglades. Listen to current and archived episodes of Roll The Hard 20 Podcast on Apple Podcasts, Spotify, iHeart Radio, Amazon Podcasts, Audible, and our website! And find us on YouTube at Roll The Hard 20! Find us on Apple Podcasts! https://podcasts.apple.com/us/podcast/roll-the-hard-20-podcast/id1408365472 Subscribe to our YouTube channel at: https://www.youtube.com/channel/UCOo3xgvuyt8p_u6HqysDATw/featured?view_as=subscriber Spotify: https://open.spotify.com/show/1kJ6KnJsQFsN4z86N6UjZo?si=6s15B9YuQPGksRzwZyVKLA Pandora https://pandora.app.link/WOmEP5Rf1Cb iHeart Radio: https://www.iheart.com/podcast/256-roll-the-hard-20-podcast-31128285/ Amazon Podcasts: https://www.amazon.com/ROLL-THE-HARD-20-PODCAST/dp/B08K585JWV/ref=sr_1_1?dchild=1&keywords=Roll+the+hard+20+podcast&qid=1618152633&s=audible&sr=1-1 We’re on Audible! https://www.audible.com/pd?asin=B08K55QSGF&source_code=ASSORAP0511160006&share_location=podcast_show_detail Also on Podbean https://www.podbean.com/podcast-detail/vkker-a5316/ROLL-THE-HARD-20-PODCAST/page/6 Contact your Trusted D.M. Brian! Visit the website at: https://www.rollthehard20podcast.com/ Email us at: rollthehard20podcast@gmail.com Want to represent the podcast? Check out our awesome shirts! https://www.amazon.com/ROLL-THE-HARD-20-PODCAST/dp/B07HMMRMMN?keywords=roll+the+hard+20+podcast&qid=1537974976&sr=8-1-fkmrnull&ref=mp_s_a_1_fkmrnull_1 \"Darkling\", \"Laser Groove\" Kevin MacLeod ( incompetech.com ) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/5acd2c8bf407b409c6386368/1795912580238-B9UTKDTZWM4P7BV0P174/TheHardTwenty-DeltaGreen-Greens.jpg?format=1500w",
+      "enclosure_url": "https://static1.squarespace.com/static/5acd2c8bf407b409c6386368/t/6b0b730eca84fe02d8abd3cb/1795912500745/dp+ep+2+-+11%3A26%3A26%2C+11.48%E2%80%AFAM.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "117988963",
+      "itunes_duration": "1:01:27",
+      "speakers": [],
+      "topics": [
+        "delta",
+        "green",
+        "interlude",
+        "dark"
+      ]
+    },
     {
       "key": "0867c903bbb418526cb63214b9b40743b9553cdd",
       "title": "DELTA GREEN: (INTERLUDE) DARK PROPHESIES: EP 1",
@@ -5679,25 +5698,6 @@
         "rider",
         "storm"
       ]
-    },
-    {
-      "key": "deca01983d29463a2412024eebb4cdccd8a14231",
-      "title": "RIDERS ON THE STORM EP 35: GETTIN' SWAMPED",
-      "published_at": "2019-03-23T03:47:11+00:00",
-      "link": "https://www.rollthehard20podcast.com/podcast-episode/2019/3/22/riders-on-the-storm-ep-35-gettin-swamped",
-      "description": "Get in touch with the show! Visit the website at https://www.rollthehard20podcast.com/ Email us at Rollthehard20podcast@gmail.com Follow oursocial media footprints at https://m.facebook.com/groups/202767550592121 https://Twitter.com/RollTheHard20P1 And on Instagram @ Roll The Hard 20 Want to represent the podcast? Check out our awesome shirts at https://www.amazon.com/ROLL-THE-HARD-20-PODCAST/dp/B07HMMRMMN?keywords=roll+the+hard+20+podcast&qid=1537974976&sr=8-1-fkmrnull&ref=mp_s_a_1_fkmrnull_1 ROLL THE HARD 20 PODCAST https://play.google.com/music/listen?u=0#/ps/I6hmrdymr2wovuwdhe6oxwcll2a roll-the-hard-20-podcast https://podcasters.spotify.com/podcast/1kJ6KnJsQFsN4z86N6UjZo Music and Sound by Syrinscape. https://store.syrinscape.com/what-is-syrinscape/?att 4 The app putting sound into the hands of gamers.",
-      "image_url": "https://images.squarespace-cdn.com/content/v1/5acd2c8bf407b409c6386368/1561909120340-ESNQINNIPRYF2GN3OH47/fav1.png?format=1500w",
-      "enclosure_url": "https://static1.squarespace.com/static/5acd2c8bf407b409c6386368/t/5c95a9d7b208fc287270c478/1553312686140/Riders+on+the+Storm+EP+35++Gettin+Swamped.mp3",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "89419986",
-      "itunes_duration": "1:02:04",
-      "speakers": [],
-      "topics": [
-        "rider",
-        "storm",
-        "gettin",
-        "swamped"
-      ]
     }
   ]
 }
@@ -5706,6 +5706,7 @@
 
 ## Episodes (newest first)
 
+- 2026-11-29 — DELTA GREEN: (INTERLUDE) DARK PROPHESIES: EP 2
 - 2026-11-21 — DELTA GREEN: (INTERLUDE) DARK PROPHESIES: EP 1 — speakers: Roll Th
 - 2026-08-15 — DELTA GREEN: ENRAPTURED (EP 8: AFTER ACTION REPORT) — speakers: Trusted Handler
 - 2026-08-06 — DELTA GREEN: ENRAPTURED (EP 7: THE FINALE)
@@ -6005,4 +6006,3 @@
 - 2019-04-14 — RIDERS ON THE STORM EP 38 (PT 1): THE ARCHIVES OF VENDERGRENE
 - 2019-04-04 — RIDERS ON THE STORM EP 37: TWISTED SISTERS
 - 2019-03-29 — RIDERS ON THE STORM EP 36: WHAT THE FOG IS THAT?
-- 2019-03-23 — RIDERS ON THE STORM EP 35: GETTIN' SWAMPED
