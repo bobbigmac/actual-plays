@@ -2,10 +2,10 @@
 
 - slug: `force-majeure-a-star-wars-actual-play-podcast`
 - source: `https://feeds.libsyn.com/110142/rss`
-- fetched_at: `2026-11-19T20:45:08+00:00`
-- checked_at: `2026-11-19T20:45:08+00:00`
-- etag: `"792dee8dad5504cc2c05706bde01deec"`
-- last_modified: `Thu, 19 Nov 2026 17:27:43 GMT`
+- fetched_at: `2026-11-30T13:55:04+00:00`
+- checked_at: `2026-11-30T13:55:04+00:00`
+- etag: `"dbcbd77d57197640d0d93778a69b700b"`
+- last_modified: `Mon, 30 Nov 2026 00:36:40 GMT`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "http://forcemajeurepod.libsyn.com/website",
   "description": "A long time ago, in a galaxy far, far away, there were still stories waiting to be told... Force Majeure is an actual play Star Wars podcast, using FFG's Force and Destiny game system. We follow two groups of emergent Force sensitives, trying to survive the worse the Outer RIm and the Empire can throw at them. Find us online! linktr.ee/albertthellama",
   "image_url": "https://static.libsyn.com/p/assets/5/3/0/e/530eb7d3ea339571/Libsyn-Rebels-11032019.jpg",
-  "fetched_at": "2026-11-19T20:45:08+00:00",
+  "fetched_at": "2026-11-30T13:55:04+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -26,6 +26,24 @@
     "actual-play"
   ],
   "episodes": [
+    {
+      "key": "f1479119381366693535453e1e4ca5d66300f9aa",
+      "title": "A Shot At Redemption E22 - Three Months Later",
+      "published_at": "2026-11-30T00:30:00+00:00",
+      "link": "https://forcemajeurepod.libsyn.com/a-shot-at-redemption-e22-three-months-later",
+      "description": "Three long months have passed, with Tryk taken and the rest of our heroes frantically trying to hunt for their lost friend, and the one who took her... Cast! Adam Beltaine is your GM, and can be found on Bluesky as @maddambeltaine.bsky.social Lou plays Tryk C Rangavoon, and can be found on Bluesky at @magpiehound.bsky.social Mikey plays Jax Vorn, and can be found on Bluesky at @weaselpunk.bsky.social Tom plays Kip Kazian and can be found on Bluesky at @tcpatrick.bsky.social as well as GMing the wonderful Dice Company podcast Geoff plays Kalro Vatts, and sensibly has no social media presence Follow us on social media! All our links can now be found here: linktr.ee/albertthellama Support Albert the Llama Enterprises! If you like what we do and have some spare money, we have both a Patreon and a Ko-Fi account. We are extremely grateful for your support. https://www.patreon.com/forcemajeurepod ko-fi.com/forcemajeurepod Intro and Supplemental Music: Composed by Sly Fox Audio - check out more of her stuff on soundcloud.com/slyfoxaudio Additional Music: \"Local Forecast - Elevator\" by Kevin MacLeod ( www.incompetech.com ) \"Moments\" \"Mysterious String Quintet\" by Silverman Sound ( www.silvermansound.com ) \"Broken Inside (No Choir version)\" by Fesliyan Studios ( www.fesliyanstudios.com ) \"The Backrooms Music 9\" by Sascha Ende ( https://ende.app/en ) \"Emotionalism (no drums)\" \"Pre Apocalypse\" by Alexander Nakarada ( https://www.creatorchords.com ) \"Whiskey on the Mississippi\" \"Dirt Rhodes\" both by Kevin MacLeod ( www.incompetech.com ) \"Infiltration (Music Only Patreon Exclusive Version)\" \"Infiltration (No Drips Ambient Only Patreon Exclusive Version)\" by Tabletop Audio ( www.tabletopaudio.com ) \"Lament Pt 2\" by Myuu (Nicholas Gasparini / The Dark Piano - www.thedarkpiano.com ) All used with gratitude under the Creative Commons licence",
+      "image_url": null,
+      "enclosure_url": "https://traffic.libsyn.com/secure/forcemajeurepod/Redemption_E22.mp3?dest-id=604132",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "38154930",
+      "itunes_duration": "50:19",
+      "speakers": [],
+      "topics": [
+        "shot",
+        "redemption",
+        "months"
+      ]
+    },
     {
       "key": "de5159c18cd806ebe16ba654a8e96d0415fbb36c",
       "title": "A Shot At Redemption E21 - Ashes",
@@ -4697,6 +4715,7 @@
 
 ## Episodes (newest first)
 
+- 2026-11-30 — A Shot At Redemption E22 - Three Months Later
 - 2026-11-16 — A Shot At Redemption E21 - Ashes
 - 2026-11-02 — A Shot At Redemption E20 - The Weight Of All My Sins
 - 2026-10-18 — A Shot At Redemption E19 - Hammer To Fall — speakers: Adam Beltaine

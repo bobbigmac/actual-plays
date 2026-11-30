@@ -2,9 +2,9 @@
 
 - slug: `one-shot`
 - source: `https://rss.simplecast.com/podcasts/1559/rss`
-- fetched_at: `2026-11-24T02:16:25+00:00`
-- checked_at: `2026-11-24T02:16:25+00:00`
-- last_modified: `Mon, 23 Nov 2026 18:46:58 GMT`
+- fetched_at: `2026-11-30T13:55:04+00:00`
+- checked_at: `2026-11-30T13:55:04+00:00`
+- last_modified: `Mon, 30 Nov 2026 05:20:00 GMT`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "http://www.oneshotpodcast.com/category/one-shot/one-shot-podcast/",
   "description": "One Shot is a podcast about role playing games. Every month, host and Game Master Dillin Apelyan leads a group of players on a self-contained adventure. Every adventure will be wrapped up in 4-5 episodes in time for a new story, in a new system, with new players the following month. One Shot will explore every RP system possible to give listeners a sampling of the possibilities in the wide, world of roleplaying.",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/884b4be8-3e89-11ed-ac89-cf186a4a8a4c/image/8e75fc9d6dbbc2142cca11c14acfdea1.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-11-24T02:16:25+00:00",
+  "fetched_at": "2026-11-30T13:55:04+00:00",
   "owners": [
     "James D'Amato"
   ],
@@ -28,11 +28,29 @@
   ],
   "episodes": [
     {
+      "key": "3dc7fea105d57645a22b6db5b29f58e05b218ef1",
+      "title": "674. The Wildsea, Episode 1",
+      "published_at": "2026-11-30T05:20:00+00:00",
+      "link": null,
+      "description": "EPISODE SUMMARY In the ardent apocalypse, a ship traveling the treetops carries an awakened prince from the world before, guarded by a strange crew and two who would follow him anywhere. SHOW NOTES The Wildsea One Shot News & Updates One Shot Patreon One Shot TWITCH BUY ALL’S FAIR & RISE WIZARDS Follow the cast here! Dillin Apelyan - Firefly Vico Ortiz - Sagu Aré Elliot Davis - Dewdrop Aaron Catano-Saez - Prince Dartan Ravenkamp ----------------------------------------------------- ICE Watch Find and call your representatives and be heard (US) Find and call your members of Parliament and be heard (Canada) Find and call your members of Parliament and be heard (UK) ---------------------------------------------------- Music Used in This Episode In And Out, Reveille Editing and sound design by ⁠Shaghik Manè.⁠ Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "image_url": null,
+      "enclosure_url": "https://traffic.megaphone.fm/OSPN2016194250.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "3344",
+      "speakers": [
+        "James D'Amato"
+      ],
+      "topics": [
+        "wildsea"
+      ]
+    },
+    {
       "key": "98aabd2880044bf8b4c73650b667600ec786ddfc",
       "title": "673. To Feel Your Warmth ft. Cate Osborn",
       "published_at": "2026-11-23T18:29:00+00:00",
       "link": null,
-      "description": "EPISODE SUMMARY It’s been years since they last saw each other, so why has she decided to show up now? CW: toxic relationship dynamics, grief SHOW NOTES To Feel Your Warmth One Shot News & Updates One Shot Patreon One Shot TWITCH Follow the cast here! Cate Osborn - Layla Dillin Apelyan - Zoë ----------------------------------------------------- ICE Watch Find and call your representatives and be heard (US) Find and call your members of Parliament and be heard (Canada) Find and call your members of Parliament and be heard (UK) ---------------------------------------------------- Music Used in This Episode Official To Feel Your Warmth theme song by BE/HOLD Editing and sound design by ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ Dillin Apelyan Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "description": "EPISODE SUMMARY It’s been years since they last saw each other, so why has she decided to show up now? CW: toxic relationship dynamics, grief SHOW NOTES To Feel Your Warmth One Shot News & Updates One Shot Patreon One Shot TWITCH Follow the cast here! Cate Osborn - Layla Dillin Apelyan - Zoë ----------------------------------------------------- ICE Watch Find and call your representatives and be heard (US) Find and call your members of Parliament and be heard (Canada) Find and call your members of Parliament and be heard (UK) ---------------------------------------------------- Music Used in This Episode Official To Feel Your Warmth theme song by BE/HOLD Editing and sound design by Shaghik Manè. Learn more about your ad choices. Visit megaphone.fm/adchoices",
       "image_url": null,
       "enclosure_url": "https://traffic.megaphone.fm/OSPN6569952779.mp3",
       "enclosure_type": "audio/mpeg",
@@ -13738,6 +13756,7 @@
 
 ## Episodes (newest first)
 
+- 2026-11-30 — 674. The Wildsea, Episode 1 — speakers: James D'Amato
 - 2026-11-23 — 673. To Feel Your Warmth ft. Cate Osborn — speakers: James D'Amato
 - 2026-11-16 — 672. To Feel Your Warmth ft. ⁠Edward Spence — speakers: Edward Spence, James D'Amato
 - 2026-11-10 — 671. The House Edge, Episode 2 — speakers: James D'Amato

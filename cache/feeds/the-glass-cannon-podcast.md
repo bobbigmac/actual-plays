@@ -2,10 +2,10 @@
 
 - slug: `the-glass-cannon-podcast`
 - source: `https://feeds.megaphone.fm/QCD8414694967`
-- fetched_at: `2026-11-28T07:58:40+00:00`
-- checked_at: `2026-11-28T07:58:40+00:00`
-- etag: `"3b24dd486dcbe5ee65fbc84cb732539b"`
-- last_modified: `Sat, 28 Nov 2026 05:00:43 GMT`
+- fetched_at: `2026-11-30T13:55:04+00:00`
+- checked_at: `2026-11-30T13:55:04+00:00`
+- etag: `"934bfa6eca2b403713825c18b114f486"`
+- last_modified: `Mon, 30 Nov 2026 05:00:46 GMT`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://the-glass-cannon-podcast.simplecast.com",
   "description": "Welcome to the Glass Cannon Podcast! In the spirit of old-school D&D, a collection of comedians, actors and super-nerds come together to create what is widely considered to be the gold standard of actual play podcasts. Interweaving immersive storytelling with irreverent, improvised humor, the Glass Cannon Podcast delivers, like no other, the experience of what it's really like to sit around a table rolling dice and busting chops with your best buds. Here you will find our original 326 plus episode complete campaign of the Pathfinder 1E Giantslayer Adventure Path, our brand new and highly anticipated Shadowdark campaign, our complete Pathfinder 2E Gatewalkers campaign, our Call of Cthulhu 7E Masks of Nyarlathotep series Time For Chaos currently in its third season, our 2025 Glass Cannon Live! tour featuring the Pathfinder 2E homebrew Ascension campaign, our ongoing Glass Cannon Live! tour of the Pathfinder 1E Strange Aeons Adventure Path converted halfway through to Pathfinder 2E and so much more!",
   "image_url": "https://image.simplecastcdn.com/images/8205897d-9648-4dfc-b506-ebc10f4e89c8/46109deb-f36d-4541-b12d-b5599c7ce340/3000x3000/gcp_sotb_podcast_platforms_graphic.jpg?aid=rss_feed",
-  "fetched_at": "2026-11-28T07:58:40+00:00",
+  "fetched_at": "2026-11-30T13:55:04+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -26,6 +26,31 @@
     "actual-play"
   ],
   "episodes": [
+    {
+      "key": "360283f665e1bb61091d64fb258f678b9998d7e1",
+      "title": "Raven's Roost | Blood of the Wild S1 E50 | Pathfinder 2E Quest for the Frozen Flame",
+      "published_at": "2026-11-30T05:00:00+00:00",
+      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/ravens-roost-blood-of-the-wild-s1-e50-pathfinder-2e-quest-for-the-frozen-flame-OyMpuIPG",
+      "description": "Things get adorable, then dangerous. Access every available episode of Blood of the Wild along with exclusive podcasts, ad-free episodes, and so much more at ⁠⁠⁠⁠⁠⁠http://www.jointhenaish.com⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "image_url": "https://image.simplecastcdn.com/images/8205897d-9648-4dfc-b506-ebc10f4e89c8/90e19cd3-a754-407d-959e-afa2d3baf460/3000x3000/blood_of_the_wild_final.jpg?aid=rss_feed",
+      "enclosure_url": "https://tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/222299af-5b33-4b2e-837e-1e00f206a736/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=222299af-5b33-4b2e-837e-1e00f206a736&feed=UTUNOAis",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "67890055",
+      "itunes_duration": "01:10:42",
+      "speakers": [
+        "Frozen Flame Things"
+      ],
+      "topics": [
+        "raven",
+        "roost",
+        "blood",
+        "wild",
+        "pathfinder",
+        "quest",
+        "frozen",
+        "flame"
+      ]
+    },
     {
       "key": "26205d7b5e935366a3e04fad23b4ebda6f659766",
       "title": "Spill the Tea | Time For Chaos S4 E19 | Call of Cthulhu Masks of Nyarlathotep",
@@ -21699,30 +21724,6 @@
         "giantslayer",
         "pathfinder"
       ]
-    },
-    {
-      "key": "89c637f781a13eb1917ce50e65282fefa3a00020",
-      "title": "Helter Skelt-er | The Glass Cannon Podcast Giantslayer E137 | Pathfinder 1E",
-      "published_at": "2018-01-09T05:00:00+00:00",
-      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/helter-skelt-er-the-glass-cannon-podcast-giantslayer-e137-pathfinder-1e-D1ptbN5a",
-      "description": "The heroes arrive in the city of Skelt to make final preparations for the journey to Skirgaard. For more podcasts and livestreams, visit glasscannonnetwork.com . To become an official member of the Naish, subscribe today at http://www.jointhenaish.com . Want to be a part of Glass Cannon Nation? Follow us at twitter.com/glasscannonpod instagram.com/theglasscannon facebook.com/glasscannonnetwork tiktok.com/@glasscannonnetwork Get the best apparel and gaming accessories in the biz at https://glasscannonnetwork.com/store If you enjoyed this, we have several other series featuring Call of Cthulhu - Time For Chaos Delta Green - Get in the Trunk Pathfinder 2E - Glass Cannon Live! Strange Aeons Pathfinder 1E - Legacy of the Ancients Traveller - Voyagers of the Jump and so much more! Join us every Thursday night for Campaign Two of The Glass Cannon Podcast – a playthrough of the Pathfinder 2E Gatewalkers Adventure Path! Videos premiere on YouTube Thursday nights at 8PM ET with a companion podcast available at midnight. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "image_url": null,
-      "enclosure_url": "https://tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/2a245326-0925-40e9-8046-70412e566698/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=2a245326-0925-40e9-8046-70412e566698&feed=UTUNOAis",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "68707762",
-      "itunes_duration": "01:10:59",
-      "speakers": [
-        "Helter Skelt-er"
-      ],
-      "topics": [
-        "helter",
-        "skelt",
-        "glass",
-        "cannon",
-        "podcast",
-        "giantslayer",
-        "pathfinder"
-      ]
     }
   ]
 }
@@ -21731,6 +21732,7 @@
 
 ## Episodes (newest first)
 
+- 2026-11-30 — Raven's Roost | Blood of the Wild S1 E50 | Pathfinder 2E Quest for the Frozen Flame — speakers: Frozen Flame Things
 - 2026-11-28 — Spill the Tea | Time For Chaos S4 E19 | Call of Cthulhu Masks of Nyarlathotep
 - 2026-11-25 — Gwendaith | The Secret Fire Chapter 4 | The One Ring RPG — speakers: Paula Deming
 - 2026-11-24 — Welcome to Longford House | Sagas of Sundry: Darkling Gate Chapter One | Regency Cthulhu — speakers: Longford House, Darkling Gate Chapter One
@@ -22730,4 +22732,3 @@
 - 2018-01-30 — Toad to Perdition | The Glass Cannon Podcast Giantslayer E140 | Pathfinder 1E
 - 2018-01-23 — Hit Me With Your Head Shot | The Glass Cannon Podcast Giantslayer E139 | Pathfinder 1E
 - 2018-01-16 — Take Your Daughter to Lorc Day | The Glass Cannon Podcast Giantslayer E138 | Pathfinder 1E
-- 2018-01-09 — Helter Skelt-er | The Glass Cannon Podcast Giantslayer E137 | Pathfinder 1E — speakers: Helter Skelt-er
