@@ -2,9 +2,9 @@
 
 - slug: `greetings-adventurers-dungeons-and-dragons-5e-actual-play`
 - source: `https://feeds.acast.com/public/shows/6148f0896701c5001adfa2ca`
-- fetched_at: `2026-11-24T02:16:25+00:00`
-- checked_at: `2026-11-24T02:16:25+00:00`
-- etag: `"djEuMi4wOjE3OTU0NDk2Mzk0MTQ="`
+- fetched_at: `2026-12-01T05:51:39+00:00`
+- checked_at: `2026-12-01T05:51:39+00:00`
+- etag: `"djEuMi4wOjE3OTYwNTQ0Mzk0Njc="`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://geeklyinc.com/category/drunks-and-dragons/",
   "description": "The Dungeons and Dragons Podcast",
   "image_url": "https://assets.pippa.io/shows/6148f0896701c5001adfa2ca/1632230041219-5b24639a7e266102e10b24cda47ca8fa.jpeg",
-  "fetched_at": "2026-11-24T02:16:25+00:00",
+  "fetched_at": "2026-12-01T05:51:39+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -26,6 +26,27 @@
     "ttrpg/dnd"
   ],
   "episodes": [
+    {
+      "key": "0652534d7a555ba8d2e95f005d47fe377bf8782a",
+      "title": "Bachmann's Quest E3: Away in a Bull Barn",
+      "published_at": "2026-11-30T16:00:00+00:00",
+      "link": "https://shows.acast.com/greetings-adventurers/episodes/bachmanns-quest-e3-away-in-a-bull-barn",
+      "description": "Another town exploded while we were in it, but it is probably too early to tell if it's our fault. Twice is still a coincidence. Same with three or four town explosions, generally. It won't be our fault at least into the teens. A new adventure begins with Maggot Stinson ( Nika Howard ) , Petra “Peet” Cigarette ( Jennifer Cheek ) , Hob Hawthorne ( Michael DiMauro ) , Tommy Cigarette ( Tim Lanning ) , and our Dungeon Master Mike Bachmann . Edited by Vincent. Find more info by clicking right here - https://linktr.ee/GAPCast Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/6148f0896701c5001adfa2ca/1796046633874-829f8819-9d97-46bf-b883-ae0612b4831c.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/open/s/6148f0896701c5001adfa2ca/e/6b0d7faeac85fa8cb3b01725/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "77376952",
+      "itunes_duration": "53:43",
+      "speakers": [
+        "Bull Barn Another"
+      ],
+      "topics": [
+        "bachmann",
+        "quest",
+        "bull",
+        "barn"
+      ]
+    },
     {
       "key": "72cd9ac6c7aec52d8805471df936ac58247b04e3",
       "title": "Bachmann's Quest E2: Ghosts of Campaign's Future",
@@ -12826,6 +12847,7 @@
 
 ## Episodes (newest first)
 
+- 2026-11-30 — Bachmann's Quest E3: Away in a Bull Barn — speakers: Bull Barn Another
 - 2026-11-23 — Bachmann's Quest E2: Ghosts of Campaign's Future — speakers: Future After, Cliffhanger Valley
 - 2026-11-16 — Bachmann's Quest E1: The Well is Perfectly Safe — speakers: Mike Bachmann
 - 2026-11-09 — Bachmann's Campaign: Session 0
