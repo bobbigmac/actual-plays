@@ -2,10 +2,10 @@
 
 - slug: `the-glass-cannon-podcast`
 - source: `https://feeds.megaphone.fm/QCD8414694967`
-- fetched_at: `2026-12-01T05:51:39+00:00`
-- checked_at: `2026-12-01T05:51:39+00:00`
-- etag: `"0bf2b84c9a7e1038fcb2c5d850af2450"`
-- last_modified: `Mon, 30 Nov 2026 23:31:55 GMT`
+- fetched_at: `2026-12-02T02:54:17+00:00`
+- checked_at: `2026-12-02T02:54:17+00:00`
+- etag: `"74f452c113ba8435f7aea3be5c2c27b6"`
+- last_modified: `Tue, 01 Dec 2026 19:37:41 GMT`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://the-glass-cannon-podcast.simplecast.com",
   "description": "Welcome to the Glass Cannon Podcast! In the spirit of old-school D&D, a collection of comedians, actors and super-nerds come together to create what is widely considered to be the gold standard of actual play podcasts. Interweaving immersive storytelling with irreverent, improvised humor, the Glass Cannon Podcast delivers, like no other, the experience of what it's really like to sit around a table rolling dice and busting chops with your best buds. Here you will find our original 326 plus episode complete campaign of the Pathfinder 1E Giantslayer Adventure Path, our brand new and highly anticipated Shadowdark campaign, our complete Pathfinder 2E Gatewalkers campaign, our Call of Cthulhu 7E Masks of Nyarlathotep series Time For Chaos currently in its third season, our 2025 Glass Cannon Live! tour featuring the Pathfinder 2E homebrew Ascension campaign, our ongoing Glass Cannon Live! tour of the Pathfinder 1E Strange Aeons Adventure Path converted halfway through to Pathfinder 2E and so much more!",
   "image_url": "https://image.simplecastcdn.com/images/8205897d-9648-4dfc-b506-ebc10f4e89c8/46109deb-f36d-4541-b12d-b5599c7ce340/3000x3000/gcp_sotb_podcast_platforms_graphic.jpg?aid=rss_feed",
-  "fetched_at": "2026-12-01T05:51:39+00:00",
+  "fetched_at": "2026-12-02T02:54:17+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -16555,6 +16555,28 @@
       ]
     },
     {
+      "key": "fced432f8f572c52d5d23b33ef6bf09bca918534",
+      "title": "The Second Arrakis | Inherit the Sand Episode 10 | Dune: Adventures in the Imperium",
+      "published_at": "2022-04-17T04:00:00+00:00",
+      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/the-second-arrakis-inherit-the-sand-episode-10-dune-adventures-in-the-imperium-hbO7gKYY",
+      "description": "House Houdin consolidate their power on a new planet as enemies appear from all sides. Inherit the Sand is an original limited series event using the Dune: Adventures in the Imperium RPG rules set by Modiphius. Cast: Jared Logan (GM), Ross Bryant, Noura Ibrahim, Skid Maher, Becca Scott Watch the video here: https://youtu.be/H3JMAP4leMo Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "image_url": "https://image.simplecastcdn.com/images/8205897d-9648-4dfc-b506-ebc10f4e89c8/f1a0d670-b287-4588-bd89-761115a3a432/3000x3000/its_thumb.png?aid=rss_feed",
+      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/3ea7dda6-82ec-4cde-9d75-ceba1c865feb/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=3ea7dda6-82ec-4cde-9d75-ceba1c865feb&feed=UTUNOAis",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "119910443",
+      "itunes_duration": "02:04:54",
+      "speakers": [],
+      "topics": [
+        "second",
+        "arrakis",
+        "inherit",
+        "sand",
+        "dune",
+        "adventure",
+        "imperium"
+      ]
+    },
+    {
       "key": "916c9499013063795643451e96204d3f2b986989",
       "title": "Demons and Detectives | Haunted City S1 E8 | Blades in the Dark",
       "published_at": "2022-04-15T04:00:00+00:00",
@@ -16602,6 +16624,28 @@
       ]
     },
     {
+      "key": "cb6da3c25c1c93ee5cd8b22e7b1b9f74067c03d2",
+      "title": "Escape from Dune | Inherit the Sand Episode 9 | Dune: Adventures in the Imperium",
+      "published_at": "2022-04-10T04:00:00+00:00",
+      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/escape-from-dune-inherit-the-sand-episode-9-dune-adventures-in-the-imperium-UTf9vLZ6",
+      "description": "House Houdin struggle against Atreides forces and meet their mysterious patron. Inherit the Sand is an original limited series event using the Dune: Adventures in the Imperium RPG rules set by Modiphius. Cast: Jared Logan (GM), Ross Bryant, Noura Ibrahim, Skid Maher, Becca Scott Watch the video here: https://youtu.be/PcC7d-00-Ag Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "image_url": "https://image.simplecastcdn.com/images/8205897d-9648-4dfc-b506-ebc10f4e89c8/ff9ffd94-078e-4e17-96b2-2d1b11651ff5/3000x3000/its_thumb.png?aid=rss_feed",
+      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/0919a1b4-9738-40c9-9529-327b551fe2cf/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=0919a1b4-9738-40c9-9529-327b551fe2cf&feed=UTUNOAis",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "104859314",
+      "itunes_duration": "01:49:13",
+      "speakers": [
+        "Imperium House Houdin"
+      ],
+      "topics": [
+        "dune",
+        "inherit",
+        "sand",
+        "adventure",
+        "imperium"
+      ]
+    },
+    {
       "key": "9aad24563dcf4e51f3bfe56af43a97fce1d31b8f",
       "title": "Downtime Delirium | Haunted City S1 E7 | Blades in the Dark",
       "published_at": "2022-04-08T04:00:00+00:00",
@@ -16644,6 +16688,27 @@
         "podcast",
         "giantslayer",
         "pathfinder"
+      ]
+    },
+    {
+      "key": "18c008984e23f30c1527a2c58d1b6a6d0d1fa949",
+      "title": "The Way of the Fremen | Inherit the Sand Episode 8 | Dune: Adventures in the Imperium",
+      "published_at": "2022-04-03T04:00:00+00:00",
+      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/the-way-of-the-fremen-inherit-the-sand-episode-8-dune-adventures-in-the-imperium-D3e8UVP0",
+      "description": "House Houdin travel to a forgotten sietch and learn its secrets. Inherit the Sand is an original limited series event using the Dune: Adventures in the Imperium RPG rules set by Modiphius. Cast: Jared Logan (GM), Ross Bryant, Noura Ibrahim, Skid Maher, Becca Scott Watch the video here: https://youtu.be/LChELOQ3o1A Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "image_url": "https://image.simplecastcdn.com/images/8205897d-9648-4dfc-b506-ebc10f4e89c8/7246c95b-4975-4c8b-a9fa-6ca291032154/3000x3000/its_thumb.png?aid=rss_feed",
+      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/35667e9f-5bee-4b6b-a042-cefce88a23c1/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=35667e9f-5bee-4b6b-a042-cefce88a23c1&feed=UTUNOAis",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "114703089",
+      "itunes_duration": "01:59:28",
+      "speakers": [],
+      "topics": [
+        "fremen",
+        "inherit",
+        "sand",
+        "dune",
+        "adventure",
+        "imperium"
       ]
     },
     {
@@ -16695,6 +16760,28 @@
       ]
     },
     {
+      "key": "a06c099c7b5d98ebfb4da2b97eca541db650e928",
+      "title": "Intrigue in Arrakeen | Inherit the Sand Episode 7 | Dune: Adventures in the Imperium",
+      "published_at": "2022-03-27T04:00:00+00:00",
+      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/intrigue-in-arrakeen-inherit-the-sand-episode-7-dune-adventures-in-the-imperium-pWIJF20A",
+      "description": "Surrounded by enemies, House Houdin must tread carefully as they gather their resources. Inherit the Sand is an original limited series event using the Dune: Adventures in the Imperium RPG rules set by Modiphius. Cast: Jared Logan (GM), Ross Bryant, Noura Ibrahim, Skid Maher, Becca Scott Watch the video here: https://youtu.be/6_6z_SOHxFU Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "image_url": "https://image.simplecastcdn.com/images/8205897d-9648-4dfc-b506-ebc10f4e89c8/49202dc1-41a1-4d13-84e5-f626bc48132f/3000x3000/its_thumb.png?aid=rss_feed",
+      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/ed02a192-0da3-4929-8787-aa502d7f2b4c/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=ed02a192-0da3-4929-8787-aa502d7f2b4c&feed=UTUNOAis",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "147111644",
+      "itunes_duration": "02:33:14",
+      "speakers": [],
+      "topics": [
+        "intrigue",
+        "arrakeen",
+        "inherit",
+        "sand",
+        "dune",
+        "adventure",
+        "imperium"
+      ]
+    },
+    {
       "key": "91fe993dd77a65bfd0b6f804677cd884383f2e85",
       "title": "Death and Downtime | Haunted City S1 E5 | Blades in the Dark",
       "published_at": "2022-03-25T04:00:00+00:00",
@@ -16741,6 +16828,27 @@
       ]
     },
     {
+      "key": "807a5f8bb55b70875c7092b19ddc3c5be48968ae",
+      "title": "Back to the Desert | Inherit the Sand Episode 6 | Dune: Adventures in the Imperium",
+      "published_at": "2022-03-20T04:00:00+00:00",
+      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/back-to-the-desert-inherit-the-sand-episode-6-dune-adventures-in-the-imperium-YKFeE4RA",
+      "description": "After the ascension of the Atreides, House Houdin makes a deal to regain their former glory. Inherit the Sand is an original limited series event using the Dune: Adventures in the Imperium RPG rules set by Modiphius. Cast: Jared Logan (GM), Ross Bryant, Noura Ibrahim, Skid Maher, Becca Scott Watch the video here: https://youtu.be/zibDk0h586I Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "image_url": "https://image.simplecastcdn.com/images/8205897d-9648-4dfc-b506-ebc10f4e89c8/601a8d74-35e8-41a1-b76e-fe63c1f1ed86/3000x3000/its_thumb.png?aid=rss_feed",
+      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/786c4428-6b17-4397-84bb-25b930bc7de9/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=786c4428-6b17-4397-84bb-25b930bc7de9&feed=UTUNOAis",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "128684242",
+      "itunes_duration": "02:14:02",
+      "speakers": [],
+      "topics": [
+        "desert",
+        "inherit",
+        "sand",
+        "dune",
+        "adventure",
+        "imperium"
+      ]
+    },
+    {
       "key": "5c408fa067b85b0c2dbdbb22e7823e8b9c1bde2d",
       "title": "Unsafe Deposit Box | Haunted City S1 E4 | Blades in the Dark",
       "published_at": "2022-03-18T04:00:00+00:00",
@@ -16779,6 +16887,27 @@
         "podcast",
         "giantslayer",
         "pathfinder"
+      ]
+    },
+    {
+      "key": "c45c26307d266978edc7957092d97a4dbf2c4763",
+      "title": "How I Threat Your Mother | Inherit the Sand Episode 5 | Dune: Adventures in the Imperium",
+      "published_at": "2022-03-13T05:00:00+00:00",
+      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/how-i-threat-your-mother-inherit-the-sand-episode-5-dune-adventures-in-the-imperium-esycJ31_",
+      "description": "In a hidden sietch deep within the desert of Arrakis, House Houdin uncovers not only the plot against them, but an even greater threat, as the first part of our Dune adventure reaches its nail-biting conclusion! Inherit the Sand is an original limited series event using the Dune: Adventures in the Imperium RPG rules set by Modiphius. Cast: Troy Lavallee (GM), Ross Bryant, Noura Ibrahim, Skid Maher, Becca Scott Watch the video here: https://youtu.be/QyphxXMcc68 Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "image_url": "https://image.simplecastcdn.com/images/8205897d-9648-4dfc-b506-ebc10f4e89c8/00fbbb93-2433-4452-92eb-09cc38f29146/3000x3000/its_thumb.png?aid=rss_feed",
+      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/ce394a0d-9a7d-4637-b7c8-19c7eae426d9/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=ce394a0d-9a7d-4637-b7c8-19c7eae426d9&feed=UTUNOAis",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "125759781",
+      "itunes_duration": "02:10:59",
+      "speakers": [],
+      "topics": [
+        "mother",
+        "inherit",
+        "sand",
+        "dune",
+        "adventure",
+        "imperium"
       ]
     },
     {
@@ -16826,6 +16955,26 @@
         "podcast",
         "giantslayer",
         "pathfinder"
+      ]
+    },
+    {
+      "key": "e250827eb4e025e909a9453edecfd6ab1926b082",
+      "title": "Sand on the Run | Inherit the Sand Episode 4 | Dune: Adventures in the Imperium",
+      "published_at": "2022-03-06T05:00:00+00:00",
+      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/sand-on-the-run-inherit-the-sand-episode-4-dune-adventures-in-the-imperium-vanCtPs4",
+      "description": "Following a possible lead on who set them up, Duchess Houdin and her retinue take an ornithopter over the shield wall straight into a vicious sandstorm! Inherit the Sand is an original limited series event using the Dune: Adventures in the Imperium RPG rules set by Modiphius. Cast: Troy Lavallee (GM), Ross Bryant, Noura Ibrahim, Skid Maher, Becca Scott Watch the video here: https://youtu.be/JBL_vYJUtIo Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "image_url": "https://image.simplecastcdn.com/images/8205897d-9648-4dfc-b506-ebc10f4e89c8/36cbe5e5-d50f-40ce-b8e1-377ce487b5da/3000x3000/its_thumb.png?aid=rss_feed",
+      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/63462997-a1e1-487f-b957-12018297eb94/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=63462997-a1e1-487f-b957-12018297eb94&feed=UTUNOAis",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "143497551",
+      "itunes_duration": "02:29:28",
+      "speakers": [],
+      "topics": [
+        "sand",
+        "inherit",
+        "dune",
+        "adventure",
+        "imperium"
       ]
     },
     {
@@ -16878,6 +17027,29 @@
       ]
     },
     {
+      "key": "66529f1f1f4d78e83bd278a927ee0f47d3529bda",
+      "title": "Face Dances with Wolves | Inherit the Sand Episode 3 | Dune: Adventures in the Imperium",
+      "published_at": "2022-02-27T05:00:00+00:00",
+      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/face-dances-with-wolves-inherit-the-sand-episode-3-dune-adventures-in-the-imperium-WLIQ71Pv",
+      "description": "Having killed a Harkonnen guard and taken their adjudicator hostage, House Houdin must go into hiding to try to unravel the plot against them. Inherit the Sand is an original limited series event using the Dune: Adventures in the Imperium RPG rules set by Modiphius. Cast: Troy Lavallee (GM), Ross Bryant, Noura Ibrahim, Skid Maher, Becca Scott Watch the video here: https://youtu.be/19vs3yI524o Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "image_url": "https://image.simplecastcdn.com/images/8205897d-9648-4dfc-b506-ebc10f4e89c8/e96390be-e07a-417b-9e01-6b0665dfbf11/3000x3000/its_thumb.png?aid=rss_feed",
+      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/e932f7b8-6a7e-449a-b2a0-dab52e5a9d25/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=e932f7b8-6a7e-449a-b2a0-dab52e5a9d25&feed=UTUNOAis",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "117461202",
+      "itunes_duration": "02:02:21",
+      "speakers": [],
+      "topics": [
+        "face",
+        "dances",
+        "wolves",
+        "inherit",
+        "sand",
+        "dune",
+        "adventure",
+        "imperium"
+      ]
+    },
+    {
       "key": "547b33c0fac47881ef9de3f84811f061df5f747b",
       "title": "Enter the Dusk | Haunted City S1 E1 | Blades in the Dark",
       "published_at": "2022-02-25T05:00:00+00:00",
@@ -16924,6 +17096,28 @@
       ]
     },
     {
+      "key": "169664a68a45f4a022306bd4e7be051a1e05c19c",
+      "title": "House of Guards | Inherit the Sand Episode 2 | Dune: Adventures in the Imperium",
+      "published_at": "2022-02-20T05:00:00+00:00",
+      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/house-of-guards-inherit-the-sand-episode-2-dune-adventures-in-the-imperium-vuuPPDs_",
+      "description": "The Duchess and her retinue are sequestered until the Harkonnen adjudicator arrives. Meanwhile, revelations of the true gravity of their situation reach them from an unlikely source. Inherit the Sand is an original limited series event using the Dune: Adventures in the Imperium RPG rules set by Modiphius. Cast: Troy Lavallee (GM), Ross Bryant, Noura Ibrahim, Skid Maher, Becca Scott Watch the video here: https://youtu.be/6mJ2x77RmFE Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "image_url": "https://image.simplecastcdn.com/images/8205897d-9648-4dfc-b506-ebc10f4e89c8/c2ed356b-6fe1-42ce-81ff-05c7618094e9/3000x3000/its_thumb.png?aid=rss_feed",
+      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/71338896-029c-4da2-b50c-53250ba9368c/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=71338896-029c-4da2-b50c-53250ba9368c&feed=UTUNOAis",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "140763262",
+      "itunes_duration": "02:26:37",
+      "speakers": [],
+      "topics": [
+        "house",
+        "guards",
+        "inherit",
+        "sand",
+        "dune",
+        "adventure",
+        "imperium"
+      ]
+    },
+    {
       "key": "d9a048443c7663beb837a9d85ed7485daf086c66",
       "title": "Fear Window | The Glass Cannon Podcast Giantslayer E315 | Pathfinder 1E",
       "published_at": "2022-02-15T05:01:00+00:00",
@@ -16942,6 +17136,28 @@
         "podcast",
         "giantslayer",
         "pathfinder"
+      ]
+    },
+    {
+      "key": "6f6830236d0e209358066b127204e5f1aea42b35",
+      "title": "A Plight at the Opera | Inherit the Sand Episode 1 | Dune: Adventures in the Imperium",
+      "published_at": "2022-02-13T05:00:00+00:00",
+      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/a-plight-at-the-opera-inherit-the-sand-episode-1-dune-adventures-in-the-imperium-rBthyPD_",
+      "description": "In the premiere episode of Inherit the Sand, two enemy houses have decided to put old enmities aside and unite through marriage. At the opera house owned and operated by House Houdin, the Duchess plays host to her future husband and his family, but tensions rise as the absorption of House Houdin into the new house will make some members obsolete. Inherit the Sand is an original limited series event using the Dune: Adventures in the Imperium RPG rules set by Modiphius. Cast: Troy Lavallee (GM), Ross Bryant, Noura Ibrahim, Skid Maher, Becca Scott Watch the video here: https://youtu.be/ptOQ8MoRVJI Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "image_url": "https://image.simplecastcdn.com/images/8205897d-9648-4dfc-b506-ebc10f4e89c8/dfb2ccea-9285-4f37-8400-3eb998dc9e77/3000x3000/its_thumb.png?aid=rss_feed",
+      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/309154ec-2303-4397-b2d0-fe463a2ac237/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=309154ec-2303-4397-b2d0-fe463a2ac237&feed=UTUNOAis",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "131513825",
+      "itunes_duration": "02:16:59",
+      "speakers": [],
+      "topics": [
+        "plight",
+        "opera",
+        "inherit",
+        "sand",
+        "dune",
+        "adventure",
+        "imperium"
       ]
     },
     {
@@ -16986,6 +17202,29 @@
         "podcast",
         "giantslayer",
         "pathfinder"
+      ]
+    },
+    {
+      "key": "3bfadcf1b9545b5b560576e5ffcc9affdb673615",
+      "title": "Begin the Houdin | Inherit the Sand Episode 0 | Dune: Adventures in the Imperium",
+      "published_at": "2022-02-01T05:00:00+00:00",
+      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/begin-the-houdin-inherit-the-sand-episode-0-dune-adventures-in-the-imperium-Rqr8oUmf",
+      "description": "Join us as we kick off a brand new original adventure in the universe of Frank Herbert's Dune! Joining GMs Troy Lavallee and Jared Logan is an all-star cast of RPG heavyweights including Becca Scott, Noura Ibrahim, Ross Bryant and Skid Maher. In this Session Zero, our GMs lead the players through character creation as well as the creation of their noble house. Inherit the Sand is an original limited series event using the Dune: Adventures in the Imperium RPG rules set by Modiphius. Cast: Troy Lavallee (GM), Jared Logan (GM), Ross Bryant, Noura Ibrahim, Skid Maher, Becca Scott Watch the video here: https://youtu.be/gSuVAl9R6lI Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "image_url": "https://image.simplecastcdn.com/images/8205897d-9648-4dfc-b506-ebc10f4e89c8/b5dd0d0b-6d76-41ed-b7f1-91e001660c30/3000x3000/its_thumb.png?aid=rss_feed",
+      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/7bffa60f-ca6c-4066-9773-4a4fbc0da3fe/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=7bffa60f-ca6c-4066-9773-4a4fbc0da3fe&feed=UTUNOAis",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "121904108",
+      "itunes_duration": "02:06:58",
+      "speakers": [
+        "Frank Herbert"
+      ],
+      "topics": [
+        "houdin",
+        "inherit",
+        "sand",
+        "dune",
+        "adventure",
+        "imperium"
       ]
     },
     {
@@ -21483,245 +21722,6 @@
         "giantslayer",
         "pathfinder"
       ]
-    },
-    {
-      "key": "0a50ee10a1c0a6b94a678d1d40994d487f1a877c",
-      "title": "Ready, Willing and Stable | The Glass Cannon Podcast Giantslayer E149 | Pathfinder 1E",
-      "published_at": "2018-04-03T04:00:00+00:00",
-      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/ready-willing-and-stable-the-glass-cannon-podcast-giantslayer-e149-pathfinder-1e-YZTp_YyQ",
-      "description": "Having dealt another blow to the infrastructure of the camp, the party must take a step back to determine where they are at and how best to proceed. For more podcasts and livestreams, visit glasscannonnetwork.com . To become an official member of the Naish, subscribe today at http://www.jointhenaish.com . Want to be a part of Glass Cannon Nation? Follow us at twitter.com/glasscannonpod instagram.com/theglasscannon facebook.com/glasscannonnetwork tiktok.com/@glasscannonnetwork Get the best apparel and gaming accessories in the biz at https://glasscannonnetwork.com/store If you enjoyed this, we have several other series featuring Call of Cthulhu - Time For Chaos Delta Green - Get in the Trunk Pathfinder 2E - Glass Cannon Live! Strange Aeons Pathfinder 1E - Legacy of the Ancients Traveller - Voyagers of the Jump and so much more! Join us every Thursday night for Campaign Two of The Glass Cannon Podcast – a playthrough of the Pathfinder 2E Gatewalkers Adventure Path! Videos premiere on YouTube Thursday nights at 8PM ET with a companion podcast available at midnight. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "image_url": null,
-      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/afd5f1c9-dd98-4c78-b731-9cafb9c777ef/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=afd5f1c9-dd98-4c78-b731-9cafb9c777ef&feed=UTUNOAis",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "71370608",
-      "itunes_duration": "01:13:45",
-      "speakers": [],
-      "topics": [
-        "glass",
-        "cannon",
-        "podcast",
-        "giantslayer",
-        "pathfinder"
-      ]
-    },
-    {
-      "key": "55a757cf056bd0c352b0e518d804effb81577f56",
-      "title": "Brewer Discretion Advised | The Glass Cannon Podcast Giantslayer E148 | Pathfinder 1E",
-      "published_at": "2018-03-27T04:00:00+00:00",
-      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/brewer-discretion-advised-the-glass-cannon-podcast-giantslayer-e148-pathfinder-1e-Tt3yUoPL",
-      "description": "Skirgaard's premiere craft brewery may be closed, but that won't stop the PCs from trying to take a self-guided tour! For more podcasts and livestreams, visit glasscannonnetwork.com . To become an official member of the Naish, subscribe today at http://www.jointhenaish.com . Want to be a part of Glass Cannon Nation? Follow us at twitter.com/glasscannonpod instagram.com/theglasscannon facebook.com/glasscannonnetwork tiktok.com/@glasscannonnetwork Get the best apparel and gaming accessories in the biz at https://glasscannonnetwork.com/store If you enjoyed this, we have several other series featuring Call of Cthulhu - Time For Chaos Delta Green - Get in the Trunk Pathfinder 2E - Glass Cannon Live! Strange Aeons Pathfinder 1E - Legacy of the Ancients Traveller - Voyagers of the Jump and so much more! Join us every Thursday night for Campaign Two of The Glass Cannon Podcast – a playthrough of the Pathfinder 2E Gatewalkers Adventure Path! Videos premiere on YouTube Thursday nights at 8PM ET with a companion podcast available at midnight. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "image_url": null,
-      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/5d51bdfa-6fdc-4936-9338-9fbff263e4ff/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=5d51bdfa-6fdc-4936-9338-9fbff263e4ff&feed=UTUNOAis",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "67471470",
-      "itunes_duration": "01:09:41",
-      "speakers": [],
-      "topics": [
-        "brewer",
-        "discretion",
-        "glass",
-        "cannon",
-        "podcast",
-        "giantslayer",
-        "pathfinder"
-      ]
-    },
-    {
-      "key": "1495c5706756ff99f10ef6ac9e09c1a73b574d32",
-      "title": "Spy Another Day | The Glass Cannon Podcast Giantslayer E147 | Pathfinder 1E",
-      "published_at": "2018-03-20T04:00:00+00:00",
-      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/spy-another-day-the-glass-cannon-podcast-giantslayer-e147-pathfinder-1e-7_89uQ1L",
-      "description": "The party watches as the entire army of Skirgaard gathers around to watch a presence exiting from a door built directly into the mountain! For more podcasts and livestreams, visit glasscannonnetwork.com . To become an official member of the Naish, subscribe today at http://www.jointhenaish.com . Want to be a part of Glass Cannon Nation? Follow us at twitter.com/glasscannonpod instagram.com/theglasscannon facebook.com/glasscannonnetwork tiktok.com/@glasscannonnetwork Get the best apparel and gaming accessories in the biz at https://glasscannonnetwork.com/store If you enjoyed this, we have several other series featuring Call of Cthulhu - Time For Chaos Delta Green - Get in the Trunk Pathfinder 2E - Glass Cannon Live! Strange Aeons Pathfinder 1E - Legacy of the Ancients Traveller - Voyagers of the Jump and so much more! Join us every Thursday night for Campaign Two of The Glass Cannon Podcast – a playthrough of the Pathfinder 2E Gatewalkers Adventure Path! Videos premiere on YouTube Thursday nights at 8PM ET with a companion podcast available at midnight. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "image_url": null,
-      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/0616626a-a489-4c5e-82eb-9d70bc3e0146/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=0616626a-a489-4c5e-82eb-9d70bc3e0146&feed=UTUNOAis",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "61907565",
-      "itunes_duration": "01:03:54",
-      "speakers": [],
-      "topics": [
-        "glass",
-        "cannon",
-        "podcast",
-        "giantslayer",
-        "pathfinder"
-      ]
-    },
-    {
-      "key": "ae0a509c3e6b7570099486904c1b0a50b500ddfd",
-      "title": "The Battle of Silo | The Glass Cannon Podcast Giantslayer E146 | Pathfinder 1E",
-      "published_at": "2018-03-13T04:00:00+00:00",
-      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/the-battle-of-silo-the-glass-cannon-podcast-giantslayer-e146-pathfinder-1e-qdkkfgsH",
-      "description": "A hasty decision forces the party to improvise on the fly! For more podcasts and livestreams, visit glasscannonnetwork.com . To become an official member of the Naish, subscribe today at http://www.jointhenaish.com . Want to be a part of Glass Cannon Nation? Follow us at twitter.com/glasscannonpod instagram.com/theglasscannon facebook.com/glasscannonnetwork tiktok.com/@glasscannonnetwork Get the best apparel and gaming accessories in the biz at https://glasscannonnetwork.com/store If you enjoyed this, we have several other series featuring Call of Cthulhu - Time For Chaos Delta Green - Get in the Trunk Pathfinder 2E - Glass Cannon Live! Strange Aeons Pathfinder 1E - Legacy of the Ancients Traveller - Voyagers of the Jump and so much more! Join us every Thursday night for Campaign Two of The Glass Cannon Podcast – a playthrough of the Pathfinder 2E Gatewalkers Adventure Path! Videos premiere on YouTube Thursday nights at 8PM ET with a companion podcast available at midnight. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "image_url": null,
-      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/f801da7a-71f0-4296-808d-2f23091121a8/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=f801da7a-71f0-4296-808d-2f23091121a8&feed=UTUNOAis",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "70873584",
-      "itunes_duration": "01:13:14",
-      "speakers": [],
-      "topics": [
-        "battle",
-        "silo",
-        "glass",
-        "cannon",
-        "podcast",
-        "giantslayer",
-        "pathfinder"
-      ]
-    },
-    {
-      "key": "711c71e5e65c96ad3a82c2c32fe8db85a219a3ed",
-      "title": "Sex, Bugs and Stalking Trolls | The Glass Cannon Podcast Giantslayer E145 | Pathfinder 1E",
-      "published_at": "2018-03-06T05:00:00+00:00",
-      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/sex-bugs-and-stalking-trolls-the-glass-cannon-podcast-giantslayer-e145-pathfinder-1e-MyEg6aq8",
-      "description": "The gang enacts a plan to cause discord among the camps, while Fairaza tries an unconventional method of gathering more intel. For more podcasts and livestreams, visit glasscannonnetwork.com . To become an official member of the Naish, subscribe today at http://www.jointhenaish.com . Want to be a part of Glass Cannon Nation? Follow us at twitter.com/glasscannonpod instagram.com/theglasscannon facebook.com/glasscannonnetwork tiktok.com/@glasscannonnetwork Get the best apparel and gaming accessories in the biz at https://glasscannonnetwork.com/store If you enjoyed this, we have several other series featuring Call of Cthulhu - Time For Chaos Delta Green - Get in the Trunk Pathfinder 2E - Glass Cannon Live! Strange Aeons Pathfinder 1E - Legacy of the Ancients Traveller - Voyagers of the Jump and so much more! Join us every Thursday night for Campaign Two of The Glass Cannon Podcast – a playthrough of the Pathfinder 2E Gatewalkers Adventure Path! Videos premiere on YouTube Thursday nights at 8PM ET with a companion podcast available at midnight. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "image_url": null,
-      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/652f24a0-5ad1-451a-8d4c-e9e389bc910a/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=652f24a0-5ad1-451a-8d4c-e9e389bc910a&feed=UTUNOAis",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "63457821",
-      "itunes_duration": "01:05:31",
-      "speakers": [],
-      "topics": [
-        "bugs",
-        "stalking",
-        "trolls",
-        "glass",
-        "cannon",
-        "podcast",
-        "giantslayer",
-        "pathfinder"
-      ]
-    },
-    {
-      "key": "459027b0a5cb8b607db2cc47ea8963025d6d24e3",
-      "title": "All Along the Botchtower | The Glass Cannon Podcast Giantslayer E144 | Pathfinder 1E",
-      "published_at": "2018-02-27T05:00:00+00:00",
-      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/all-along-the-botchtower-the-glass-cannon-podcast-giantslayer-e144-pathfinder-1e-ktfXjCBj",
-      "description": "A duet of failed stealth checks leaves a split party in the most dangerous predicament they've faced since entering Skirgaard! For more podcasts and livestreams, visit glasscannonnetwork.com . To become an official member of the Naish, subscribe today at http://www.jointhenaish.com . Want to be a part of Glass Cannon Nation? Follow us at twitter.com/glasscannonpod instagram.com/theglasscannon facebook.com/glasscannonnetwork tiktok.com/@glasscannonnetwork Get the best apparel and gaming accessories in the biz at https://glasscannonnetwork.com/store If you enjoyed this, we have several other series featuring Call of Cthulhu - Time For Chaos Delta Green - Get in the Trunk Pathfinder 2E - Glass Cannon Live! Strange Aeons Pathfinder 1E - Legacy of the Ancients Traveller - Voyagers of the Jump and so much more! Join us every Thursday night for Campaign Two of The Glass Cannon Podcast – a playthrough of the Pathfinder 2E Gatewalkers Adventure Path! Videos premiere on YouTube Thursday nights at 8PM ET with a companion podcast available at midnight. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "image_url": null,
-      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/bfb60eb8-7cca-4285-a240-18fd6bd282d9/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=bfb60eb8-7cca-4285-a240-18fd6bd282d9&feed=UTUNOAis",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "62739762",
-      "itunes_duration": "01:04:46",
-      "speakers": [
-        "All Along"
-      ],
-      "topics": [
-        "botchtower",
-        "glass",
-        "cannon",
-        "podcast",
-        "giantslayer",
-        "pathfinder"
-      ]
-    },
-    {
-      "key": "981523eab4f2f4c1a10056b1ae24a2b7a1c30da7",
-      "title": "Knowledge Is Tower | The Glass Cannon Podcast Giantslayer E143 | Pathfinder 1E",
-      "published_at": "2018-02-20T05:00:00+00:00",
-      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/knowledge-is-tower-the-glass-cannon-podcast-giantslayer-e143-pathfinder-1e-uMXh0klx",
-      "description": "Barron, Fairaza, Lorc and Pembroke uncover more intel about Skirgaard as they continue their clandestine infiltration of the giant camp. For more podcasts and livestreams, visit glasscannonnetwork.com . To become an official member of the Naish, subscribe today at http://www.jointhenaish.com . Want to be a part of Glass Cannon Nation? Follow us at twitter.com/glasscannonpod instagram.com/theglasscannon facebook.com/glasscannonnetwork tiktok.com/@glasscannonnetwork Get the best apparel and gaming accessories in the biz at https://glasscannonnetwork.com/store If you enjoyed this, we have several other series featuring Call of Cthulhu - Time For Chaos Delta Green - Get in the Trunk Pathfinder 2E - Glass Cannon Live! Strange Aeons Pathfinder 1E - Legacy of the Ancients Traveller - Voyagers of the Jump and so much more! Join us every Thursday night for Campaign Two of The Glass Cannon Podcast – a playthrough of the Pathfinder 2E Gatewalkers Adventure Path! Videos premiere on YouTube Thursday nights at 8PM ET with a companion podcast available at midnight. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "image_url": null,
-      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/5bf8e10b-f89b-44d9-ac18-7555e88f184a/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=5bf8e10b-f89b-44d9-ac18-7555e88f184a&feed=UTUNOAis",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "81642342",
-      "itunes_duration": "01:24:27",
-      "speakers": [],
-      "topics": [
-        "knowledge",
-        "tower",
-        "glass",
-        "cannon",
-        "podcast",
-        "giantslayer",
-        "pathfinder"
-      ]
-    },
-    {
-      "key": "73980b48f77d8955cc78753f9106f3b9796550d5",
-      "title": "Reconnaissance Man | The Glass Cannon Podcast Giantslayer E142 | Pathfinder 1E",
-      "published_at": "2018-02-13T05:00:00+00:00",
-      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/reconnaissance-man-the-glass-cannon-podcast-giantslayer-e142-pathfinder-1e-lxRvj8C5",
-      "description": "Having located the secret giant training camp at Skirgaard, the heroes must quickly devise a plan of action on how best to proceed. For more podcasts and livestreams, visit glasscannonnetwork.com . To become an official member of the Naish, subscribe today at http://www.jointhenaish.com . Want to be a part of Glass Cannon Nation? Follow us at twitter.com/glasscannonpod instagram.com/theglasscannon facebook.com/glasscannonnetwork tiktok.com/@glasscannonnetwork Get the best apparel and gaming accessories in the biz at https://glasscannonnetwork.com/store If you enjoyed this, we have several other series featuring Call of Cthulhu - Time For Chaos Delta Green - Get in the Trunk Pathfinder 2E - Glass Cannon Live! Strange Aeons Pathfinder 1E - Legacy of the Ancients Traveller - Voyagers of the Jump and so much more! Join us every Thursday night for Campaign Two of The Glass Cannon Podcast – a playthrough of the Pathfinder 2E Gatewalkers Adventure Path! Videos premiere on YouTube Thursday nights at 8PM ET with a companion podcast available at midnight. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "image_url": null,
-      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/748ecef1-85d6-493c-a449-7a4711a6cefe/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=748ecef1-85d6-493c-a449-7a4711a6cefe&feed=UTUNOAis",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "68160692",
-      "itunes_duration": "01:10:25",
-      "speakers": [],
-      "topics": [
-        "reconnaissance",
-        "glass",
-        "cannon",
-        "podcast",
-        "giantslayer",
-        "pathfinder"
-      ]
-    },
-    {
-      "key": "f2cb512247edae6f9367a5c2afd8518823c1df69",
-      "title": "Climbs and Misdemeanors | The Glass Cannon Podcast Giantslayer E141 | Pathfinder 1E",
-      "published_at": "2018-02-06T05:00:00+00:00",
-      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/climbs-and-misdemeanors-the-glass-cannon-podcast-giantslayer-e141-pathfinder-1e-Hb8MrF3F",
-      "description": "Having narrowly avoided an unnatural disaster, the party must now find their way to to the hidden mountain plateau where Skirgaard allegedly lies. For more podcasts and livestreams, visit glasscannonnetwork.com . To become an official member of the Naish, subscribe today at http://www.jointhenaish.com . Want to be a part of Glass Cannon Nation? Follow us at twitter.com/glasscannonpod instagram.com/theglasscannon facebook.com/glasscannonnetwork tiktok.com/@glasscannonnetwork Get the best apparel and gaming accessories in the biz at https://glasscannonnetwork.com/store If you enjoyed this, we have several other series featuring Call of Cthulhu - Time For Chaos Delta Green - Get in the Trunk Pathfinder 2E - Glass Cannon Live! Strange Aeons Pathfinder 1E - Legacy of the Ancients Traveller - Voyagers of the Jump and so much more! Join us every Thursday night for Campaign Two of The Glass Cannon Podcast – a playthrough of the Pathfinder 2E Gatewalkers Adventure Path! Videos premiere on YouTube Thursday nights at 8PM ET with a companion podcast available at midnight. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "image_url": null,
-      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/3608ddd1-0c3b-44db-bbb4-fd2b5ede94d2/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=3608ddd1-0c3b-44db-bbb4-fd2b5ede94d2&feed=UTUNOAis",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "65949672",
-      "itunes_duration": "01:08:06",
-      "speakers": [],
-      "topics": [
-        "climb",
-        "misdemeanors",
-        "glass",
-        "cannon",
-        "podcast",
-        "giantslayer",
-        "pathfinder"
-      ]
-    },
-    {
-      "key": "2fece11b1b174420682b480daa1ef139100b875d",
-      "title": "Toad to Perdition | The Glass Cannon Podcast Giantslayer E140 | Pathfinder 1E",
-      "published_at": "2018-01-30T05:00:00+00:00",
-      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/toad-to-perdition-the-glass-cannon-podcast-giantslayer-e140-pathfinder-1e-G4LmJ_I1",
-      "description": "The party arrives at the base of the mountain where Skirgaard appears on their map, but the ascent to the plateau is more treacherous than it appears. For more podcasts and livestreams, visit glasscannonnetwork.com . To become an official member of the Naish, subscribe today at http://www.jointhenaish.com . Want to be a part of Glass Cannon Nation? Follow us at twitter.com/glasscannonpod instagram.com/theglasscannon facebook.com/glasscannonnetwork tiktok.com/@glasscannonnetwork Get the best apparel and gaming accessories in the biz at https://glasscannonnetwork.com/store If you enjoyed this, we have several other series featuring Call of Cthulhu - Time For Chaos Delta Green - Get in the Trunk Pathfinder 2E - Glass Cannon Live! Strange Aeons Pathfinder 1E - Legacy of the Ancients Traveller - Voyagers of the Jump and so much more! Join us every Thursday night for Campaign Two of The Glass Cannon Podcast – a playthrough of the Pathfinder 2E Gatewalkers Adventure Path! Videos premiere on YouTube Thursday nights at 8PM ET with a companion podcast available at midnight. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "image_url": null,
-      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/f00082b6-fa69-4e55-bbda-efa07ada0f46/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=f00082b6-fa69-4e55-bbda-efa07ada0f46&feed=UTUNOAis",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "68731610",
-      "itunes_duration": "01:11:00",
-      "speakers": [],
-      "topics": [
-        "toad",
-        "perdition",
-        "glass",
-        "cannon",
-        "podcast",
-        "giantslayer",
-        "pathfinder"
-      ]
-    },
-    {
-      "key": "72e9ccb34e6fd60d8a61fc42f1dc1ae502a262ce",
-      "title": "Hit Me With Your Head Shot | The Glass Cannon Podcast Giantslayer E139 | Pathfinder 1E",
-      "published_at": "2018-01-23T05:00:00+00:00",
-      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/hit-me-with-your-head-shot-the-glass-cannon-podcast-giantslayer-e139-pathfinder-1e-80iYVpLT",
-      "description": "A strange creature in the wilderness makes a demand the party cannot possibly agree to! For more podcasts and livestreams, visit glasscannonnetwork.com . To become an official member of the Naish, subscribe today at http://www.jointhenaish.com . Want to be a part of Glass Cannon Nation? Follow us at twitter.com/glasscannonpod instagram.com/theglasscannon facebook.com/glasscannonnetwork tiktok.com/@glasscannonnetwork Get the best apparel and gaming accessories in the biz at https://glasscannonnetwork.com/store If you enjoyed this, we have several other series featuring Call of Cthulhu - Time For Chaos Delta Green - Get in the Trunk Pathfinder 2E - Glass Cannon Live! Strange Aeons Pathfinder 1E - Legacy of the Ancients Traveller - Voyagers of the Jump and so much more! Join us every Thursday night for Campaign Two of The Glass Cannon Podcast – a playthrough of the Pathfinder 2E Gatewalkers Adventure Path! Videos premiere on YouTube Thursday nights at 8PM ET with a companion podcast available at midnight. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "image_url": null,
-      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/0893767e-eeee-4181-9f93-716499bce882/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=0893767e-eeee-4181-9f93-716499bce882&feed=UTUNOAis",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "75935951",
-      "itunes_duration": "01:18:30",
-      "speakers": [],
-      "topics": [
-        "head",
-        "shot",
-        "glass",
-        "cannon",
-        "podcast",
-        "giantslayer",
-        "pathfinder"
-      ]
     }
   ]
 }
@@ -22496,25 +22496,36 @@
 - 2022-05-03 — Every Death You Snake | The Glass Cannon Podcast Giantslayer E324 | Pathfinder 1E
 - 2022-04-29 — Just Your Basic B&E | Haunted City S1 E10 | Blades in the Dark — speakers: Haunted City
 - 2022-04-22 — Introducing Ekeprag Wodi | Haunted City S1 E9 | Blades in the Dark — speakers: Ekeprag Wodi
+- 2022-04-17 — The Second Arrakis | Inherit the Sand Episode 10 | Dune: Adventures in the Imperium
 - 2022-04-15 — Demons and Detectives | Haunted City S1 E8 | Blades in the Dark — speakers: Haunted City
 - 2022-04-12 — A Jimmer of Hope | The Glass Cannon Podcast Giantslayer E323 | Pathfinder 1E — speakers: Ironcloud Keep
+- 2022-04-10 — Escape from Dune | Inherit the Sand Episode 9 | Dune: Adventures in the Imperium — speakers: Imperium House Houdin
 - 2022-04-08 — Downtime Delirium | Haunted City S1 E7 | Blades in the Dark — speakers: Downtime Delirium, Haunted City
 - 2022-04-05 — Gone with the Skinned | The Glass Cannon Podcast Giantslayer E322 | Pathfinder 1E
+- 2022-04-03 — The Way of the Fremen | Inherit the Sand Episode 8 | Dune: Adventures in the Imperium
 - 2022-04-01 — Science and Sabotage | Haunted City S1 E6 | Blades in the Dark — speakers: Haunted City
 - 2022-03-29 — Coyne Flip | The Glass Cannon Podcast Giantslayer E321 | Pathfinder 1E — speakers: Coyne Flip, Ironcloud Keep
+- 2022-03-27 — Intrigue in Arrakeen | Inherit the Sand Episode 7 | Dune: Adventures in the Imperium
 - 2022-03-25 — Death and Downtime | Haunted City S1 E5 | Blades in the Dark — speakers: Haunted City
 - 2022-03-22 — Hand Theft Auto | The Glass Cannon Podcast Giantslayer E320 | Pathfinder 1E
+- 2022-03-20 — Back to the Desert | Inherit the Sand Episode 6 | Dune: Adventures in the Imperium
 - 2022-03-18 — Unsafe Deposit Box | Haunted City S1 E4 | Blades in the Dark
 - 2022-03-15 — Free Will? Roc You? | The Glass Cannon Podcast Giantslayer E319 | Pathfinder 1E
+- 2022-03-13 — How I Threat Your Mother | Inherit the Sand Episode 5 | Dune: Adventures in the Imperium
 - 2022-03-11 — Downtime in the Dusk | Haunted City S1 E3 | Blades in the Dark — speakers: Haunted City
 - 2022-03-08 — Between a Roc and a Hard Place | The Glass Cannon Podcast Giantslayer E318 | Pathfinder 1E — speakers: Hard Place
+- 2022-03-06 — Sand on the Run | Inherit the Sand Episode 4 | Dune: Adventures in the Imperium
 - 2022-03-04 — Electroplasm Heist | Haunted City S1 E2 | Blades in the Dark — speakers: Electroplasm Heist, Haunted City
 - 2022-03-01 — Some Dying, a Witch and Her Wardrobe | The Glass Cannon Podcast Giantslayer E317 | Pathfinder 1E — speakers: Some Dying
+- 2022-02-27 — Face Dances with Wolves | Inherit the Sand Episode 3 | Dune: Adventures in the Imperium
 - 2022-02-25 — Enter the Dusk | Haunted City S1 E1 | Blades in the Dark — speakers: Abubakar Salim, Josephine McAdam
 - 2022-02-22 — Skies Wide Shut | The Glass Cannon Podcast Giantslayer E316 | Pathfinder 1E — speakers: Skies Wide Shut
+- 2022-02-20 — House of Guards | Inherit the Sand Episode 2 | Dune: Adventures in the Imperium
 - 2022-02-15 — Fear Window | The Glass Cannon Podcast Giantslayer E315 | Pathfinder 1E
+- 2022-02-13 — A Plight at the Opera | Inherit the Sand Episode 1 | Dune: Adventures in the Imperium
 - 2022-02-08 — Chapeled Condition | The Glass Cannon Podcast Giantslayer E314 | Pathfinder 1E
 - 2022-02-01 — Hero Gravity | The Glass Cannon Podcast Giantslayer E313 | Pathfinder 1E
+- 2022-02-01 — Begin the Houdin | Inherit the Sand Episode 0 | Dune: Adventures in the Imperium — speakers: Frank Herbert
 - 2022-01-25 — Forget Me Knot | The Glass Cannon Podcast Giantslayer E312 | Pathfinder 1E
 - 2022-01-18 — Face the Rainbow 4: Something Wicked This Spray Comes | The Glass Cannon Podcast Giantslayer E311 | Pathfinder 1E
 - 2022-01-11 — Face the Rainbow 3: Snake and the Gat Man | The Glass Cannon Podcast Giantslayer E310 | Pathfinder 1E — speakers: Gat Man
@@ -22719,14 +22730,3 @@
 - 2018-04-24 — Resize Doesn't Matter | The Glass Cannon Podcast Giantslayer E152 | Pathfinder 1E
 - 2018-04-17 — Heavy Is the Head That Wears the Crayon | The Glass Cannon Podcast Giantslayer E151 | Pathfinder 1E
 - 2018-04-10 — Shrine On You Crazy Diamond | The Glass Cannon Podcast Giantslayer E150 | Pathfinder 1E
-- 2018-04-03 — Ready, Willing and Stable | The Glass Cannon Podcast Giantslayer E149 | Pathfinder 1E
-- 2018-03-27 — Brewer Discretion Advised | The Glass Cannon Podcast Giantslayer E148 | Pathfinder 1E
-- 2018-03-20 — Spy Another Day | The Glass Cannon Podcast Giantslayer E147 | Pathfinder 1E
-- 2018-03-13 — The Battle of Silo | The Glass Cannon Podcast Giantslayer E146 | Pathfinder 1E
-- 2018-03-06 — Sex, Bugs and Stalking Trolls | The Glass Cannon Podcast Giantslayer E145 | Pathfinder 1E
-- 2018-02-27 — All Along the Botchtower | The Glass Cannon Podcast Giantslayer E144 | Pathfinder 1E — speakers: All Along
-- 2018-02-20 — Knowledge Is Tower | The Glass Cannon Podcast Giantslayer E143 | Pathfinder 1E
-- 2018-02-13 — Reconnaissance Man | The Glass Cannon Podcast Giantslayer E142 | Pathfinder 1E
-- 2018-02-06 — Climbs and Misdemeanors | The Glass Cannon Podcast Giantslayer E141 | Pathfinder 1E
-- 2018-01-30 — Toad to Perdition | The Glass Cannon Podcast Giantslayer E140 | Pathfinder 1E
-- 2018-01-23 — Hit Me With Your Head Shot | The Glass Cannon Podcast Giantslayer E139 | Pathfinder 1E

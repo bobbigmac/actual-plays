@@ -2,9 +2,9 @@
 
 - slug: `natural-six`
 - source: `https://feeds.acast.com/public/shows/natural-six`
-- fetched_at: `2026-11-24T23:56:11+00:00`
-- checked_at: `2026-11-24T23:56:11+00:00`
-- etag: `"djEuMi4wOjE3OTU1NTA0Mzk0NzY="`
+- fetched_at: `2026-12-02T02:54:17+00:00`
+- checked_at: `2026-12-02T02:54:17+00:00`
+- etag: `"djEuMi4wOjE3OTYxNTUyMzk4ODE="`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://shows.acast.com/natural-six",
   "description": "Dungeons & Dragons 5e Actual Play",
   "image_url": "https://assets.pippa.io/shows/65de51ac5568ae001627fe39/1712568369965-6c55533b9dba4cdc3e5f90b179737451.jpeg",
-  "fetched_at": "2026-11-24T23:56:11+00:00",
+  "fetched_at": "2026-12-02T02:54:17+00:00",
   "owners": [
     "Harry McEntire",
     "Ben Starr",
@@ -31,6 +31,30 @@
     "entertainment"
   ],
   "episodes": [
+    {
+      "key": "65784d00e9d96b8f4172d08abf9a25a3d892d63c",
+      "title": "Action Surge Episode 68",
+      "published_at": "2026-12-01T20:00:00+00:00",
+      "link": "https://shows.acast.com/natural-six/episodes/action-surge-episode-68",
+      "description": "Four heads are better than six and that’s exactly what this action surge promises to deliver. With Alex and Ben gone, Harry, Hollie, Aoife and Doug are left to Surge some Actions. --- Support us on Patreon! https://www.patreon.com/naturalsix Join our Discord! https://discord.gg/HNV56DADnJ Follow us on Twitter: https://www.twitter.com/naturalsix Follow us on Instagram: https://www.instagram.com/natural_six Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/65de51ac5568ae001627fe39/1712568369965-6c55533b9dba4cdc3e5f90b179737451.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/open/s/65de51ac5568ae001627fe39/e/6b03a31d8e8174f983ad3b51/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "58969539",
+      "itunes_duration": "40:56",
+      "speakers": [
+        "Harry McEntire",
+        "Ben Starr",
+        "Hollie Bennett",
+        "Alex Jordan",
+        "Aoife Wilson",
+        "Doug Cockle"
+      ],
+      "topics": [
+        "action",
+        "surge"
+      ]
+    },
     {
       "key": "03566665842c334b70958e2b02414d36bd0cae19",
       "title": "Ep. 68 Another Breakthrough",
@@ -3541,6 +3565,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-01 — Action Surge Episode 68 — speakers: Harry McEntire, Ben Starr, Hollie Bennett, Alex Jordan, Aoife Wilson, Doug Cockle
 - 2026-11-24 — Ep. 68 Another Breakthrough — speakers: Another Breakthrough Exclamations, Harry McEntire, Ben Starr, Hollie Bennett, Alex Jordan, Aoife Wilson, Doug Cockle
 - 2026-11-17 — Action Surge Episode 67 — speakers: Harry McEntire, Ben Starr, Hollie Bennett, Alex Jordan, Aoife Wilson, Doug Cockle
 - 2026-11-10 — Ep. 67 Elections and Exaltations — speakers: Exaltations Raised, Harry McEntire, Ben Starr, Hollie Bennett, Alex Jordan, Aoife Wilson, Doug Cockle
