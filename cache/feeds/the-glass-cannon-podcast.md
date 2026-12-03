@@ -2,10 +2,10 @@
 
 - slug: `the-glass-cannon-podcast`
 - source: `https://feeds.megaphone.fm/QCD8414694967`
-- fetched_at: `2026-12-02T02:54:17+00:00`
-- checked_at: `2026-12-02T02:54:17+00:00`
-- etag: `"74f452c113ba8435f7aea3be5c2c27b6"`
-- last_modified: `Tue, 01 Dec 2026 19:37:41 GMT`
+- fetched_at: `2026-12-03T02:33:33+00:00`
+- checked_at: `2026-12-03T02:33:33+00:00`
+- etag: `"fe1b87eb7ec9b7b0dc7cf4d04cb45ab3"`
+- last_modified: `Wed, 02 Dec 2026 05:00:44 GMT`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://the-glass-cannon-podcast.simplecast.com",
   "description": "Welcome to the Glass Cannon Podcast! In the spirit of old-school D&D, a collection of comedians, actors and super-nerds come together to create what is widely considered to be the gold standard of actual play podcasts. Interweaving immersive storytelling with irreverent, improvised humor, the Glass Cannon Podcast delivers, like no other, the experience of what it's really like to sit around a table rolling dice and busting chops with your best buds. Here you will find our original 326 plus episode complete campaign of the Pathfinder 1E Giantslayer Adventure Path, our brand new and highly anticipated Shadowdark campaign, our complete Pathfinder 2E Gatewalkers campaign, our Call of Cthulhu 7E Masks of Nyarlathotep series Time For Chaos currently in its third season, our 2025 Glass Cannon Live! tour featuring the Pathfinder 2E homebrew Ascension campaign, our ongoing Glass Cannon Live! tour of the Pathfinder 1E Strange Aeons Adventure Path converted halfway through to Pathfinder 2E and so much more!",
   "image_url": "https://image.simplecastcdn.com/images/8205897d-9648-4dfc-b506-ebc10f4e89c8/46109deb-f36d-4541-b12d-b5599c7ce340/3000x3000/gcp_sotb_podcast_platforms_graphic.jpg?aid=rss_feed",
-  "fetched_at": "2026-12-02T02:54:17+00:00",
+  "fetched_at": "2026-12-03T02:33:33+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -26,6 +26,26 @@
     "actual-play"
   ],
   "episodes": [
+    {
+      "key": "05db926175ce870e7f2a7649b9755a3b0a4c7eaa",
+      "title": "In the Tomb | The Secret Fire Chapter 5 | The One Ring RPG",
+      "published_at": "2026-12-02T05:00:00+00:00",
+      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/in-the-tomb-the-secret-fire-chapter-5-the-one-ring-rpg-lhQlklGF",
+      "description": "Lives are saved and lives are ended. The Shadow spreads as Barahil is eager to deal out death in judgement. Cast: Paula Deming, Chris Grace, Jason Charles Miller, Skid Maher, and Jared Logan Watch the video here: https://youtu.be/jjpTXkIW4BA Logo and Original Artwork by Josh Fisher Access every available episode of The Secret Fire along with exclusive podcasts, ad-free episodes, and so much more at http://www.jointhenaish.com⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "image_url": "https://image.simplecastcdn.com/images/8205897d-9648-4dfc-b506-ebc10f4e89c8/a46cae08-9a1b-4c1d-8001-0d8405bc7402/3000x3000/tsflogo_with_artsquare4k_3000x3000.jpg?aid=rss_feed",
+      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/8fc20cb6-5fe7-495c-87b8-d4ae383a131c/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=8fc20cb6-5fe7-495c-87b8-d4ae383a131c&feed=UTUNOAis",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "80335268",
+      "itunes_duration": "01:23:37",
+      "speakers": [],
+      "topics": [
+        "tomb",
+        "secret",
+        "fire",
+        "chapter",
+        "ring"
+      ]
+    },
     {
       "key": "06f3e8cd741622172dd30e855e8c22585e41b8d3",
       "title": "GCN Community Update November 30, 2026",
@@ -21699,29 +21719,6 @@
         "giantslayer",
         "pathfinder"
       ]
-    },
-    {
-      "key": "27535edc1bd53bce77f5f4f0d5bb5d87cbcbaa5a",
-      "title": "Shrine On You Crazy Diamond | The Glass Cannon Podcast Giantslayer E150 | Pathfinder 1E",
-      "published_at": "2018-04-10T16:00:00+00:00",
-      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/shrine-on-you-crazy-diamond-the-glass-cannon-podcast-giantslayer-e150-pathfinder-1e-_O2Fn5kB",
-      "description": "The party hatches a plan to strike at the morale of the camp. Will they continue to move throughout the frost giant village unseen or will their streak of victories come to a dangerous end?! For more podcasts and livestreams, visit glasscannonnetwork.com . To become an official member of the Naish, subscribe today at http://www.jointhenaish.com . Want to be a part of Glass Cannon Nation? Follow us at twitter.com/glasscannonpod instagram.com/theglasscannon facebook.com/glasscannonnetwork tiktok.com/@glasscannonnetwork Get the best apparel and gaming accessories in the biz at https://glasscannonnetwork.com/store If you enjoyed this, we have several other series featuring Call of Cthulhu - Time For Chaos Delta Green - Get in the Trunk Pathfinder 2E - Glass Cannon Live! Strange Aeons Pathfinder 1E - Legacy of the Ancients Traveller - Voyagers of the Jump and so much more! Join us every Thursday night for Campaign Two of The Glass Cannon Podcast – a playthrough of the Pathfinder 2E Gatewalkers Adventure Path! Videos premiere on YouTube Thursday nights at 8PM ET with a companion podcast available at midnight. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "image_url": null,
-      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/2a0c2cd8-6b0e-4cd2-a6b8-13968d0c3f4a/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=2a0c2cd8-6b0e-4cd2-a6b8-13968d0c3f4a&feed=UTUNOAis",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "64261618",
-      "itunes_duration": "01:06:21",
-      "speakers": [],
-      "topics": [
-        "shrine",
-        "crazy",
-        "diamond",
-        "glass",
-        "cannon",
-        "podcast",
-        "giantslayer",
-        "pathfinder"
-      ]
     }
   ]
 }
@@ -21730,6 +21727,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-02 — In the Tomb | The Secret Fire Chapter 5 | The One Ring RPG
 - 2026-11-30 — GCN Community Update November 30, 2026 — speakers: Community Update November
 - 2026-11-30 — Raven's Roost | Blood of the Wild S1 E50 | Pathfinder 2E Quest for the Frozen Flame — speakers: Frozen Flame Things
 - 2026-11-28 — Spill the Tea | Time For Chaos S4 E19 | Call of Cthulhu Masks of Nyarlathotep
@@ -22729,4 +22727,3 @@
 - 2018-05-01 — Mine Games | The Glass Cannon Podcast Giantslayer E153 | Pathfinder 1E
 - 2018-04-24 — Resize Doesn't Matter | The Glass Cannon Podcast Giantslayer E152 | Pathfinder 1E
 - 2018-04-17 — Heavy Is the Head That Wears the Crayon | The Glass Cannon Podcast Giantslayer E151 | Pathfinder 1E
-- 2018-04-10 — Shrine On You Crazy Diamond | The Glass Cannon Podcast Giantslayer E150 | Pathfinder 1E

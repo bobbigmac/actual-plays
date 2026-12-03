@@ -2,9 +2,9 @@
 
 - slug: `roll-britannia-a-british-dungeons-dragons-5e-podcast`
 - source: `https://feeds.acast.com/public/shows/68b7ebdab4b4b9b3d2c1a6d9`
-- fetched_at: `2026-11-25T08:45:57+00:00`
-- checked_at: `2026-11-25T08:45:57+00:00`
-- etag: `"djEuMi4wOjE3OTU1OTM2Mzk4MzU="`
+- fetched_at: `2026-12-03T02:33:33+00:00`
+- checked_at: `2026-12-03T02:33:33+00:00`
+- etag: `"djEuMi4wOjE3OTYxOTg0Mzk2OTc="`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://www.rollbritannia.co.uk/",
   "description": "A British DnD 5e comedy podcast from 6 Brits, with little to no experience in dungeons or dragons. Join James (the DM), Tom (Keth Frostiron), Chip (Jeff Silverbow), Paul (Malrus Tosscoble), and Alex (Derek Normalbeard) on their pirate adventure, as...",
   "image_url": "https://assets.pippa.io/shows/68b7ebdab4b4b9b3d2c1a6d9/1759143365291-108eb10a-a959-46b8-804d-998001513db8.jpeg",
-  "fetched_at": "2026-11-25T08:45:57+00:00",
+  "fetched_at": "2026-12-03T02:33:33+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -26,6 +26,23 @@
     "ttrpg/dnd"
   ],
   "episodes": [
+    {
+      "key": "59c8a5e18b6039780a473ed3ebd4559895dacfe9",
+      "title": "Ep. 359: Jammed - The Red Light Is On | #DND",
+      "published_at": "2026-12-02T08:00:00+00:00",
+      "link": "https://www.rollbritannia.co.uk/",
+      "description": "In this Dungeons and Dragons adventure, the crew moves through deserted corridors and half-glimpsed television sets, carrying plans that could change the future and a bomb hidden somewhere considerably less conventional. As the Dice turn, a search for access becomes tangled with Violet’s past, an unexpectedly maternal shark, and a man she has spent years hoping to find. Yet even reunions are rarely what they appear to be, particularly when the cameras are already rolling. Now the party is divided between the machinery behind the broadcast and the bright lights in front of it. In this DnD story, one group carries an unconscious secret through the corridors while another steps willingly into the public eye. Somewhere beyond the studio walls, the Grand Tower waits — and whatever happens next may be witnessed by far more people than anyone intended. What does Reginald Snap know that made finding him feel almost too easy? And when the cameras turn towards the stage, who will really be controlling the broadcast? There's only one way to find out, grab your Dnd Dice, join Dungeon Master James , Alex ( Lance Goodthrust ), Chip ( Feets Duo ) and Special Guests from Roll From the Hip , Tom Mayo ( Lady Violence ) and Tom Midgely ( Togali ) and Roll Britannia. LIVE Events https://www.rollbritannia.co.uk/live | Patreon ⁠⁠⁠⁠⁠⁠⁠⁠⁠http://www.patreon.com/rollbritannia⁠⁠⁠⁠⁠⁠⁠⁠⁠ | Feedspot https://podcast.feedspot.com/dnd_podcasts/ | Sound & music by Syrinscape: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://syrinscape.com/attributions/?id=142440 ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ | Roll Britannia is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast ©Wizards of the Coast LLC. Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/68b7ebdab4b4b9b3d2c1a6d9/1794864180293-d9e4e510-8aa8-4398-85ab-161dc1d93d09.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/open/s/68b7ebdab4b4b9b3d2c1a6d9/e/6ac7d037d3bfab176ee75f29/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "51985345",
+      "itunes_duration": "54:09",
+      "speakers": [],
+      "topics": [
+        "jammed",
+        "light"
+      ]
+    },
     {
       "key": "f3321ae05ffbd559c0f02d30f0a9c2c3625471a1",
       "title": "Ep. 358: Jammed - We’re Going Into a Tunnel | #DND",
@@ -8335,6 +8352,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-02 — Ep. 359: Jammed - The Red Light Is On | #DND
 - 2026-11-25 — Ep. 358: Jammed - We’re Going Into a Tunnel | #DND — speakers: Jammed We’re
 - 2026-11-18 — Ep. 357: Jammed - The Flying Danishman | #DND
 - 2026-11-11 — Ep. 356: Jammed - Hand Over the Old Planny Poos | #DND
