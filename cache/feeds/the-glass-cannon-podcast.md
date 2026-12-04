@@ -2,10 +2,10 @@
 
 - slug: `the-glass-cannon-podcast`
 - source: `https://feeds.megaphone.fm/QCD8414694967`
-- fetched_at: `2026-12-03T02:33:33+00:00`
-- checked_at: `2026-12-03T02:33:33+00:00`
-- etag: `"fe1b87eb7ec9b7b0dc7cf4d04cb45ab3"`
-- last_modified: `Wed, 02 Dec 2026 05:00:44 GMT`
+- fetched_at: `2026-12-04T14:59:19+00:00`
+- checked_at: `2026-12-04T14:59:19+00:00`
+- etag: `"fd6972a373a213354ba1a3313db6511a"`
+- last_modified: `Fri, 04 Dec 2026 05:01:05 GMT`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://the-glass-cannon-podcast.simplecast.com",
   "description": "Welcome to the Glass Cannon Podcast! In the spirit of old-school D&D, a collection of comedians, actors and super-nerds come together to create what is widely considered to be the gold standard of actual play podcasts. Interweaving immersive storytelling with irreverent, improvised humor, the Glass Cannon Podcast delivers, like no other, the experience of what it's really like to sit around a table rolling dice and busting chops with your best buds. Here you will find our original 326 plus episode complete campaign of the Pathfinder 1E Giantslayer Adventure Path, our brand new and highly anticipated Shadowdark campaign, our complete Pathfinder 2E Gatewalkers campaign, our Call of Cthulhu 7E Masks of Nyarlathotep series Time For Chaos currently in its third season, our 2025 Glass Cannon Live! tour featuring the Pathfinder 2E homebrew Ascension campaign, our ongoing Glass Cannon Live! tour of the Pathfinder 1E Strange Aeons Adventure Path converted halfway through to Pathfinder 2E and so much more!",
   "image_url": "https://image.simplecastcdn.com/images/8205897d-9648-4dfc-b506-ebc10f4e89c8/46109deb-f36d-4541-b12d-b5599c7ce340/3000x3000/gcp_sotb_podcast_platforms_graphic.jpg?aid=rss_feed",
-  "fetched_at": "2026-12-03T02:33:33+00:00",
+  "fetched_at": "2026-12-04T14:59:19+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -26,6 +26,31 @@
     "actual-play"
   ],
   "episodes": [
+    {
+      "key": "9ee18018b88167f4a857fdb0c93ffc3c8ce456bc",
+      "title": "Beneath the Stone | The Glass Cannon Podcast: Shadows of the Broken E7 | Shadowdark RPG",
+      "published_at": "2026-12-04T05:00:00+00:00",
+      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/beneath-the-stone-the-glass-cannon-podcast-shadows-of-the-broken-e7-shadowdark-rpg-g9kyTxdL",
+      "description": "Lady Marzipan runs into a dangerous encounter as the rest of the heroes plot to discover what is hidden beneath the Lankshorn church. Watch the video here: https://youtu.be/CdtnkiYJKjE Get BONUS CONTENT every week at ⁠ http://jointhenaish.com ⁠, including After Dark, our exclusive Glass Cannon Podcast companion where we discuss and break down the latest episode, plus ad-free episodes, exclusive podcasts, and more. Foundry VTT is the official virtual tabletop of The Glass Cannon Podcast. Get Foundry VTT and learn more about Ember and the Crucible system at https://foundryvtt.com/gcp Norse Foundry is the official dice sponsor of The Glass Cannon Podcast. Meet your random number generating needs at https://norsefoundry.com This episode is #sponsored by Underdog. Download Underdog today and get in on the action. New users can score $50 in bonus entries when you play $10. (Trading involves risk, including total loss on positions. Content is promotional and not a recommendation to trade. Terms apply. Promotion issued by affiliate. For Fantasy contests: Must be 18+ (19+ in AL, NE; 19+ in CO for some games; 21+ in AZ and VA). Concerned with your play? Call 1-800-MY-RESET or 1800-GAMBLER NY: Call the 24/7 HOPEline at 1-877-8-HOPENY or Text HOPENY.) Enter the Shadowdark at your gaming table by visiting https://www.thearcanelibrary.com/?utm_source=glasscannon Explore Dolmenwood at your own gaming table by visiting https://dolmenwood.com Enter the Shadowdark at your gaming table by visiting https://www.thearcanelibrary.com/?utm_source=glasscannon Explore Dolmenwood at your own gaming table by visiting https://dolmenwood.com Executive Producer and Gamemaster: Joe O'Brien Cast: Sydney Amanuel, Matthew Capodicasa, Skid Maher, and Kate Stamas Cinematographer: Matt Brodie Producer and Editor: Francis Mrema Audio Engineer and Graphics: CJ Paschall Production Coordinator: Michael Mooridian Quality Assurance: Brian McDermott Art Direction: Josh Fisher Intro Song: \"In the Shadowdark\" by Jason Charles Miller Performed by: Jason Charles Miller with Sydney Amanuel Listen: https://open.spotify.com/album/0XO66TJKfOznx575cVIHEV?si=Zo3QMDwAR2in_0g6tge96A&nd=1&dlsi=6333aeb5b Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "image_url": "https://image.simplecastcdn.com/images/8205897d-9648-4dfc-b506-ebc10f4e89c8/2a178a86-11a8-492b-a9c4-edda3af24513/3000x3000/gcp_4007_podcast.png?aid=rss_feed",
+      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/351a5a85-c444-4987-9b8b-1bfca6a014dc/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=351a5a85-c444-4987-9b8b-1bfca6a014dc&feed=UTUNOAis",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "79469155",
+      "itunes_duration": "01:22:46",
+      "speakers": [
+        "Shadowdark Rpg",
+        "Lady Marzipan"
+      ],
+      "topics": [
+        "stone",
+        "glass",
+        "cannon",
+        "podcast",
+        "shadow",
+        "broken",
+        "shadowdark"
+      ]
+    },
     {
       "key": "05db926175ce870e7f2a7649b9755a3b0a4c7eaa",
       "title": "In the Tomb | The Secret Fire Chapter 5 | The One Ring RPG",
@@ -21696,29 +21721,6 @@
         "giantslayer",
         "pathfinder"
       ]
-    },
-    {
-      "key": "0d680699a73f9e1a866437b50df69b09e67b3b9d",
-      "title": "Heavy Is the Head That Wears the Crayon | The Glass Cannon Podcast Giantslayer E151 | Pathfinder 1E",
-      "published_at": "2018-04-17T04:00:00+00:00",
-      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/heavy-is-the-head-that-wears-the-crayon-the-glass-cannon-podcast-giantslayer-e151-pathfinder-1e-rDYhvQVs",
-      "description": "A rash decision leaves the party surrounded on two fronts with nowhere to hide! For more podcasts and livestreams, visit glasscannonnetwork.com . To become an official member of the Naish, subscribe today at http://www.jointhenaish.com . Want to be a part of Glass Cannon Nation? Follow us at twitter.com/glasscannonpod instagram.com/theglasscannon facebook.com/glasscannonnetwork tiktok.com/@glasscannonnetwork Get the best apparel and gaming accessories in the biz at https://glasscannonnetwork.com/store If you enjoyed this, we have several other series featuring Call of Cthulhu - Time For Chaos Delta Green - Get in the Trunk Pathfinder 2E - Glass Cannon Live! Strange Aeons Pathfinder 1E - Legacy of the Ancients Traveller - Voyagers of the Jump and so much more! Join us every Thursday night for Campaign Two of The Glass Cannon Podcast – a playthrough of the Pathfinder 2E Gatewalkers Adventure Path! Videos premiere on YouTube Thursday nights at 8PM ET with a companion podcast available at midnight. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "image_url": null,
-      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/8a0f8f3f-ec82-44e8-b50d-87b9266c1e04/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=8a0f8f3f-ec82-44e8-b50d-87b9266c1e04&feed=UTUNOAis",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "79835515",
-      "itunes_duration": "01:22:34",
-      "speakers": [],
-      "topics": [
-        "heavy",
-        "head",
-        "crayon",
-        "glass",
-        "cannon",
-        "podcast",
-        "giantslayer",
-        "pathfinder"
-      ]
     }
   ]
 }
@@ -21727,6 +21729,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-04 — Beneath the Stone | The Glass Cannon Podcast: Shadows of the Broken E7 | Shadowdark RPG — speakers: Shadowdark Rpg, Lady Marzipan
 - 2026-12-02 — In the Tomb | The Secret Fire Chapter 5 | The One Ring RPG
 - 2026-11-30 — GCN Community Update November 30, 2026 — speakers: Community Update November
 - 2026-11-30 — Raven's Roost | Blood of the Wild S1 E50 | Pathfinder 2E Quest for the Frozen Flame — speakers: Frozen Flame Things
@@ -22726,4 +22729,3 @@
 - 2018-05-08 — Cloudy with a Chance of Mess Hall | The Glass Cannon Podcast Giantslayer E154 | Pathfinder 1E
 - 2018-05-01 — Mine Games | The Glass Cannon Podcast Giantslayer E153 | Pathfinder 1E
 - 2018-04-24 — Resize Doesn't Matter | The Glass Cannon Podcast Giantslayer E152 | Pathfinder 1E
-- 2018-04-17 — Heavy Is the Head That Wears the Crayon | The Glass Cannon Podcast Giantslayer E151 | Pathfinder 1E
