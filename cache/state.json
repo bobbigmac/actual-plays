@@ -250,8 +250,8 @@
       "etag": "\"djEuMi4wOjE3OTYxNDQ0Mzk0Nzc=\""
     },
     "worlds-beyond-number": {
-      "last_checked_at": "2026-12-04T22:33:39+00:00",
-      "last_checked_unix": 1796423621,
+      "last_checked_at": "2026-12-05T07:58:44+00:00",
+      "last_checked_unix": 1796457527,
       "etag": "\"47087ad53eea4677a7c6717fd8f83070\"",
       "last_modified": "Tue, 24 Nov 2026 10:00:23 GMT"
     },
@@ -260,8 +260,8 @@
       "last_checked_unix": 1790746803
     },
     "dodoborne-a-daggerheart-actual-play-podcast": {
-      "last_checked_at": "2026-12-04T22:33:39+00:00",
-      "last_checked_unix": 1796423621,
+      "last_checked_at": "2026-12-05T07:58:44+00:00",
+      "last_checked_unix": 1796457528,
       "etag": "W/\"91e44761f594e4711c6e1fe9af69ee45\"",
       "last_modified": "Tue, 17 Nov 2026 22:01:25 GMT"
     },
@@ -285,8 +285,8 @@
       "consecutive_failures": 0
     },
     "dumbgeons-and-dragons-a-funny-rules-light-d-d-actual-play-podcast": {
-      "last_checked_at": "2026-12-04T22:33:39+00:00",
-      "last_checked_unix": 1796423621,
+      "last_checked_at": "2026-12-05T07:58:44+00:00",
+      "last_checked_unix": 1796457528,
       "last_modified": "Wed, 02 Dec 2026 08:00:00 GMT",
       "consecutive_failures": 0
     },
@@ -308,8 +308,8 @@
       "last_modified": "Mon, 30 Nov 2026 00:36:40 GMT"
     },
     "friends-at-the-table": {
-      "last_checked_at": "2026-12-04T22:33:39+00:00",
-      "last_checked_unix": 1796423622,
+      "last_checked_at": "2026-12-05T07:58:44+00:00",
+      "last_checked_unix": 1796457528,
       "etag": "\"34a0363d2786247b1ac2f7ba924095c3\"",
       "last_modified": "Wed, 25 Nov 2026 00:56:03 GMT"
     },
@@ -409,8 +409,8 @@
       "last_modified": "Sat, 06 Dec 2025 17:09:19 GMT"
     },
     "legendlark": {
-      "last_checked_at": "2026-12-04T22:33:39+00:00",
-      "last_checked_unix": 1796423623,
+      "last_checked_at": "2026-12-05T07:58:44+00:00",
+      "last_checked_unix": 1796457529,
       "etag": "W/\"12341e-nT0zTWrDKxOBU5onRLN1jasZ+UQ\"",
       "consecutive_failures": 0,
       "last_modified": "Thu, 26 Nov 2026 22:06:38 GMT"
@@ -463,8 +463,8 @@
       "disabled_reason": "3 consecutive failures"
     },
     "archives-fandible-actual-play-podcast": {
-      "last_checked_at": "2026-12-04T22:33:39+00:00",
-      "last_checked_unix": 1796423622,
+      "last_checked_at": "2026-12-05T07:58:44+00:00",
+      "last_checked_unix": 1796457528,
       "etag": "\"39c10df96207567a408c895e24dd58e6\"",
       "consecutive_failures": 0
     },
@@ -565,8 +565,8 @@
       "last_modified": "Mon, 11 May 2026 10:05:55 GMT"
     },
     "tales-from-the-stinky-dragon": {
-      "last_checked_at": "2026-12-04T22:33:39+00:00",
-      "last_checked_unix": 1796423622,
+      "last_checked_at": "2026-12-05T07:58:44+00:00",
+      "last_checked_unix": 1796457528,
       "last_modified": "Wed, 25 Nov 2026 08:19:44 GMT"
     },
     "taking-initiative": {
@@ -576,8 +576,8 @@
       "last_modified": "Fri, 29 May 2026 14:51:13 GMT"
     },
     "the-adventure-zone": {
-      "last_checked_at": "2026-12-04T22:33:39+00:00",
-      "last_checked_unix": 1796423622,
+      "last_checked_at": "2026-12-05T07:58:44+00:00",
+      "last_checked_unix": 1796457528,
       "etag": "\"653df72cd1de28eccfc38222e8afc511\"",
       "last_modified": "Thu, 26 Nov 2026 12:00:32 GMT"
     },
@@ -606,8 +606,8 @@
       "consecutive_failures": 0
     },
     "the-damage-guild-a-pathfinder-2e-podcast": {
-      "last_checked_at": "2026-12-04T22:33:39+00:00",
-      "last_checked_unix": 1796423623,
+      "last_checked_at": "2026-12-05T07:58:44+00:00",
+      "last_checked_unix": 1796457529,
       "last_modified": "Mon, 23 Nov 2026 05:01:00 GMT",
       "consecutive_failures": 0
     },
@@ -623,14 +623,14 @@
       "etag": "W/\"49394-93rvOhz/mk4TnDZc3ZR9MzxFgjI\""
     },
     "the-glass-cannon-podcast": {
-      "last_checked_at": "2026-12-04T14:59:19+00:00",
-      "last_checked_unix": 1796396363,
-      "last_modified": "Fri, 04 Dec 2026 05:01:05 GMT",
-      "etag": "\"fd6972a373a213354ba1a3313db6511a\""
+      "last_checked_at": "2026-12-05T07:58:44+00:00",
+      "last_checked_unix": 1796457529,
+      "last_modified": "Sat, 05 Dec 2026 05:00:42 GMT",
+      "etag": "\"09c42719d61892d8b76f4694f82e6dfb\""
     },
     "the-heresies-of-radulf-burntwine": {
-      "last_checked_at": "2026-12-04T22:33:39+00:00",
-      "last_checked_unix": 1796423623,
+      "last_checked_at": "2026-12-05T07:58:44+00:00",
+      "last_checked_unix": 1796457529,
       "last_modified": "Tue, 17 Nov 2026 02:53:55 GMT"
     },
     "the-iron-realm-mega-dungeon-crawl-dark-fantasy-solo-rpg-gaming-podcast": {
@@ -728,8 +728,8 @@
       "last_modified": "Thu, 29 Oct 2026 17:39:44 GMT"
     },
     "who-lives-who-dice": {
-      "last_checked_at": "2026-12-04T22:33:39+00:00",
-      "last_checked_unix": 1796423623,
+      "last_checked_at": "2026-12-05T07:58:44+00:00",
+      "last_checked_unix": 1796457529,
       "etag": "\"38cf2556dc0e6bb49281209eb5974297\"",
       "last_modified": "Sun, 03 May 2026 08:52:08 GMT",
       "consecutive_failures": 0
@@ -741,5 +741,5 @@
       "etag": "W/\"b031b-LD7/U/lZqze7YJg7MAgKzhv4Rjg\""
     }
   },
-  "updated_at": "2026-12-04T22:33:39+00:00"
+  "updated_at": "2026-12-05T07:58:44+00:00"
 }

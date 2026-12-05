@@ -2,10 +2,10 @@
 
 - slug: `the-glass-cannon-podcast`
 - source: `https://feeds.megaphone.fm/QCD8414694967`
-- fetched_at: `2026-12-04T14:59:19+00:00`
-- checked_at: `2026-12-04T14:59:19+00:00`
-- etag: `"fd6972a373a213354ba1a3313db6511a"`
-- last_modified: `Fri, 04 Dec 2026 05:01:05 GMT`
+- fetched_at: `2026-12-05T07:58:44+00:00`
+- checked_at: `2026-12-05T07:58:44+00:00`
+- etag: `"09c42719d61892d8b76f4694f82e6dfb"`
+- last_modified: `Sat, 05 Dec 2026 05:00:42 GMT`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://the-glass-cannon-podcast.simplecast.com",
   "description": "Welcome to the Glass Cannon Podcast! In the spirit of old-school D&D, a collection of comedians, actors and super-nerds come together to create what is widely considered to be the gold standard of actual play podcasts. Interweaving immersive storytelling with irreverent, improvised humor, the Glass Cannon Podcast delivers, like no other, the experience of what it's really like to sit around a table rolling dice and busting chops with your best buds. Here you will find our original 326 plus episode complete campaign of the Pathfinder 1E Giantslayer Adventure Path, our brand new and highly anticipated Shadowdark campaign, our complete Pathfinder 2E Gatewalkers campaign, our Call of Cthulhu 7E Masks of Nyarlathotep series Time For Chaos currently in its third season, our 2025 Glass Cannon Live! tour featuring the Pathfinder 2E homebrew Ascension campaign, our ongoing Glass Cannon Live! tour of the Pathfinder 1E Strange Aeons Adventure Path converted halfway through to Pathfinder 2E and so much more!",
   "image_url": "https://image.simplecastcdn.com/images/8205897d-9648-4dfc-b506-ebc10f4e89c8/46109deb-f36d-4541-b12d-b5599c7ce340/3000x3000/gcp_sotb_podcast_platforms_graphic.jpg?aid=rss_feed",
-  "fetched_at": "2026-12-04T14:59:19+00:00",
+  "fetched_at": "2026-12-05T07:58:44+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -26,6 +26,30 @@
     "actual-play"
   ],
   "episodes": [
+    {
+      "key": "897d846cf415635b956bc38e9b33b9552640168e",
+      "title": "Ground Zero | Time For Chaos S4 E20 | Call of Cthulhu Masks of Nyarlathotep",
+      "published_at": "2026-12-05T05:00:00+00:00",
+      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/ground-zero-time-for-chaos-s4-e20-call-of-cthulhu-masks-of-nyarlathotep-yYg8_gCv",
+      "description": "Familiar faces return to the Mystery Squad as they head out on safari at a Kenyan game lodge. For a limited time, use code \"TFC4\" to save 15% on Cthulhu products at ⁠chaosium.com⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ . Get BONUS CONTENT every week at ⁠ ⁠⁠⁠⁠⁠⁠http://jointhenaish.com⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ ⁠, including Overtime For Chaos, our exclusive Time For Chaos companion where we discuss and break down the latest episode, plus ad-free episodes, exclusive podcasts, and more. Cast: Ross Bryant, Noura Ibrahim, Rob Kerkovich, Joe O'Brien, Troy Lavallee Watch the video here: https://youtu.be/JcoV7WYeldA Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "image_url": "https://image.simplecastcdn.com/images/8205897d-9648-4dfc-b506-ebc10f4e89c8/f01ca118-74c7-4dd5-b4b4-b9eaeb3cb848/3000x3000/tfc_420_podcast_thumb.png?aid=rss_feed",
+      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/33925f18-e26d-4dfc-8165-013ac5043d74/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=33925f18-e26d-4dfc-8165-013ac5043d74&feed=UTUNOAis",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "117293483",
+      "itunes_duration": "02:02:08",
+      "speakers": [
+        "Ground Zero"
+      ],
+      "topics": [
+        "ground",
+        "zero",
+        "time",
+        "chaos",
+        "cthulhu",
+        "masks",
+        "nyarlathotep"
+      ]
+    },
     {
       "key": "9ee18018b88167f4a857fdb0c93ffc3c8ce456bc",
       "title": "Beneath the Stone | The Glass Cannon Podcast: Shadows of the Broken E7 | Shadowdark RPG",
@@ -21700,27 +21724,6 @@
         "giantslayer",
         "pathfinder"
       ]
-    },
-    {
-      "key": "ceb63f517ff10c2d9e601611ed40f7f34e8d241d",
-      "title": "Resize Doesn't Matter | The Glass Cannon Podcast Giantslayer E152 | Pathfinder 1E",
-      "published_at": "2018-04-24T04:00:00+00:00",
-      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/resize-doesn-t-matter-the-glass-cannon-podcast-giantslayer-e152-pathfinder-1e-jFaGOFgL",
-      "description": "While one party member stays behind to keep a watchful eye on the aftermath of their recent sabotage, the others travel far away to return to a very familiar place. For more podcasts and livestreams, visit glasscannonnetwork.com . To become an official member of the Naish, subscribe today at http://www.jointhenaish.com . Want to be a part of Glass Cannon Nation? Follow us at twitter.com/glasscannonpod instagram.com/theglasscannon facebook.com/glasscannonnetwork tiktok.com/@glasscannonnetwork Get the best apparel and gaming accessories in the biz at https://glasscannonnetwork.com/store If you enjoyed this, we have several other series featuring Call of Cthulhu - Time For Chaos Delta Green - Get in the Trunk Pathfinder 2E - Glass Cannon Live! Strange Aeons Pathfinder 1E - Legacy of the Ancients Traveller - Voyagers of the Jump and so much more! Join us every Thursday night for Campaign Two of The Glass Cannon Podcast – a playthrough of the Pathfinder 2E Gatewalkers Adventure Path! Videos premiere on YouTube Thursday nights at 8PM ET with a companion podcast available at midnight. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "image_url": null,
-      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/620f7dd9-be15-40c6-94a0-dd9d3057c408/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=620f7dd9-be15-40c6-94a0-dd9d3057c408&feed=UTUNOAis",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "78694117",
-      "itunes_duration": "01:21:23",
-      "speakers": [],
-      "topics": [
-        "resize",
-        "glass",
-        "cannon",
-        "podcast",
-        "giantslayer",
-        "pathfinder"
-      ]
     }
   ]
 }
@@ -21729,6 +21732,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-05 — Ground Zero | Time For Chaos S4 E20 | Call of Cthulhu Masks of Nyarlathotep — speakers: Ground Zero
 - 2026-12-04 — Beneath the Stone | The Glass Cannon Podcast: Shadows of the Broken E7 | Shadowdark RPG — speakers: Shadowdark Rpg, Lady Marzipan
 - 2026-12-02 — In the Tomb | The Secret Fire Chapter 5 | The One Ring RPG
 - 2026-11-30 — GCN Community Update November 30, 2026 — speakers: Community Update November
@@ -22728,4 +22732,3 @@
 - 2018-05-15 — Break Out Sesh | The Glass Cannon Podcast Giantslayer E155 | Pathfinder 1E
 - 2018-05-08 — Cloudy with a Chance of Mess Hall | The Glass Cannon Podcast Giantslayer E154 | Pathfinder 1E
 - 2018-05-01 — Mine Games | The Glass Cannon Podcast Giantslayer E153 | Pathfinder 1E
-- 2018-04-24 — Resize Doesn't Matter | The Glass Cannon Podcast Giantslayer E152 | Pathfinder 1E
