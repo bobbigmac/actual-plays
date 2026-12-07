@@ -2,10 +2,10 @@
 
 - slug: `the-glass-cannon-podcast`
 - source: `https://feeds.megaphone.fm/QCD8414694967`
-- fetched_at: `2026-12-05T07:58:44+00:00`
-- checked_at: `2026-12-05T07:58:44+00:00`
-- etag: `"09c42719d61892d8b76f4694f82e6dfb"`
-- last_modified: `Sat, 05 Dec 2026 05:00:42 GMT`
+- fetched_at: `2026-12-07T13:44:32+00:00`
+- checked_at: `2026-12-07T13:44:32+00:00`
+- etag: `"bad8ce5a8fd2d480284303f391a7aa61"`
+- last_modified: `Mon, 07 Dec 2026 05:00:56 GMT`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://the-glass-cannon-podcast.simplecast.com",
   "description": "Welcome to the Glass Cannon Podcast! In the spirit of old-school D&D, a collection of comedians, actors and super-nerds come together to create what is widely considered to be the gold standard of actual play podcasts. Interweaving immersive storytelling with irreverent, improvised humor, the Glass Cannon Podcast delivers, like no other, the experience of what it's really like to sit around a table rolling dice and busting chops with your best buds. Here you will find our original 326 plus episode complete campaign of the Pathfinder 1E Giantslayer Adventure Path, our brand new and highly anticipated Shadowdark campaign, our complete Pathfinder 2E Gatewalkers campaign, our Call of Cthulhu 7E Masks of Nyarlathotep series Time For Chaos currently in its third season, our 2025 Glass Cannon Live! tour featuring the Pathfinder 2E homebrew Ascension campaign, our ongoing Glass Cannon Live! tour of the Pathfinder 1E Strange Aeons Adventure Path converted halfway through to Pathfinder 2E and so much more!",
   "image_url": "https://image.simplecastcdn.com/images/8205897d-9648-4dfc-b506-ebc10f4e89c8/46109deb-f36d-4541-b12d-b5599c7ce340/3000x3000/gcp_sotb_podcast_platforms_graphic.jpg?aid=rss_feed",
-  "fetched_at": "2026-12-05T07:58:44+00:00",
+  "fetched_at": "2026-12-07T13:44:32+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -26,6 +26,30 @@
     "actual-play"
   ],
   "episodes": [
+    {
+      "key": "c0cda55bc2ac79338ddb82f06220969861b3733c",
+      "title": "Ask the Birds | Blood of the Wild S1 E51 | Pathfinder 2E Quest for the Frozen Flame",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/ask-the-birds-blood-of-the-wild-s1-e51-pathfinder-2e-quest-for-the-frozen-flame-NRqCVr5m",
+      "description": "The scouts handle ambushes, treasures and traps as they close in on their enemy. Access every available episode of Blood of the Wild along with exclusive podcasts, ad-free episodes, and so much more at ⁠⁠⁠⁠⁠⁠http://www.jointhenaish.com⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "image_url": "https://image.simplecastcdn.com/images/8205897d-9648-4dfc-b506-ebc10f4e89c8/0bfbc10b-831d-4c33-a594-ba0d62433305/3000x3000/blood_of_the_wild_final.jpg?aid=rss_feed",
+      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/2a48d21c-535d-4e1c-981d-56a5f350b9f4/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=2a48d21c-535d-4e1c-981d-56a5f350b9f4&feed=UTUNOAis",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "67676060",
+      "itunes_duration": "01:10:29",
+      "speakers": [
+        "Frozen Flame"
+      ],
+      "topics": [
+        "birds",
+        "blood",
+        "wild",
+        "pathfinder",
+        "quest",
+        "frozen",
+        "flame"
+      ]
+    },
     {
       "key": "897d846cf415635b956bc38e9b33b9552640168e",
       "title": "Ground Zero | Time For Chaos S4 E20 | Call of Cthulhu Masks of Nyarlathotep",
@@ -21703,27 +21727,6 @@
         "giantslayer",
         "pathfinder"
       ]
-    },
-    {
-      "key": "088b66cd08395baa815dbecb69a4bcae5e16c44a",
-      "title": "Mine Games | The Glass Cannon Podcast Giantslayer E153 | Pathfinder 1E",
-      "published_at": "2018-05-01T04:00:00+00:00",
-      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/mine-games-the-glass-cannon-podcast-giantslayer-e153-pathfinder-1e-Knt5vulY",
-      "description": "A solo scouting mission puts Fairaza in an impossible situation. For more podcasts and livestreams, visit glasscannonnetwork.com . To become an official member of the Naish, subscribe today at http://www.jointhenaish.com . Want to be a part of Glass Cannon Nation? Follow us at twitter.com/glasscannonpod instagram.com/theglasscannon facebook.com/glasscannonnetwork tiktok.com/@glasscannonnetwork Get the best apparel and gaming accessories in the biz at https://glasscannonnetwork.com/store If you enjoyed this, we have several other series featuring Call of Cthulhu - Time For Chaos Delta Green - Get in the Trunk Pathfinder 2E - Glass Cannon Live! Strange Aeons Pathfinder 1E - Legacy of the Ancients Traveller - Voyagers of the Jump and so much more! Join us every Thursday night for Campaign Two of The Glass Cannon Podcast – a playthrough of the Pathfinder 2E Gatewalkers Adventure Path! Videos premiere on YouTube Thursday nights at 8PM ET with a companion podcast available at midnight. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "image_url": null,
-      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/c7736e0d-eb94-4cee-b994-bb5a2f0b41e8/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=c7736e0d-eb94-4cee-b994-bb5a2f0b41e8&feed=UTUNOAis",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "69111890",
-      "itunes_duration": "01:11:24",
-      "speakers": [],
-      "topics": [
-        "games",
-        "glass",
-        "cannon",
-        "podcast",
-        "giantslayer",
-        "pathfinder"
-      ]
     }
   ]
 }
@@ -21732,6 +21735,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-07 — Ask the Birds | Blood of the Wild S1 E51 | Pathfinder 2E Quest for the Frozen Flame — speakers: Frozen Flame
 - 2026-12-05 — Ground Zero | Time For Chaos S4 E20 | Call of Cthulhu Masks of Nyarlathotep — speakers: Ground Zero
 - 2026-12-04 — Beneath the Stone | The Glass Cannon Podcast: Shadows of the Broken E7 | Shadowdark RPG — speakers: Shadowdark Rpg, Lady Marzipan
 - 2026-12-02 — In the Tomb | The Secret Fire Chapter 5 | The One Ring RPG
@@ -22731,4 +22735,3 @@
 - 2018-05-22 — Enter the Wagon | The Glass Cannon Podcast Giantslayer E156 | Pathfinder 1E
 - 2018-05-15 — Break Out Sesh | The Glass Cannon Podcast Giantslayer E155 | Pathfinder 1E
 - 2018-05-08 — Cloudy with a Chance of Mess Hall | The Glass Cannon Podcast Giantslayer E154 | Pathfinder 1E
-- 2018-05-01 — Mine Games | The Glass Cannon Podcast Giantslayer E153 | Pathfinder 1E

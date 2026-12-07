@@ -2,9 +2,9 @@
 
 - slug: `cosmic-crit-a-starfinder-actual-play-podcast`
 - source: `https://cosmiccrit.com/feed/podcast/`
-- fetched_at: `2026-11-30T13:55:04+00:00`
-- checked_at: `2026-11-30T13:55:04+00:00`
-- last_modified: `Mon, 30 Nov 2026 05:05:00 GMT`
+- fetched_at: `2026-12-07T13:44:32+00:00`
+- checked_at: `2026-12-07T13:44:32+00:00`
+- last_modified: `Mon, 07 Dec 2026 05:05:00 GMT`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://cosmiccrit.com/series/cosmic-crit-a-starfinder-actual-play-podcast/",
   "description": "Cosmic Crit is a weekly Actual Play podcast centered on the new Starfinder RPG from Paizo. Listen to the shenanigans as a seasoned GM, a couple of noobs, and some RPG veterans explore the galaxy and fight monsters on behalf of the Starfinder Society. It's a little roleplay, a lot of natural 20s (we hope), and plenty of fun.",
   "image_url": "https://cosmiccrit.com/wp-content/uploads/2017/07/1400x1400-podcast-logo.png",
-  "fetched_at": "2026-11-30T13:55:04+00:00",
+  "fetched_at": "2026-12-07T13:44:32+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -26,6 +26,29 @@
     "ttrpg/starfinder"
   ],
   "episodes": [
+    {
+      "key": "3a219ce6449c993827ea8e5f4588151252c70b50",
+      "title": "Guilt of the Grave World | 035: The Dirty Half Dozen",
+      "published_at": "2026-12-07T05:05:00+00:00",
+      "link": "https://cosmiccrit.com/guilt-of-the-grave-world-035-the-dirty-half-dozen/",
+      "description": "The crew of the Nova Rush have retired to rest after a long day of shooting Eoxian television content (The last 5+ episodes of this podcasts, listeners!) and are now set up for their next big gig: a miniseries event shooting on the surface of Eox. Can the crew now cast as Vesk find a living Elebrian actor in a Apocalypse Now style shoot or will they get shooted themselves? Get it? Find out on this week’s cinematic episode of “Cosmic Crit”!",
+      "image_url": "https://cosmiccrit.com/wp-content/uploads/2025/11/Guilt-of-the-Grave-World.png",
+      "enclosure_url": "https://cosmiccrit.com/podcast-download/3858/guilt-of-the-grave-world-035-the-dirty-half-dozen.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "101315616",
+      "itunes_duration": "0:00",
+      "speakers": [
+        "Grave World",
+        "Nova Rush"
+      ],
+      "topics": [
+        "guilt",
+        "grave",
+        "world",
+        "half",
+        "dozen"
+      ]
+    },
     {
       "key": "ec5f8023587740552eecd2fd9313807fbcd7c0aa",
       "title": "Guilt of the Grave World | 034: A Fish Called Oolithaal",
@@ -9448,6 +9471,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-07 — Guilt of the Grave World | 035: The Dirty Half Dozen — speakers: Grave World, Nova Rush
 - 2026-11-30 — Guilt of the Grave World | 034: A Fish Called Oolithaal
 - 2026-11-23 — Alien TTRPG 2026 | Part 6 — speakers: Last Day
 - 2026-11-16 — Alien TTRPG 2026 | Part 5 — speakers: Last Day

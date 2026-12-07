@@ -2,9 +2,9 @@
 
 - slug: `the-damage-guild-a-pathfinder-2e-podcast`
 - source: `https://www.thedamageguild.com/feed/podcast2`
-- fetched_at: `2026-11-23T13:03:27+00:00`
-- checked_at: `2026-11-23T13:03:27+00:00`
-- last_modified: `Mon, 23 Nov 2026 05:01:00 GMT`
+- fetched_at: `2026-12-07T13:44:32+00:00`
+- checked_at: `2026-12-07T13:44:32+00:00`
+- last_modified: `Mon, 07 Dec 2026 05:01:00 GMT`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://thedamageguild.com",
   "description": "Do you like jokes, adventure, killing things, and friendship? Of course you do! The Damage Guild is an actual-play Pathfinder 2nd Edition (PF2E) podcast with a focus on collaborative storytelling, character-driven narrative, and improv comedy shenanigans, delivered in a family-friendly style and set in a homebrew world. Join us for new episodes every other Monday, so you can kiss those weekend blues goodbye and get pumped to slay the dragon of your everyday life!",
   "image_url": "https://thedamageguild.com/wp-content/uploads/dgp_pf2e_podcast_artwork.jpg",
-  "fetched_at": "2026-11-23T13:03:27+00:00",
+  "fetched_at": "2026-12-07T13:44:32+00:00",
   "owners": [
     "Sean Abrams",
     "Thayne Bohman",
@@ -31,6 +31,28 @@
     "ttrpg/pathfinder"
   ],
   "episodes": [
+    {
+      "key": "d3ff37452fa7878c19d7dbad5e8b9440b26091b9",
+      "title": "Episode 62 – Two Birds With One Crow",
+      "published_at": "2026-12-07T05:01:00+00:00",
+      "link": "https://thedamageguild.com/pf2e-episodes/episode-62-2/",
+      "description": "Our heroes learn a startling new detail in the aftermath of their heist. Kardain puts an old skill to use. Moss makes a connection. Zara delivers a favorable report .",
+      "image_url": null,
+      "enclosure_url": "https://media.blubrry.com/damageguild/media.blubrry.com/3739398/mc.blubrry.com/3739398/dgp_pf2e_episode62.mp3?awCollectionId=3739398&awEpisodeId=12309921&aw_0_azn.pgenre=Leisure&aw_0_1st.ri=blubrry&aw_0_azn.pcountry=US&aw_0_azn.planguage=en-us&cat_exclude=IAB1-8%2CIAB1-9%2CIAB7-41%2CIAB8-5%2CIAB8-18%2CIAB11-4%2CIAB23%2CIAB24%2CIAB25%2CIAB26&aw_0_cnt.rss=https%3A%2F%2Fwww.thedamageguild.com%2Ffeed%2Fpodcast2",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "55349125",
+      "itunes_duration": "57:39",
+      "speakers": [
+        "Sean Abrams",
+        "Thayne Bohman",
+        "Bryan Staudt",
+        "Jay Staudt"
+      ],
+      "topics": [
+        "birds",
+        "crow"
+      ]
+    },
     {
       "key": "cf3cd81cdcec48346f822b1a2b7e317813b0dbd3",
       "title": "Episode 61 – Where the Robber Meets the Road",
@@ -1392,6 +1414,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-07 — Episode 62 – Two Birds With One Crow — speakers: Sean Abrams, Thayne Bohman, Bryan Staudt, Jay Staudt
 - 2026-11-23 — Episode 61 – Where the Robber Meets the Road — speakers: Sean Abrams, Thayne Bohman, Bryan Staudt, Jay Staudt
 - 2026-11-09 — Episode 60 – Weed All About It — speakers: Sean Abrams, Thayne Bohman, Bryan Staudt, Jay Staudt
 - 2026-10-26 — Episode 59 – Horsin’ Aground — speakers: Sean Abrams, Thayne Bohman, Bryan Staudt, Jay Staudt
