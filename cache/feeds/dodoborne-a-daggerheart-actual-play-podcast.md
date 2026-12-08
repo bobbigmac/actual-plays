@@ -2,10 +2,10 @@
 
 - slug: `dodoborne-a-daggerheart-actual-play-podcast`
 - source: `https://feeds.transistor.fm/dodoborne`
-- fetched_at: `2026-12-08T04:27:40+00:00`
-- checked_at: `2026-12-08T04:27:40+00:00`
+- fetched_at: `2026-12-08T18:42:08+00:00`
+- checked_at: `2026-12-08T18:42:08+00:00`
 - etag: `W/"91e44761f594e4711c6e1fe9af69ee45"`
-- last_modified: `Tue, 08 Dec 2026 02:59:26 GMT`
+- last_modified: `Tue, 08 Dec 2026 08:06:33 GMT`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://feeds.transistor.fm/dodoborne",
   "description": "DodoBorne is an improvised comedy storytelling podcast where five friends dive into Daggerheart, the tabletop roleplaying game from Darrington Press. Whether you're looking for adventure, romance, mystery, or nonsense, DodoBorne offers a welcoming mix of humor, heart, and collaborative storytelling that we hope will keep you coming back for more. With Season 3 serving as a fresh starting point for new viewers, there's never been a better time to join the flock! New episodes air the first Tuesday of every month.",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/05e7c1b6-d144-11f1-a5e4-83b221d68cbd/image/39deffe8f882beb99d144e5676f4ba83.jpeg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-12-08T04:27:40+00:00",
+  "fetched_at": "2026-12-08T18:42:08+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -27,6 +27,23 @@
     "ttrpg/daggerheart"
   ],
   "episodes": [
+    {
+      "key": "bdf70acebdcd5fb997456b7b4e41a9d4dc3c0a11",
+      "title": "3.7 Covert Contracts",
+      "published_at": "2026-12-08T08:00:00+00:00",
+      "link": null,
+      "description": "The gang greets a familiar face, and old grudges come back to haunt (one of) them! In the next room, a grisly sight awaits our heroes. Will their hearts and stomachs be strong enough to handle the horrors? Will Kapi's old flings be his undoing? And what is this business about relics?! Find out now! Join the Flock on our ⁠⁠ Patreon ⁠⁠ for episode talk backs, GM insights, deleted scenes, and more! Powered by the Daggerheart TTRPG, DodoBorne blends character-driven storytelling, collaborative roleplaying, heartfelt moments, and plenty of laughs around the table. System: Daggerheart Genre: Fantasy Actual Play Learn more at Dodoborne.com Music in this episode created by: Daniel Bukin Isaac Allen Burns Listen to the music from this episode and other Dodotunes ⁠⁠ HERE ⁠⁠ ! ⁠⁠★ Support this podcast on Patreon ★ Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": null,
+      "enclosure_url": "https://traffic.megaphone.fm/NSR1193457959.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "2991",
+      "speakers": [],
+      "topics": [
+        "covert",
+        "contracts"
+      ]
+    },
     {
       "key": "1d05ea6b356a0a85757811ab9fcc2d00a514b6a4",
       "title": "3.6 Ceaseless Corridors",
@@ -1020,6 +1037,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-08 — 3.7 Covert Contracts
 - 2026-11-03 — 3.6 Ceaseless Corridors — speakers: Ceaseless Corridors Through
 - 2026-10-06 — 3.5 Confidential Conduct
 - 2026-07-27 — 3.4 Cove of Compulsion — speakers: beautiful song

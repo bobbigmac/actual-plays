@@ -2,10 +2,10 @@
 
 - slug: `green-box-gaming`
 - source: `https://media.rss.com/green-box-gaming/feed.xml`
-- fetched_at: `2026-12-02T02:54:17+00:00`
-- checked_at: `2026-12-02T02:54:17+00:00`
-- etag: `"3a7e83e60d99fed6301a1f2db9209549"`
-- last_modified: `Tue, 01 Dec 2026 14:00:29 GMT`
+- fetched_at: `2026-12-08T18:42:08+00:00`
+- checked_at: `2026-12-08T18:42:08+00:00`
+- etag: `"e6a3b3d184c98cd61f8de717117ae84e"`
+- last_modified: `Tue, 08 Dec 2026 14:00:35 GMT`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://rss.com/podcasts/green-box-gaming",
   "description": "Four friends launch into a game of horror, mystery, and conspiracy where regular people fight against the unknown at the expense of their relationships, sanity, and lives in Delta Green. We are playing Delta Green, Call of Cthulhu, DnD, and other TTRPGs! We play our recorded session live on Twitch every other Saturday! Come and join us live or catch up with weekly episodes on Twitch, YouTube, and all major podcast platforms. Drop by our subreddit to say hi and to receive updates and announcements. ========== Check out the show, socials, and support links here!",
   "image_url": "https://media.rss.com/green-box-gaming/20221110_081103_f6c1a208507e8fbd11a36b99054d6573.jpg",
-  "fetched_at": "2026-12-02T02:54:17+00:00",
+  "fetched_at": "2026-12-08T18:42:08+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -26,6 +26,26 @@
     "actual-play"
   ],
   "episodes": [
+    {
+      "key": "04bb006a028120c2e4a0ef8eb5ad37c357d3f12a",
+      "title": "Ep2 | Delta Green: Dawn of the Lepus - Like a Wrecking Ball",
+      "published_at": "2026-12-08T14:00:00+00:00",
+      "link": "https://rss.com/podcasts/green-box-gaming/3348322",
+      "description": "Eve, Lepus, and Frank scurry to escape the facility, only to find that things are not going to plan. ========== Check out the show, socials, and support links here! ========== Published by arrangement with the Delta Green Partnership. The intellectual property known as Delta Green is a trademark and copyright owned by the Delta Green Partnership who has licensed its use here. The contents of this media are © Green Box Gaming 2024, excepting those elements that are components of the Delta Green intellectual property.",
+      "image_url": null,
+      "enclosure_url": "https://content.rss.com/episodes/164361/3348322/green-box-gaming/2026_11_24_02_11_21_f05faa17-0194-4372-88e0-c273ff320b7b.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "95807110",
+      "itunes_duration": "5987",
+      "speakers": [],
+      "topics": [
+        "delta",
+        "green",
+        "dawn",
+        "lepus",
+        "ball"
+      ]
+    },
     {
       "key": "6dcc06d2df0436fabf76687e57303360d2c0934f",
       "title": "Ep1 | Delta Green: Dawn of the Lepus - Rude Awakening",
@@ -4577,6 +4597,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-08 — Ep2 | Delta Green: Dawn of the Lepus - Like a Wrecking Ball
 - 2026-12-01 — Ep1 | Delta Green: Dawn of the Lepus - Rude Awakening
 - 2026-11-24 — Ep17 | Delta Green: Convergence - Ghost Town — speakers: Delta Green
 - 2026-11-17 — Ep16 | Delta Green: Convergence - First Contact? — speakers: Delta Green, First Contact
