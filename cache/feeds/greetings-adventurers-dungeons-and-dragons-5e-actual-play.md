@@ -2,9 +2,9 @@
 
 - slug: `greetings-adventurers-dungeons-and-dragons-5e-actual-play`
 - source: `https://feeds.acast.com/public/shows/6148f0896701c5001adfa2ca`
-- fetched_at: `2026-12-01T05:51:39+00:00`
-- checked_at: `2026-12-01T05:51:39+00:00`
-- etag: `"djEuMi4wOjE3OTYwNTQ0Mzk0Njc="`
+- fetched_at: `2026-12-08T04:27:40+00:00`
+- checked_at: `2026-12-08T04:27:40+00:00`
+- etag: `"djEuMi4wOjE3OTY2NTkyMzk2MTA="`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://geeklyinc.com/category/drunks-and-dragons/",
   "description": "The Dungeons and Dragons Podcast",
   "image_url": "https://assets.pippa.io/shows/6148f0896701c5001adfa2ca/1632230041219-5b24639a7e266102e10b24cda47ca8fa.jpeg",
-  "fetched_at": "2026-12-01T05:51:39+00:00",
+  "fetched_at": "2026-12-08T04:27:40+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -26,6 +26,27 @@
     "ttrpg/dnd"
   ],
   "episodes": [
+    {
+      "key": "9660bf9dae6d4abd19f6984f5c9ffe4067e12078",
+      "title": "Bachmann's Quest E4: Chunkcup's Revenge",
+      "published_at": "2026-12-07T16:00:00+00:00",
+      "link": "https://shows.acast.com/greetings-adventurers/episodes/bachmanns-quest-e4-chuckcups-revenge",
+      "description": "When you are down on your luck and don't have two copper pieces to rub together a good rule to live by is \"don't spit in the face of hospitality\". Another one: regardless of how many coins you are capable of rubbing, is \"don't mess with the mean and temperamental bull you are sleeping near.\" It's just common sense. A new adventure begins with Maggot Stinson ( Nika Howard ) , Peet Cigarette ( Jennifer Cheek ) , Hob Hawthorne ( Michael DiMauro ) , Tommy Cigarette ( Tim Lanning ) , and our Dungeon Master Mike Bachmann . Edited by Vincent. Find more info by clicking right here - https://linktr.ee/GAPCast Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/6148f0896701c5001adfa2ca/1796651133899-ac58faf2-049c-4124-ae02-c8fcfa189f68.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/open/s/6148f0896701c5001adfa2ca/e/6b16b8f0211ae0db4635eec7/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "16044617",
+      "itunes_duration": "33:25",
+      "speakers": [
+        "Revenge When"
+      ],
+      "topics": [
+        "bachmann",
+        "quest",
+        "chunkcup",
+        "revenge"
+      ]
+    },
     {
       "key": "0652534d7a555ba8d2e95f005d47fe377bf8782a",
       "title": "Bachmann's Quest E3: Away in a Bull Barn",
@@ -12847,6 +12868,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-07 — Bachmann's Quest E4: Chunkcup's Revenge — speakers: Revenge When
 - 2026-11-30 — Bachmann's Quest E3: Away in a Bull Barn — speakers: Bull Barn Another
 - 2026-11-23 — Bachmann's Quest E2: Ghosts of Campaign's Future — speakers: Future After, Cliffhanger Valley
 - 2026-11-16 — Bachmann's Quest E1: The Well is Perfectly Safe — speakers: Mike Bachmann

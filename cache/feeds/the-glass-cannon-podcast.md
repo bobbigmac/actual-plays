@@ -2,10 +2,10 @@
 
 - slug: `the-glass-cannon-podcast`
 - source: `https://feeds.megaphone.fm/QCD8414694967`
-- fetched_at: `2026-12-07T13:44:32+00:00`
-- checked_at: `2026-12-07T13:44:32+00:00`
-- etag: `"bad8ce5a8fd2d480284303f391a7aa61"`
-- last_modified: `Mon, 07 Dec 2026 05:00:56 GMT`
+- fetched_at: `2026-12-08T04:27:40+00:00`
+- checked_at: `2026-12-08T04:27:40+00:00`
+- etag: `"d779fd2cdf687f09d20f7b0d6359e1ea"`
+- last_modified: `Mon, 07 Dec 2026 17:00:54 GMT`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://the-glass-cannon-podcast.simplecast.com",
   "description": "Welcome to the Glass Cannon Podcast! In the spirit of old-school D&D, a collection of comedians, actors and super-nerds come together to create what is widely considered to be the gold standard of actual play podcasts. Interweaving immersive storytelling with irreverent, improvised humor, the Glass Cannon Podcast delivers, like no other, the experience of what it's really like to sit around a table rolling dice and busting chops with your best buds. Here you will find our original 326 plus episode complete campaign of the Pathfinder 1E Giantslayer Adventure Path, our brand new and highly anticipated Shadowdark campaign, our complete Pathfinder 2E Gatewalkers campaign, our Call of Cthulhu 7E Masks of Nyarlathotep series Time For Chaos currently in its third season, our 2025 Glass Cannon Live! tour featuring the Pathfinder 2E homebrew Ascension campaign, our ongoing Glass Cannon Live! tour of the Pathfinder 1E Strange Aeons Adventure Path converted halfway through to Pathfinder 2E and so much more!",
   "image_url": "https://image.simplecastcdn.com/images/8205897d-9648-4dfc-b506-ebc10f4e89c8/46109deb-f36d-4541-b12d-b5599c7ce340/3000x3000/gcp_sotb_podcast_platforms_graphic.jpg?aid=rss_feed",
-  "fetched_at": "2026-12-07T13:44:32+00:00",
+  "fetched_at": "2026-12-08T04:27:40+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -26,6 +26,27 @@
     "actual-play"
   ],
   "episodes": [
+    {
+      "key": "a72ae1510ad908f86654c840d5710126b3de73ca",
+      "title": "GCN Community Update December 7, 2026",
+      "published_at": "2026-12-07T17:00:00+00:00",
+      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/gcn-community-update-december-7-2026-uDCr2uyH",
+      "description": "Get in the Trunk: Music From a Darkened Room has its grand finale, the State of the Naish is THIS FRIDAY, and we are headed back to 1632. All this and more this week on the GCN Community Update. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "image_url": "https://image.simplecastcdn.com/images/8205897d-9648-4dfc-b506-ebc10f4e89c8/64979cf0-b525-4c89-9670-31e55d3c3a95/3000x3000/gcn_community_update_logo.jpg?aid=rss_feed",
+      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/3dde6d30-a0a8-4473-b9ae-4e4129dcdc13/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=3dde6d30-a0a8-4473-b9ae-4e4129dcdc13&feed=UTUNOAis",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "4811362",
+      "itunes_duration": "00:05:00",
+      "speakers": [
+        "Community Update December",
+        "Darkened Room"
+      ],
+      "topics": [
+        "community",
+        "update",
+        "december"
+      ]
+    },
     {
       "key": "c0cda55bc2ac79338ddb82f06220969861b3733c",
       "title": "Ask the Birds | Blood of the Wild S1 E51 | Pathfinder 2E Quest for the Frozen Flame",
@@ -21704,29 +21725,6 @@
         "giantslayer",
         "pathfinder"
       ]
-    },
-    {
-      "key": "04164917173dd3325d1e9659f0bb4a64d48e50c2",
-      "title": "Cloudy with a Chance of Mess Hall | The Glass Cannon Podcast Giantslayer E154 | Pathfinder 1E",
-      "published_at": "2018-05-08T04:00:00+00:00",
-      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/cloudy-with-a-chance-of-mess-hall-the-glass-cannon-podcast-giantslayer-e154-pathfinder-1e-knn6jit2",
-      "description": "As a mammoth stampede causes turmoil throughout the camp, the heroes use the distraction to attempt to strike another critical blow. For more podcasts and livestreams, visit glasscannonnetwork.com . To become an official member of the Naish, subscribe today at http://www.jointhenaish.com . Want to be a part of Glass Cannon Nation? Follow us at twitter.com/glasscannonpod instagram.com/theglasscannon facebook.com/glasscannonnetwork tiktok.com/@glasscannonnetwork Get the best apparel and gaming accessories in the biz at https://glasscannonnetwork.com/store If you enjoyed this, we have several other series featuring Call of Cthulhu - Time For Chaos Delta Green - Get in the Trunk Pathfinder 2E - Glass Cannon Live! Strange Aeons Pathfinder 1E - Legacy of the Ancients Traveller - Voyagers of the Jump and so much more! Join us every Thursday night for Campaign Two of The Glass Cannon Podcast – a playthrough of the Pathfinder 2E Gatewalkers Adventure Path! Videos premiere on YouTube Thursday nights at 8PM ET with a companion podcast available at midnight. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "image_url": null,
-      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/633ebec3-4265-4451-8fcd-227a762ddcdc/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=633ebec3-4265-4451-8fcd-227a762ddcdc&feed=UTUNOAis",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "73605830",
-      "itunes_duration": "01:16:05",
-      "speakers": [],
-      "topics": [
-        "chance",
-        "mess",
-        "hall",
-        "glass",
-        "cannon",
-        "podcast",
-        "giantslayer",
-        "pathfinder"
-      ]
     }
   ]
 }
@@ -21735,6 +21733,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-07 — GCN Community Update December 7, 2026 — speakers: Community Update December, Darkened Room
 - 2026-12-07 — Ask the Birds | Blood of the Wild S1 E51 | Pathfinder 2E Quest for the Frozen Flame — speakers: Frozen Flame
 - 2026-12-05 — Ground Zero | Time For Chaos S4 E20 | Call of Cthulhu Masks of Nyarlathotep — speakers: Ground Zero
 - 2026-12-04 — Beneath the Stone | The Glass Cannon Podcast: Shadows of the Broken E7 | Shadowdark RPG — speakers: Shadowdark Rpg, Lady Marzipan
@@ -22734,4 +22733,3 @@
 - 2018-05-29 — Enter the Wagon 2: I'll Hag What She's Hagging | The Glass Cannon Podcast Giantslayer E157 | Pathfinder 1E
 - 2018-05-22 — Enter the Wagon | The Glass Cannon Podcast Giantslayer E156 | Pathfinder 1E
 - 2018-05-15 — Break Out Sesh | The Glass Cannon Podcast Giantslayer E155 | Pathfinder 1E
-- 2018-05-08 — Cloudy with a Chance of Mess Hall | The Glass Cannon Podcast Giantslayer E154 | Pathfinder 1E

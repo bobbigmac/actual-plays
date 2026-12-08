@@ -2,10 +2,10 @@
 
 - slug: `dodoborne-a-daggerheart-actual-play-podcast`
 - source: `https://feeds.transistor.fm/dodoborne`
-- fetched_at: `2026-11-18T01:00:12+00:00`
-- checked_at: `2026-11-18T01:00:12+00:00`
+- fetched_at: `2026-12-08T04:27:40+00:00`
+- checked_at: `2026-12-08T04:27:40+00:00`
 - etag: `W/"91e44761f594e4711c6e1fe9af69ee45"`
-- last_modified: `Tue, 17 Nov 2026 22:01:25 GMT`
+- last_modified: `Tue, 08 Dec 2026 02:59:26 GMT`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -17,8 +17,8 @@
   "title": "DodoBorne: A Daggerheart Actual Play Podcast",
   "link": "https://feeds.transistor.fm/dodoborne",
   "description": "DodoBorne is an improvised comedy storytelling podcast where five friends dive into Daggerheart, the tabletop roleplaying game from Darrington Press. Whether you're looking for adventure, romance, mystery, or nonsense, DodoBorne offers a welcoming mix of humor, heart, and collaborative storytelling that we hope will keep you coming back for more. With Season 3 serving as a fresh starting point for new viewers, there's never been a better time to join the flock! New episodes air the first Tuesday of every month.",
-  "image_url": "https://megaphone.imgix.net/podcasts/05e7c1b6-d144-11f1-a5e4-83b221d68cbd/image/39deffe8f882beb99d144e5676f4ba83.jpeg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-11-18T01:00:12+00:00",
+  "image_url": "https://megaphone-images.spotifycdn.com/podcasts/05e7c1b6-d144-11f1-a5e4-83b221d68cbd/image/39deffe8f882beb99d144e5676f4ba83.jpeg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+  "fetched_at": "2026-12-08T04:27:40+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -52,7 +52,7 @@
       "published_at": "2026-10-06T07:00:00+00:00",
       "link": "https://share.transistor.fm/s/694de83b",
       "description": "Our heroes have defeated the local fauna and are now rolling in the spoils! With new swag in tow, they make their way to the next mission, which will be much more than they expect. Unbeknownst to them, shady shenanigans are stirring in the background, threatening to bring the full fury of the LAW down upon their heads! Once again, your GM has spent too much time creating a document and forcing his friends to read it (this time with tables and footnotes). Enjoy! Join the Flock on our Patreon for episode talk backs, GM insights, deleted scenes, and more! Powered by the Daggerheart TTRPG, DodoBorne blends character-driven storytelling, collaborative roleplaying, heartfelt moments, and plenty of laughs around the table. System: Daggerheart Genre: Fantasy Actual Play Learn more at Dodoborne.com Character sheets and user interface in Dodoborne powered by Demiplane.com Music in this episode created by: Daniel Bukin Raine B The Beekeeper Listen to the music from this episode and other Dodotunes HERE ! ★ Support this podcast on Patreon ★ Learn more about your ad choices. Visit podcastchoices.com/adchoices",
-      "image_url": "https://megaphone.imgix.net/podcasts/10addbbc-d144-11f1-a05a-531fbf4dc69f/image/d9c4c3c7e6a0a4a6a1e0a12c52f6b589.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/10addbbc-d144-11f1-a05a-531fbf4dc69f/image/d9c4c3c7e6a0a4a6a1e0a12c52f6b589.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "enclosure_url": "https://traffic.megaphone.fm/NSR1432139284.mp3",
       "enclosure_type": "audio/mpeg",
       "enclosure_length": "0",
@@ -69,7 +69,7 @@
       "published_at": "2026-07-27T23:05:00+00:00",
       "link": "https://share.transistor.fm/s/cec0f8b0",
       "description": "Deep in a riverside cove, our dodos find themselves entranced with beautiful song. Little do they know, while they are charmed by beautiful visions from the depths of their psyche, terrible beasties from the deep threaten to swallow them whole! Will our heroes be able to stave off the alluring music? Will their Odyssey be sent off course by the sirens that await them? Will the GM survive all the crits? Find out now! Join the Flock on our Patreon for episode talk backs, GM insights, deleted scenes, and more! Powered by the Daggerheart TTRPG, DodoBorne blends character-driven storytelling, collaborative roleplaying, heartfelt moments, and plenty of laughs around the table. System: Daggerheart Genre: Fantasy Actual Play New episodes every other Monday Learn more at Dodoborne.com Character sheets and user interface in Dodoborne powered by Demiplane.com Music in this episode created by: Daniel Bukin Raine B The Beekeeper Listen to the music from this episode and other Dodotunes HERE ! ★ Support this podcast on Patreon ★ Learn more about your ad choices. Visit podcastchoices.com/adchoices",
-      "image_url": "https://megaphone.imgix.net/podcasts/107a3ffa-d144-11f1-a05a-1b0ba5d13acc/image/a0d6fd1dc23e3a94814d594cb53cad63.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/107a3ffa-d144-11f1-a05a-1b0ba5d13acc/image/a0d6fd1dc23e3a94814d594cb53cad63.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "enclosure_url": "https://traffic.megaphone.fm/NSR6051168634.mp3",
       "enclosure_type": "audio/mpeg",
       "enclosure_length": "0",
@@ -88,7 +88,7 @@
       "published_at": "2026-07-13T23:00:00+00:00",
       "link": "https://share.transistor.fm/s/c0aa0680",
       "description": "Our heroes have just been summoned to the Adventuring Guild for some missions! The job is never finished, it seems. But an unfamiliar face awaits, ready to make their work even harder. Are the dodos willing to rise to meet this new challenge? Find out now! This episode is sponsored by Heart of Daggers! Heart of Daggers gives Daggerheart players and GMs a full online toolkit for free, including the character creator, encounter manager, adventure builder, campaign manager, homebrew vault, and more! Check it out at HeartofDaggers.com Join the Flock on our Patreon for episode talk backs, GM insights, deleted scenes, and more! Powered by the Daggerheart TTRPG, DodoBorne blends character-driven storytelling, collaborative roleplaying, heartfelt moments, and plenty of laughs around the table. System: Daggerheart Genre: Fantasy Actual Play New episodes every other Monday Learn more at Dodoborne.com Character sheets and user interface in Dodoborne powered by Demiplane.com Music in this episode created by: Daniel Bukin Isaac Allen Burns Rowan Collins Listen to the music from this episode and other Dodotunes HERE ! ★ Support this podcast on Patreon ★ Learn more about your ad choices. Visit podcastchoices.com/adchoices",
-      "image_url": "https://megaphone.imgix.net/podcasts/1044ea80-d144-11f1-a05a-6f1645c3a346/image/34c33d784eece808bb6250ced9adc525.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/1044ea80-d144-11f1-a05a-6f1645c3a346/image/34c33d784eece808bb6250ced9adc525.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "enclosure_url": "https://traffic.megaphone.fm/NSR3875105265.mp3",
       "enclosure_type": "audio/mpeg",
       "enclosure_length": "0",
@@ -107,7 +107,7 @@
       "published_at": "2026-06-29T23:00:00+00:00",
       "link": "https://share.transistor.fm/s/023d76b7",
       "description": "A shadow in the alley. An old friend (acquaintance?) in the streets. What a bustling market! Our dodos take a light stroll down the lane for sweets and treats and try desperately to ignore the growing tension in the air. Will it simply go away? Or will it snap! Find out now! This episode is sponsored by Heart of Daggers! Heart of Daggers gives Daggerheart players and GMs a full online toolkit for free, including the character creator, encounter manager, adventure builder, campaign manager, homebrew vault, and more! Check it out at HeartofDaggers.com Join the Flock on our Patreon for episode talk backs, GM insights, deleted scenes, and more! Powered by the Daggerheart TTRPG, DodoBorne blends character-driven storytelling, collaborative roleplaying, heartfelt moments, and plenty of laughs around the table. System: Daggerheart Genre: Fantasy Actual Play New episodes every other Monday Learn more at Dodoborne.com Character sheets and user interface in Dodoborne powered by Demiplane.com Music in this episode created by: Daniel Bukin Isaac Allen Burns Rowan Collins Listen to the music from this episode and other Dodotunes HERE ! ★ Support this podcast on Patreon ★ Learn more about your ad choices. Visit podcastchoices.com/adchoices",
-      "image_url": "https://megaphone.imgix.net/podcasts/100ac990-d144-11f1-a05a-0fee339ef415/image/26ce5b7189a789c019425e33804284cb.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/100ac990-d144-11f1-a05a-0fee339ef415/image/26ce5b7189a789c019425e33804284cb.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "enclosure_url": "https://traffic.megaphone.fm/NSR4774123911.mp3",
       "enclosure_type": "audio/mpeg",
       "enclosure_length": "0",
@@ -124,7 +124,7 @@
       "published_at": "2026-06-17T01:00:00+00:00",
       "link": "https://share.transistor.fm/s/5769de05",
       "description": "Join our Patreon for episode talk backs, GM insights, deleted scenes, and more! Well hello there again friends and otherwise! We’ve returned to our story about a few small-town heroes venturing into the great big world of Althea. With a new team and a fresh start, our dodos are ready to tackle the day. But little do they know the day is ready to tackle them back! Find out what awaits our dodos (old and new) in this thrilling premiere! This episode is sponsored by our friends at Demiplane. Check out their digital tools for Daggerheart and other tabletop RPGs at Demiplane.com Follow us on Bluesky , Instagram , or join our Discord for more Dodoborne! Music in this episode created by: Daniel Bukin Isaac Allen Burns Raine B Listen to the music from this episode and other Dodotunes HERE \"Daggerheart (Main Theme Soundtrack)\" by Taylor Ash & Lindsay Dills Powered by the Daggerheart TTRPG, DodoBorne blends character-driven storytelling, collaborative roleplaying, heartfelt moments, and plenty of laughs around the table. Learn more at Dodoborne.com ★ Support this podcast on Patreon ★ Learn more about your ad choices. Visit podcastchoices.com/adchoices",
-      "image_url": "https://megaphone.imgix.net/podcasts/0fd2c1f8-d144-11f1-a05a-af6384fd105f/image/679fc0536ff75e1ab7dfcaaccbaea309.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/0fd2c1f8-d144-11f1-a05a-af6384fd105f/image/679fc0536ff75e1ab7dfcaaccbaea309.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "enclosure_url": "https://traffic.megaphone.fm/NSR6338505957.mp3",
       "enclosure_type": "audio/mpeg",
       "enclosure_length": "0",
@@ -138,7 +138,7 @@
       "published_at": "2026-06-04T11:22:54+00:00",
       "link": "https://share.transistor.fm/s/733abbeb",
       "description": "Join the Dodos as we discuss everything from our limited series, Polaris University . The mystery Favorite moments Highs and lows Theories Questions from you, our amazing Squawk Squad! Thank you for all your support. We hope you had as much fun listening as we did making it! See you in Dodoborne Season 3! 👀 Music in this Polaris University was created by Daniel Bukin, Raine B, and the Beekeeper. Listen to the music from this episode and other Dodotunes HERE ! DodoBorne is a comedy storytelling actual play podcast where four friends dive into the world of Daggerheart, a tabletop roleplaying game by Darrington Press. ★ Support this podcast on Patreon ★ Learn more about your ad choices. Visit podcastchoices.com/adchoices",
-      "image_url": "https://megaphone.imgix.net/podcasts/0f9f73e8-d144-11f1-a05a-efefe86dd242/image/40e3ffb69617e2c03d174bcebb6aabd9.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/0f9f73e8-d144-11f1-a05a-efefe86dd242/image/40e3ffb69617e2c03d174bcebb6aabd9.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "enclosure_url": "https://traffic.megaphone.fm/NSR7169447225.mp3",
       "enclosure_type": "audio/mpeg",
       "enclosure_length": "0",
@@ -156,7 +156,7 @@
       "published_at": "2026-06-02T07:00:00+00:00",
       "link": "https://share.transistor.fm/s/1a411eeb",
       "description": "We've found it! The one behind all the tricks and trickery. In this thrilling conclusion to our little side adventure, the team must work together to stop the experiment before it consumes them all. But will their combined powers be enough? Will a scheme that could only be hatched in the magical mishap metropolis of Polaris come to fruition? Will Ilya, of all people, be able to survive this fight? Find out now! Vivi's persistence pays off. Hickory's kicks come into play. Rainy's guts get insulted. Music in this episode created by Daniel Bukin, Raine B, and the Beekeeper Listen to the music from this episode and other Dodotunes HERE ! DodoBorne is a comedy storytelling actual play podcast where four friends dive into the world of Daggerheart, a tabletop roleplaying game by Darrington Press. ★ Support this podcast on Patreon ★ Learn more about your ad choices. Visit podcastchoices.com/adchoices",
-      "image_url": "https://megaphone.imgix.net/podcasts/0f6c1f3e-d144-11f1-a05a-6758f54aaed8/image/40e3ffb69617e2c03d174bcebb6aabd9.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/0f6c1f3e-d144-11f1-a05a-6758f54aaed8/image/40e3ffb69617e2c03d174bcebb6aabd9.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "enclosure_url": "https://traffic.megaphone.fm/NSR9603400332.mp3",
       "enclosure_type": "audio/mpeg",
       "enclosure_length": "0",
@@ -176,7 +176,7 @@
       "published_at": "2026-05-26T07:00:00+00:00",
       "link": "https://share.transistor.fm/s/8c32c2da",
       "description": "The plots converge! Our students are creeping ever closer to the answers they seek and are soon about to discover who is behind all of this. After detaining the mysterious individual in broad daylight, the trio must figure out where to go from here and how to solve the final mystery. Will they be victorious, or will they wind up as cute little Gamatochis just like their dear professor? Find out! Hickory builds the team. Rainy keeps the peace. Vivi faces the past. Music in this episode created by Daniel Bukin, Raine B, and the Beekeeper Listen to the music from this episode and other Dodotunes HERE ! DodoBorne is a comedy storytelling actual play podcast where four friends dive into the world of Daggerheart, a tabletop roleplaying game by Darrington Press. ★ Support this podcast on Patreon ★ Learn more about your ad choices. Visit podcastchoices.com/adchoices",
-      "image_url": "https://megaphone.imgix.net/podcasts/0f339a60-d144-11f1-a05a-0f3d4e6d94a2/image/40e3ffb69617e2c03d174bcebb6aabd9.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/0f339a60-d144-11f1-a05a-0f3d4e6d94a2/image/40e3ffb69617e2c03d174bcebb6aabd9.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "enclosure_url": "https://traffic.megaphone.fm/NSR3969604512.mp3",
       "enclosure_type": "audio/mpeg",
       "enclosure_length": "0",
@@ -196,7 +196,7 @@
       "published_at": "2026-05-19T07:00:00+00:00",
       "link": "https://share.transistor.fm/s/23c27a8d",
       "description": "As the true colors of one Lysander Bellor start to solidify, the gang decides to get some air. Hickory feeds the local wildlife. Vivi gets a new perspective. Rainy shoots her shot. Music in this episode created by Daniel Bukin, Raine B, and the Beekeeper Listen to the music from this episode and other Dodotunes HERE ! DodoBorne is a comedy storytelling actual play podcast where four friends dive into the world of Daggerheart, a tabletop roleplaying game by Darrington Press. ★ Support this podcast on Patreon ★ Learn more about your ad choices. Visit podcastchoices.com/adchoices",
-      "image_url": "https://megaphone.imgix.net/podcasts/0ef9f81e-d144-11f1-a05a-8bcf2879efc1/image/40e3ffb69617e2c03d174bcebb6aabd9.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/0ef9f81e-d144-11f1-a05a-8bcf2879efc1/image/40e3ffb69617e2c03d174bcebb6aabd9.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "enclosure_url": "https://traffic.megaphone.fm/NSR4503185137.mp3",
       "enclosure_type": "audio/mpeg",
       "enclosure_length": "0",
@@ -216,7 +216,7 @@
       "published_at": "2026-05-12T07:00:00+00:00",
       "link": "https://share.transistor.fm/s/faf6ec07",
       "description": "As this web is woven thicker and thicker, our students unravel more mysteries, including one that was definitely not meant for their ears. Hickory gets career advice. Rainy is interrogated. Vivi decodes a message. Music in this episode created by Daniel Bukin, Raine B, and the Beekeeper Listen to the music from this episode and other Dodotunes HERE ! DodoBorne is a comedy storytelling actual play podcast where four friends dive into the world of Daggerheart, a tabletop roleplaying game by Darrington Press. ★ Support this podcast on Patreon ★ Learn more about your ad choices. Visit podcastchoices.com/adchoices",
-      "image_url": "https://megaphone.imgix.net/podcasts/0ec21778-d144-11f1-a05a-ffc436ce94b4/image/40e3ffb69617e2c03d174bcebb6aabd9.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/0ec21778-d144-11f1-a05a-ffc436ce94b4/image/40e3ffb69617e2c03d174bcebb6aabd9.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "enclosure_url": "https://traffic.megaphone.fm/NSR6241343668.mp3",
       "enclosure_type": "audio/mpeg",
       "enclosure_length": "0",
@@ -236,7 +236,7 @@
       "published_at": "2026-05-05T07:00:00+00:00",
       "link": "https://share.transistor.fm/s/9ded91cf",
       "description": "Whew, what a day it’s been! Our students need time to recover after the intense discovery they made yesterday. Little do they know that whoever “Zelda’d” the poor professor isn’t the only one keeping secrets! Hickory has a rendezvous. Rainy tries her best. Vivi is hot to trot. Music in this episode created by Daniel Bukin Listen to the music from this episode and other Dodotunes HERE ! DodoBorne is a comedy storytelling actual play podcast where four friends dive into the world of Daggerheart, a tabletop roleplaying game by Darrington Press. ★ Support this podcast on Patreon ★ Learn more about your ad choices. Visit podcastchoices.com/adchoices",
-      "image_url": "https://megaphone.imgix.net/podcasts/0e8b1aa2-d144-11f1-b860-fbfaf4431189/image/40e3ffb69617e2c03d174bcebb6aabd9.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/0e8b1aa2-d144-11f1-b860-fbfaf4431189/image/40e3ffb69617e2c03d174bcebb6aabd9.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "enclosure_url": "https://traffic.megaphone.fm/NSR6528806105.mp3",
       "enclosure_type": "audio/mpeg",
       "enclosure_length": "0",
@@ -257,7 +257,7 @@
       "published_at": "2026-04-28T07:00:00+00:00",
       "link": "https://share.transistor.fm/s/d9fe378a",
       "description": "Gadzooks and Jinkies! A body has been found! While I can assure you it wasn't Hickory in the Lab with the Lead Pipe, I CAN assure you that a mystery is afoot! Our students must put their heads and antennae together to figure out what happened to their professor. What secrets lie in wait? What strange things will be found? Find out now! Rainy causes a kerfuffle. Hickory is confused. Vivi has mixed results with her magic. Music in this episode created by Daniel Bukin Listen to the music from this episode and other Dodotunes HERE ! DodoBorne is a comedy storytelling actual play podcast where four friends dive into the world of Daggerheart, a tabletop roleplaying game by Darrington Press. ★ Support this podcast on Patreon ★ Learn more about your ad choices. Visit podcastchoices.com/adchoices",
-      "image_url": "https://megaphone.imgix.net/podcasts/0e58f9fa-d144-11f1-b860-8f455eae48eb/image/40e3ffb69617e2c03d174bcebb6aabd9.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/0e58f9fa-d144-11f1-b860-8f455eae48eb/image/40e3ffb69617e2c03d174bcebb6aabd9.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "enclosure_url": "https://traffic.megaphone.fm/NSR2547104587.mp3",
       "enclosure_type": "audio/mpeg",
       "enclosure_length": "0",
@@ -275,7 +275,7 @@
       "published_at": "2026-04-21T07:00:00+00:00",
       "link": "https://share.transistor.fm/s/9f961bb9",
       "description": "Welcome to Polaris University! Join us as we follow our three favorite students: Rainy, Hickory, and Vivi, as they navigate school life at the most prestigious bastions of learning in Althea! Watch out though! Because something lurks, observing, and waiting. Vivi takes notes. Rainy gets to work. Hickory definitely does magic. Music in this episode created by Daniel Bukin Listen to the music from this episode and other Dodotunes HERE ! DodoBorne is a comedy storytelling actual play podcast where four friends dive into the world of Daggerheart, a tabletop roleplaying game by Darrington Press. ★ Support this podcast on Patreon ★ Learn more about your ad choices. Visit podcastchoices.com/adchoices",
-      "image_url": "https://megaphone.imgix.net/podcasts/0e1e965c-d144-11f1-b860-83f385baae6e/image/40e3ffb69617e2c03d174bcebb6aabd9.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/0e1e965c-d144-11f1-b860-83f385baae6e/image/40e3ffb69617e2c03d174bcebb6aabd9.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "enclosure_url": "https://traffic.megaphone.fm/NSR2943015612.mp3",
       "enclosure_type": "audio/mpeg",
       "enclosure_length": "0",
