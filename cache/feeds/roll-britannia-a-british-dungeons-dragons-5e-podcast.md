@@ -2,9 +2,9 @@
 
 - slug: `roll-britannia-a-british-dungeons-dragons-5e-podcast`
 - source: `https://feeds.acast.com/public/shows/68b7ebdab4b4b9b3d2c1a6d9`
-- fetched_at: `2026-12-03T02:33:33+00:00`
-- checked_at: `2026-12-03T02:33:33+00:00`
-- etag: `"djEuMi4wOjE3OTYxOTg0Mzk2OTc="`
+- fetched_at: `2026-12-09T21:15:55+00:00`
+- checked_at: `2026-12-09T21:15:55+00:00`
+- etag: `"djEuMi4wOjE3OTY4MDMyMzk2MDE="`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://www.rollbritannia.co.uk/",
   "description": "A British DnD 5e comedy podcast from 6 Brits, with little to no experience in dungeons or dragons. Join James (the DM), Tom (Keth Frostiron), Chip (Jeff Silverbow), Paul (Malrus Tosscoble), and Alex (Derek Normalbeard) on their pirate adventure, as...",
   "image_url": "https://assets.pippa.io/shows/68b7ebdab4b4b9b3d2c1a6d9/1759143365291-108eb10a-a959-46b8-804d-998001513db8.jpeg",
-  "fetched_at": "2026-12-03T02:33:33+00:00",
+  "fetched_at": "2026-12-09T21:15:55+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -26,6 +26,23 @@
     "ttrpg/dnd"
   ],
   "episodes": [
+    {
+      "key": "4c9bdc6e9d4c2bd4f4eb7060fa66294fa19b1152",
+      "title": "Ep. 360: Jammed - The Ratings Have Never Been Higher | #DND",
+      "published_at": "2026-12-09T08:00:00+00:00",
+      "link": "https://www.rollbritannia.co.uk/",
+      "description": "In this Dungeons and Dragons finale, long-buried grudges collide with hidden loyalties as the truth behind the mission finally begins to surface. A broadcast meant to break one monopoly threatens to expose something much larger, old allies reveal unexpected motives, and the party discovers that getting the plans onto every screen is only the beginning. As the Dice fall, familiar faces become far less trustworthy, vengeance becomes dangerously personal, and even victory starts to look suspiciously like the opening move in someone else’s game. By the time the dust settles, the skies of Patrium will never quite belong to the same people again. In this DnD story, fortunes collapse, secrets escape into the world, and somewhere beyond the noise of celebration, the first pieces of a new age are quietly being assembled. The adventure may be ending, but what has just been unleashed is only beginning to take shape. Who was truly guiding the party towards the broadcast all along? What will happen now that the secret can no longer be contained? And when the first spelljamming vessel finally leaves the world behind, who or what will be waiting beyond the stars? There's only one way to find out, grab your Dnd Dice, join Dungeon Master James , Alex ( Lance Goodthrust ), Chip ( Feets Duo ) and Special Guests from Roll From the Hip , Tom Mayo ( Lady Violence ) and Tom Midgely ( Togali ) and Roll Britannia. LIVE Events https://www.rollbritannia.co.uk/live | Patreon ⁠⁠⁠⁠⁠⁠⁠⁠⁠http://www.patreon.com/rollbritannia⁠⁠⁠⁠⁠⁠⁠⁠⁠ | Feedspot https://podcast.feedspot.com/dnd_podcasts/ | Sound & music by Syrinscape: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://syrinscape.com/attributions/?id=142440 ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ | Roll Britannia is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast ©Wizards of the Coast LLC. Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/68b7ebdab4b4b9b3d2c1a6d9/1794864692555-5ef56da9-5a50-461c-82de-b2185c9b5922.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/open/s/68b7ebdab4b4b9b3d2c1a6d9/e/6ac7d2317ce338e8cdd98ed2/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "75880489",
+      "itunes_duration": "1:19:02",
+      "speakers": [],
+      "topics": [
+        "jammed",
+        "ratings"
+      ]
+    },
     {
       "key": "59c8a5e18b6039780a473ed3ebd4559895dacfe9",
       "title": "Ep. 359: Jammed - The Red Light Is On | #DND",
@@ -8352,6 +8369,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-09 — Ep. 360: Jammed - The Ratings Have Never Been Higher | #DND
 - 2026-12-02 — Ep. 359: Jammed - The Red Light Is On | #DND
 - 2026-11-25 — Ep. 358: Jammed - We’re Going Into a Tunnel | #DND — speakers: Jammed We’re
 - 2026-11-18 — Ep. 357: Jammed - The Flying Danishman | #DND
