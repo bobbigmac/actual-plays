@@ -2,10 +2,10 @@
 
 - slug: `the-glass-cannon-podcast`
 - source: `https://feeds.megaphone.fm/QCD8414694967`
-- fetched_at: `2026-12-08T04:27:40+00:00`
-- checked_at: `2026-12-08T04:27:40+00:00`
-- etag: `"d779fd2cdf687f09d20f7b0d6359e1ea"`
-- last_modified: `Mon, 07 Dec 2026 17:00:54 GMT`
+- fetched_at: `2026-12-09T05:53:25+00:00`
+- checked_at: `2026-12-09T05:53:25+00:00`
+- etag: `"12404e9ba01b7b35fa5185b4d174f685"`
+- last_modified: `Wed, 09 Dec 2026 05:00:48 GMT`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://the-glass-cannon-podcast.simplecast.com",
   "description": "Welcome to the Glass Cannon Podcast! In the spirit of old-school D&D, a collection of comedians, actors and super-nerds come together to create what is widely considered to be the gold standard of actual play podcasts. Interweaving immersive storytelling with irreverent, improvised humor, the Glass Cannon Podcast delivers, like no other, the experience of what it's really like to sit around a table rolling dice and busting chops with your best buds. Here you will find our original 326 plus episode complete campaign of the Pathfinder 1E Giantslayer Adventure Path, our brand new and highly anticipated Shadowdark campaign, our complete Pathfinder 2E Gatewalkers campaign, our Call of Cthulhu 7E Masks of Nyarlathotep series Time For Chaos currently in its third season, our 2025 Glass Cannon Live! tour featuring the Pathfinder 2E homebrew Ascension campaign, our ongoing Glass Cannon Live! tour of the Pathfinder 1E Strange Aeons Adventure Path converted halfway through to Pathfinder 2E and so much more!",
   "image_url": "https://image.simplecastcdn.com/images/8205897d-9648-4dfc-b506-ebc10f4e89c8/46109deb-f36d-4541-b12d-b5599c7ce340/3000x3000/gcp_sotb_podcast_platforms_graphic.jpg?aid=rss_feed",
-  "fetched_at": "2026-12-08T04:27:40+00:00",
+  "fetched_at": "2026-12-09T05:53:25+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -26,6 +26,31 @@
     "actual-play"
   ],
   "episodes": [
+    {
+      "key": "720a7211834f3e0e5c0a08454a32f5daf7b4ffd2",
+      "title": "Counsel, Rest, and Healing | The Secret Fire Chapter 6 | The One Ring RPG",
+      "published_at": "2026-12-09T05:00:00+00:00",
+      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/counsel-rest-and-healing-the-secret-fire-chapter-6-the-one-ring-rpg-4dFIZJx_",
+      "description": "A Fellowship Phase—our company visits The Last Homely House. Cast: Paula Deming, Chris Grace, Jason Charles Miller, Skid Maher, and Jared Logan Watch the video here: https://youtu.be/dEw_h6zZmg4 Logo and Original Artwork by Josh Fisher Access every available episode of The Secret Fire along with exclusive podcasts, ad-free episodes, and so much more at http://www.jointhenaish.com⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "image_url": "https://image.simplecastcdn.com/images/8205897d-9648-4dfc-b506-ebc10f4e89c8/94926f4b-42f6-4292-b4b6-a195b754d7e1/3000x3000/tsflogo_with_artsquare4k_3000x3000.jpg?aid=rss_feed",
+      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/ac205921-4cf2-4414-89a2-15a753105f6a/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=ac205921-4cf2-4414-89a2-15a753105f6a&feed=UTUNOAis",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "93853108",
+      "itunes_duration": "01:37:41",
+      "speakers": [
+        "Paula Deming",
+        "Chris Grace"
+      ],
+      "topics": [
+        "counsel",
+        "rest",
+        "healing",
+        "secret",
+        "fire",
+        "chapter",
+        "ring"
+      ]
+    },
     {
       "key": "a72ae1510ad908f86654c840d5710126b3de73ca",
       "title": "GCN Community Update December 7, 2026",
@@ -21704,27 +21729,6 @@
         "giantslayer",
         "pathfinder"
       ]
-    },
-    {
-      "key": "b370ea3baadb895f33c0e41b165001e7374f1fd1",
-      "title": "Break Out Sesh | The Glass Cannon Podcast Giantslayer E155 | Pathfinder 1E",
-      "published_at": "2018-05-15T04:00:00+00:00",
-      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/break-out-sesh-the-glass-cannon-podcast-giantslayer-e155-pathfinder-1e-SxcLw1bY",
-      "description": "The party enacts a plan to deal with a situation that's haunted them since they arrived in Skirgaard. For more podcasts and livestreams, visit glasscannonnetwork.com . To become an official member of the Naish, subscribe today at http://www.jointhenaish.com . Want to be a part of Glass Cannon Nation? Follow us at twitter.com/glasscannonpod instagram.com/theglasscannon facebook.com/glasscannonnetwork tiktok.com/@glasscannonnetwork Get the best apparel and gaming accessories in the biz at https://glasscannonnetwork.com/store If you enjoyed this, we have several other series featuring Call of Cthulhu - Time For Chaos Delta Green - Get in the Trunk Pathfinder 2E - Glass Cannon Live! Strange Aeons Pathfinder 1E - Legacy of the Ancients Traveller - Voyagers of the Jump and so much more! Join us every Thursday night for Campaign Two of The Glass Cannon Podcast – a playthrough of the Pathfinder 2E Gatewalkers Adventure Path! Videos premiere on YouTube Thursday nights at 8PM ET with a companion podcast available at midnight. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "image_url": null,
-      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/e108e38b-4f69-485d-aaf2-58de92de9334/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=e108e38b-4f69-485d-aaf2-58de92de9334&feed=UTUNOAis",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "78437020",
-      "itunes_duration": "01:21:07",
-      "speakers": [],
-      "topics": [
-        "sesh",
-        "glass",
-        "cannon",
-        "podcast",
-        "giantslayer",
-        "pathfinder"
-      ]
     }
   ]
 }
@@ -21733,6 +21737,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-09 — Counsel, Rest, and Healing | The Secret Fire Chapter 6 | The One Ring RPG — speakers: Paula Deming, Chris Grace
 - 2026-12-07 — GCN Community Update December 7, 2026 — speakers: Community Update December, Darkened Room
 - 2026-12-07 — Ask the Birds | Blood of the Wild S1 E51 | Pathfinder 2E Quest for the Frozen Flame — speakers: Frozen Flame
 - 2026-12-05 — Ground Zero | Time For Chaos S4 E20 | Call of Cthulhu Masks of Nyarlathotep — speakers: Ground Zero
@@ -22732,4 +22737,3 @@
 - 2018-06-05 — Bring in 'da Noise, Bring in 'da Monk | The Glass Cannon Podcast Giantslayer E158 | Pathfinder 1E
 - 2018-05-29 — Enter the Wagon 2: I'll Hag What She's Hagging | The Glass Cannon Podcast Giantslayer E157 | Pathfinder 1E
 - 2018-05-22 — Enter the Wagon | The Glass Cannon Podcast Giantslayer E156 | Pathfinder 1E
-- 2018-05-15 — Break Out Sesh | The Glass Cannon Podcast Giantslayer E155 | Pathfinder 1E

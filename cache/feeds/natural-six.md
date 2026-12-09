@@ -2,9 +2,9 @@
 
 - slug: `natural-six`
 - source: `https://feeds.acast.com/public/shows/natural-six`
-- fetched_at: `2026-12-02T02:54:17+00:00`
-- checked_at: `2026-12-02T02:54:17+00:00`
-- etag: `"djEuMi4wOjE3OTYxNTUyMzk4ODE="`
+- fetched_at: `2026-12-09T05:53:25+00:00`
+- checked_at: `2026-12-09T05:53:25+00:00`
+- etag: `"djEuMi4wOjE3OTY3NjAwMzk3ODA="`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://shows.acast.com/natural-six",
   "description": "Dungeons & Dragons 5e Actual Play",
   "image_url": "https://assets.pippa.io/shows/65de51ac5568ae001627fe39/1712568369965-6c55533b9dba4cdc3e5f90b179737451.jpeg",
-  "fetched_at": "2026-12-02T02:54:17+00:00",
+  "fetched_at": "2026-12-09T05:53:25+00:00",
   "owners": [
     "Harry McEntire",
     "Ben Starr",
@@ -31,6 +31,31 @@
     "entertainment"
   ],
   "episodes": [
+    {
+      "key": "2d7fba6e437195bda01fb1e775e4e534d1e8713f",
+      "title": "Ep. 69 The Taste of Betrayal",
+      "published_at": "2026-12-08T20:00:00+00:00",
+      "link": "https://shows.acast.com/natural-six/episodes/ep-69-the-taste-of-betrayal",
+      "description": "There is much to be said for a good glass of wine, especially when shared amongst friends. Yet even the sweetest of offerings can leave the bitterest of tastes, and when the wine flows so freely, should we not question the hand that fills our glass? As the night draws in and dreams begin to take hold, perhaps a whisper in the dark is all it takes to discover that things aren’t quite as they seem. When faced with danger, some might take flight, while others find themselves wishing they could simply leap away, and even amidst the chaos of the storm, thunder is never far behind. Yet chaos can be a powerful weapon, and when the dust settles and the truth remains just out of reach, how do we decide who deserves mercy, and who has already squandered it? After all, there are those who fight because they wish to, and those who fight in the hope that one day, they will no longer have to. --- Support us on Patreon! https://www.patreon.com/naturalsix Join our Discord! https://discord.gg/HNV56DADnJ Follow us on Twitter: https://www.twitter.com/naturalsix Follow us on Instagram: https://www.instagram.com/natural_six Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/65de51ac5568ae001627fe39/1712568369965-6c55533b9dba4cdc3e5f90b179737451.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/open/s/65de51ac5568ae001627fe39/e/6b17477a6b3a970b73586a59/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "203036212",
+      "itunes_duration": "3:31:29",
+      "speakers": [
+        "Betrayal There",
+        "Harry McEntire",
+        "Ben Starr",
+        "Hollie Bennett",
+        "Alex Jordan",
+        "Aoife Wilson",
+        "Doug Cockle"
+      ],
+      "topics": [
+        "taste",
+        "betrayal"
+      ]
+    },
     {
       "key": "65784d00e9d96b8f4172d08abf9a25a3d892d63c",
       "title": "Action Surge Episode 68",
@@ -3565,6 +3590,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-08 — Ep. 69 The Taste of Betrayal — speakers: Betrayal There, Harry McEntire, Ben Starr, Hollie Bennett, Alex Jordan, Aoife Wilson, Doug Cockle
 - 2026-12-01 — Action Surge Episode 68 — speakers: Harry McEntire, Ben Starr, Hollie Bennett, Alex Jordan, Aoife Wilson, Doug Cockle
 - 2026-11-24 — Ep. 68 Another Breakthrough — speakers: Another Breakthrough Exclamations, Harry McEntire, Ben Starr, Hollie Bennett, Alex Jordan, Aoife Wilson, Doug Cockle
 - 2026-11-17 — Action Surge Episode 67 — speakers: Harry McEntire, Ben Starr, Hollie Bennett, Alex Jordan, Aoife Wilson, Doug Cockle
