@@ -2,10 +2,10 @@
 
 - slug: `rotating-heroes`
 - source: `https://feeds.captivate.fm/rotating-heroes/`
-- fetched_at: `2026-12-04T14:59:19+00:00`
-- checked_at: `2026-12-04T14:59:19+00:00`
-- etag: `W/"5de2b63b420f2d7133d447d774d8246f"`
-- last_modified: `Fri, 04 Dec 2026 10:00:00 GMT`
+- fetched_at: `2026-12-11T23:41:30+00:00`
+- checked_at: `2026-12-11T23:41:30+00:00`
+- etag: `W/"ba1fb4a688a760af2a7e3f1e042ce7df"`
+- last_modified: `Fri, 11 Dec 2026 10:00:00 GMT`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -18,13 +18,31 @@
   "link": "https://audioboom.com/channels/5167570",
   "description": "Follow the adventures of a rotating cast featuring the funniest comedians, actors and improvisors around. Listen as they attempt daring deeds, epic exploits and behave like buffoons in this comedy actual play series from Jasper William Cartwright.",
   "image_url": "https://audioboom.com/i/43479826.jpg",
-  "fetched_at": "2026-12-04T14:59:19+00:00",
+  "fetched_at": "2026-12-11T23:41:30+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
     "games"
   ],
   "episodes": [
+    {
+      "key": "5406a8746afba972a53601bb106dc0e8a24e685e",
+      "title": "Axis Arc 4 Ep 7 - Chain of Memories PART 2",
+      "published_at": "2026-12-11T10:00:00+00:00",
+      "link": "https://audioboom.com/posts/8984253",
+      "description": "Lost deep in a cave with no memory of how they got there, Tundra, Aully and Shaddy must piece together recent events one at a time to find their way forward. --- GET MORE ROTATING HEROES ACTION ON PATREON ROTATOES! If you enjoyed this episode and need of more space shenanigans in your life, then check out The Rotating Heroes Patreon and be sure to use the code AULLY50 to get 50% off your first month! Get access to exclusive shows like our behind-the-scenes Arc Barks, and Off Leash: Character Creations before each new campaign starts. You'll also receive instant, ad-free access to the ENTIRE back catalogue of campaigns, listen to the latest Axis episodes as soon as they drop, bonus shows, live streams, exclusive character art, AMAs and much, much more! If you haven't checked it out in a while why not also head on over to our merch store , it's getting a revamp soon so this might be your last chance to grab some of the current designs we have in stock! WANT EVEN MORE ACTUAL PLAY GOODNESS? Then check out the official second season from the Oaths & Empires universe , the Book of Kaium! GM Jasper William Cartwright whisks his now not-so-rookie players Tom McKay and Luke Dale off to the brand new continent of Kaium, where the world is bright, golden and playfully dangerous. Joining forces with brand new players Alex McCauley and Anna María, this unlikely party of politicians, pirates and pick-pockets as they take on the mission of their lives. Rotating Heroes is a 12 Sided Studios Production",
+      "image_url": "https://audioboom.com/i/43833898.png",
+      "enclosure_url": "https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8984253.mp3?modified=1796301133&sid=5167570&source=rss",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "2206",
+      "speakers": [],
+      "topics": [
+        "axis",
+        "chain",
+        "memories"
+      ]
+    },
     {
       "key": "940edc2ed039d510ded692fe1857f31b93438afb",
       "title": "Axis Arc 4 Ep 7 - Chain of Memories PART 1",
@@ -3193,6 +3211,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-11 — Axis Arc 4 Ep 7 - Chain of Memories PART 2
 - 2026-12-04 — Axis Arc 4 Ep 7 - Chain of Memories PART 1
 - 2026-11-27 — Axis Arc 4 Ep 6 - Clowning Around PART 2
 - 2026-11-20 — Axis Arc 4 Ep 6 - Clowning Around PART 1
