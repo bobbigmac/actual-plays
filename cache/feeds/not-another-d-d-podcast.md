@@ -2,9 +2,9 @@
 
 - slug: `not-another-d-d-podcast`
 - source: `https://www.omnycontent.com/d/playlist/77bedd50-a734-42aa-9c08-ad86013ca0f9/4dbfc420-53a4-40c6-bbc7-ad8d012bc602/6ede3615-a245-4eae-9087-ad8d012bc631/podcast.rss`
-- fetched_at: `2026-12-04T04:29:29+00:00`
-- checked_at: `2026-12-04T04:29:29+00:00`
-- last_modified: `Fri, 04 Dec 2026 03:41:20 GMT`
+- fetched_at: `2026-12-11T05:57:20+00:00`
+- checked_at: `2026-12-11T05:57:20+00:00`
+- last_modified: `Fri, 11 Dec 2026 04:10:40 GMT`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://headgum.com/not-another-dd-podcast",
   "description": "Welcome to NADDPOD! Join Dungeon Master Brian Murphy as he leads players Emily Axford, Caldwell Tanner and Jake Hurwitz on a comedic, actual-play adventure through the realms of Bahumia and Beyond. The show also features a score composed and performed by Emily Axford. This team has created a variety of D&D campaigns, as well as numerous other series such as DUNGEON COURT and 8-BIT BOOK CLUB . They also occasionally hit the road and roll dice live on stage.",
   "image_url": "https://content.production.cdn.art19.com/images/8e/c4/97/cc/8ec497cc-0c6a-4dc1-bd51-e74ec4f275e9/8a3aa6931de7c75d671b912d84554db3364d870da65fa0f210d1ef8f9525957eb1d0daf0e8dabf75568de82710803e1df9f2c6742a08b2f8c6fb452824881e28.jpeg",
-  "fetched_at": "2026-12-04T04:29:29+00:00",
+  "fetched_at": "2026-12-11T05:57:20+00:00",
   "owners": [
     "Brian Murphy",
     "Emily Axford",
@@ -31,6 +31,29 @@
     "ttrpg/dnd"
   ],
   "episodes": [
+    {
+      "key": "806dd4e9388d91a2cedc788d4d2426a9631b86e6",
+      "title": "Skaldova Season 2 - Ep. 9: The Night That Won't End",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "link": "https://art19.com/shows/not-another-d-and-d-podcast/episodes/3ef7793b-a81a-42fb-80ca-24d98b6346bd",
+      "description": "The Zu Crew traverses The Fey Yonder! Welly makes way, Zudrick makes up, Boggy makes out. Sound Mixing and Editing by Brian Murphy and Faris Monshi Music / Sound Effects Include: \"Blackthorn Hall\" by Emily Axford \"The Fey Yonder\" by Emily Axford \"A Humble Farmer / Wooded Wonder\" by Emily Axford \"An Innocent Flirtation\" by Emily Axford \"Fabric of Fate\" by Emily Axford \"A Fairy Remembers\" by Emily Axford \"A Memory\" by Emily Axford See Privacy Policy at https://art19.com/privacy and California Privacy Notice at https://art19.com/privacy#do-not-sell-my-info .",
+      "image_url": "https://content.production.cdn.art19.com/images/2d/16/ea/9d/2d16ea9d-bbde-4be1-ad6e-f1e77f01504f/45316fd1710a8f56a28d8fca12887ba53fa4275ea48df049c448442a01887a97de6ddf281af6f6e8e64869950b311ae48ae4c43208757d737561d4ac1a48828f.jpeg",
+      "enclosure_url": "https://pdst.fm/e/s.gum.fm/s-5ab17200924c300d57a5856b/rss.art19.com/episodes/3ef7793b-a81a-42fb-80ca-24d98b6346bd.mp3?rss_browser=BAhJIhlzdGF0aWMtcG9kY2FzdC1pbmRleAY6BkVU--2656328431f62129a198f06ee2107dc20a8ea57e",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "67916277",
+      "itunes_duration": "01:10:44",
+      "speakers": [
+        "Brian Murphy",
+        "Emily Axford",
+        "Jake Hurwitz",
+        "Caldwell Tanner"
+      ],
+      "topics": [
+        "skaldova",
+        "season",
+        "night"
+      ]
+    },
     {
       "key": "59be7cdbafe9b5cc135fb9d2f27edff0351fbd72",
       "title": "Skaldova Season 2 - Ep. 8: The Neverending Fey Yonder",
@@ -11727,6 +11750,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-10 — Skaldova Season 2 - Ep. 9: The Night That Won't End — speakers: Brian Murphy, Emily Axford, Jake Hurwitz, Caldwell Tanner
 - 2026-12-03 — Skaldova Season 2 - Ep. 8: The Neverending Fey Yonder — speakers: Brian Murphy, Emily Axford, Jake Hurwitz, Caldwell Tanner
 - 2026-11-19 — Skaldova Season 2 - Ep. 7: The Body — speakers: Brian Murphy, Emily Axford, Jake Hurwitz, Caldwell Tanner
 - 2026-11-13 — Surprise Round! - Grin and (Fozzie) Bear It — speakers: Surprise Round, Brian Murphy, Emily Axford, Jake Hurwitz, Caldwell Tanner

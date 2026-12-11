@@ -2,10 +2,10 @@
 
 - slug: `the-glass-cannon-podcast`
 - source: `https://feeds.megaphone.fm/QCD8414694967`
-- fetched_at: `2026-12-09T05:53:25+00:00`
-- checked_at: `2026-12-09T05:53:25+00:00`
-- etag: `"12404e9ba01b7b35fa5185b4d174f685"`
-- last_modified: `Wed, 09 Dec 2026 05:00:48 GMT`
+- fetched_at: `2026-12-11T05:57:20+00:00`
+- checked_at: `2026-12-11T05:57:20+00:00`
+- etag: `"ba93d8fbd64f8b62e01e8bd3a7a766de"`
+- last_modified: `Fri, 11 Dec 2026 05:01:00 GMT`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://the-glass-cannon-podcast.simplecast.com",
   "description": "Welcome to the Glass Cannon Podcast! In the spirit of old-school D&D, a collection of comedians, actors and super-nerds come together to create what is widely considered to be the gold standard of actual play podcasts. Interweaving immersive storytelling with irreverent, improvised humor, the Glass Cannon Podcast delivers, like no other, the experience of what it's really like to sit around a table rolling dice and busting chops with your best buds. Here you will find our original 326 plus episode complete campaign of the Pathfinder 1E Giantslayer Adventure Path, our brand new and highly anticipated Shadowdark campaign, our complete Pathfinder 2E Gatewalkers campaign, our Call of Cthulhu 7E Masks of Nyarlathotep series Time For Chaos currently in its third season, our 2025 Glass Cannon Live! tour featuring the Pathfinder 2E homebrew Ascension campaign, our ongoing Glass Cannon Live! tour of the Pathfinder 1E Strange Aeons Adventure Path converted halfway through to Pathfinder 2E and so much more!",
   "image_url": "https://image.simplecastcdn.com/images/8205897d-9648-4dfc-b506-ebc10f4e89c8/46109deb-f36d-4541-b12d-b5599c7ce340/3000x3000/gcp_sotb_podcast_platforms_graphic.jpg?aid=rss_feed",
-  "fetched_at": "2026-12-09T05:53:25+00:00",
+  "fetched_at": "2026-12-11T05:57:20+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -26,6 +26,29 @@
     "actual-play"
   ],
   "episodes": [
+    {
+      "key": "701d4d07d82d5fb9629360b788896d02f08579fb",
+      "title": "Diabolical | The Glass Cannon Podcast: Shadows of the Broken E8 | Shadowdark RPG",
+      "published_at": "2026-12-11T05:00:00+00:00",
+      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/diabolical-the-glass-cannon-podcast-shadows-of-the-broken-e8-shadowdark-rpg-1J_jYRal",
+      "description": "The heroes' first steps into the Dolmenwood come unexpectedly and with a great deal of danger. Watch the video here: https://youtu.be/C8YeoWkrQ9A Get BONUS CONTENT every week at ⁠ http://jointhenaish.com ⁠, including After Dark, our exclusive Glass Cannon Podcast companion where we discuss and break down the latest episode, plus ad-free episodes, exclusive podcasts, and more. Foundry VTT is the official virtual tabletop of The Glass Cannon Podcast. Get Foundry VTT and learn more about Ember and the Crucible system at https://foundryvtt.com/gcp Norse Foundry is the official dice sponsor of The Glass Cannon Podcast. Meet your random number generating needs at https://norsefoundry.com Visit https://rula.com/TGC because you deserve mental healthcare that works with you, not against your budget. Enter the Shadowdark at your gaming table by visiting https://www.thearcanelibrary.com/?utm_source=glasscannon Explore Dolmenwood at your own gaming table by visiting https://dolmenwood.com Enter the Shadowdark at your gaming table by visiting https://www.thearcanelibrary.com/?utm_source=glasscannon The Dolmenwood Player's Book is back in stock! Get your copy here: https://necroticgnome.com/products/dolmenwood-players-book Executive Producer and Gamemaster: Joe O'Brien Cast: Sydney Amanuel, Matthew Capodicasa, Skid Maher, and Kate Stamas Cinematographer: Matt Brodie Producer and Editor: Francis Mrema Audio Engineer and Graphics: CJ Paschall Production Coordinator: Michael Mooridian Quality Assurance: Brian McDermott Art Direction: Josh Fisher Intro Song: \"In the Shadowdark\" by Jason Charles Miller Performed by: Jason Charles Miller with Sydney Amanuel Listen: https://open.spotify.com/album/0XO66TJKfOznx575cVIHEV?si=Zo3QMDwAR2in_0g6tge96A&nd=1&dlsi=6333aeb5b Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "image_url": "https://image.simplecastcdn.com/images/8205897d-9648-4dfc-b506-ebc10f4e89c8/9df9a111-3a20-4434-b9f9-5d7dd3f01977/3000x3000/gcp_4008_podcast.png?aid=rss_feed",
+      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/6ef751fe-3245-44c5-a326-f41b004165f8/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=6ef751fe-3245-44c5-a326-f41b004165f8&feed=UTUNOAis",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "85730184",
+      "itunes_duration": "01:29:17",
+      "speakers": [
+        "Shadowdark Rpg"
+      ],
+      "topics": [
+        "glass",
+        "cannon",
+        "podcast",
+        "shadow",
+        "broken",
+        "shadowdark"
+      ]
+    },
     {
       "key": "720a7211834f3e0e5c0a08454a32f5daf7b4ffd2",
       "title": "Counsel, Rest, and Healing | The Secret Fire Chapter 6 | The One Ring RPG",
@@ -21708,27 +21731,6 @@
         "giantslayer",
         "pathfinder"
       ]
-    },
-    {
-      "key": "170bcce72a3d2911d1f6852a0c952f13f556cba3",
-      "title": "Enter the Wagon | The Glass Cannon Podcast Giantslayer E156 | Pathfinder 1E",
-      "published_at": "2018-05-22T04:00:00+00:00",
-      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/enter-the-wagon-the-glass-cannon-podcast-giantslayer-e156-pathfinder-1e-lnaa8YpD",
-      "description": "Having freed the slaves from captivity in Skirgaard, the heroes' journey down the mountainside is interrupted by a strange expedition heading back up the mountain with more slaves in tow. For more podcasts and livestreams, visit glasscannonnetwork.com . To become an official member of the Naish, subscribe today at http://www.jointhenaish.com . Want to be a part of Glass Cannon Nation? Follow us at twitter.com/glasscannonpod instagram.com/theglasscannon facebook.com/glasscannonnetwork tiktok.com/@glasscannonnetwork Get the best apparel and gaming accessories in the biz at https://glasscannonnetwork.com/store If you enjoyed this, we have several other series featuring Call of Cthulhu - Time For Chaos Delta Green - Get in the Trunk Pathfinder 2E - Glass Cannon Live! Strange Aeons Pathfinder 1E - Legacy of the Ancients Traveller - Voyagers of the Jump and so much more! Join us every Thursday night for Campaign Two of The Glass Cannon Podcast – a playthrough of the Pathfinder 2E Gatewalkers Adventure Path! Videos premiere on YouTube Thursday nights at 8PM ET with a companion podcast available at midnight. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "image_url": null,
-      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/4ec452ca-b900-4c4e-9e1d-9c18a5fbee2f/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=4ec452ca-b900-4c4e-9e1d-9c18a5fbee2f&feed=UTUNOAis",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "67970571",
-      "itunes_duration": "01:10:13",
-      "speakers": [],
-      "topics": [
-        "wagon",
-        "glass",
-        "cannon",
-        "podcast",
-        "giantslayer",
-        "pathfinder"
-      ]
     }
   ]
 }
@@ -21737,6 +21739,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-11 — Diabolical | The Glass Cannon Podcast: Shadows of the Broken E8 | Shadowdark RPG — speakers: Shadowdark Rpg
 - 2026-12-09 — Counsel, Rest, and Healing | The Secret Fire Chapter 6 | The One Ring RPG — speakers: Paula Deming, Chris Grace
 - 2026-12-07 — GCN Community Update December 7, 2026 — speakers: Community Update December, Darkened Room
 - 2026-12-07 — Ask the Birds | Blood of the Wild S1 E51 | Pathfinder 2E Quest for the Frozen Flame — speakers: Frozen Flame
@@ -22736,4 +22739,3 @@
 - 2018-06-12 — Blood From a Stone Shape | The Glass Cannon Podcast Giantslayer E159 | Pathfinder 1E
 - 2018-06-05 — Bring in 'da Noise, Bring in 'da Monk | The Glass Cannon Podcast Giantslayer E158 | Pathfinder 1E
 - 2018-05-29 — Enter the Wagon 2: I'll Hag What She's Hagging | The Glass Cannon Podcast Giantslayer E157 | Pathfinder 1E
-- 2018-05-22 — Enter the Wagon | The Glass Cannon Podcast Giantslayer E156 | Pathfinder 1E

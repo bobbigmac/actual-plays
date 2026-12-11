@@ -2,10 +2,10 @@
 
 - slug: `the-adventure-zone`
 - source: `https://feeds.simplecast.com/cYQVc__c`
-- fetched_at: `2026-11-26T17:01:14+00:00`
-- checked_at: `2026-11-26T17:01:14+00:00`
-- etag: `"653df72cd1de28eccfc38222e8afc511"`
-- last_modified: `Thu, 26 Nov 2026 12:00:32 GMT`
+- fetched_at: `2026-12-11T05:57:20+00:00`
+- checked_at: `2026-12-11T05:57:20+00:00`
+- etag: `"a143f5755d6e659ae461c828a8c1455a"`
+- last_modified: `Thu, 10 Dec 2026 12:00:40 GMT`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://adventurezone.simplecast.com",
   "description": "Justin, Travis and Griffin McElroy from My Brother, My Brother and Me have recruited their dad Clint for a campaign of high adventure. Join the McElroys as they find their fortune and slay an unconscionable number of ... you know, kobolds or whatever in ... The Adventure Zone..",
   "image_url": "https://image.simplecastcdn.com/images/9ba52d4c-4e8c-4203-a3de-be89969671f2/19f0432c-ab24-49c1-946c-6c5e76f33ed8/3000x3000/cropped_1791393495062.jpg?aid=rss_feed",
-  "fetched_at": "2026-11-26T17:01:14+00:00",
+  "fetched_at": "2026-12-11T05:57:20+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -26,6 +26,24 @@
     "actual-play"
   ],
   "episodes": [
+    {
+      "key": "99951f1d3762a27d6397a3f4a07fbe8032fb2f02",
+      "title": "The Adventure Zone Providence: Episode 6",
+      "published_at": "2026-12-10T12:00:00+00:00",
+      "link": "https://adventurezone.simplecast.com/episodes/the-adventure-zone-providence-episode-6-zIqJ6Ly5",
+      "description": "The old gods confront an an even older foe in their effort to stop the dark ritual and save the residents of both the astral and the mortal planes. We're playing Super Normal from Ursidice: https://ursidice.com/supernormal/ Original Music by Griffin McElroy Additional Music in this Episode: \"Horror\" by Pulsebox: https://freemusicarchive.org/music/pulsebox/; \"Like Clockwork\" by Maarten Schellekens: https://open.spotify.com/artist/35HKcY4o7vVi5rzJ0gPxis?si=MjRLCJu1TYCUo2L5PUofTw&nd=1&dlsi=6c2ef7c6f2ac4286; Unsettling Horror Atmosphere for Psychological Thriller\" and \"Uneasy Horror Atmosphere for Found Footage\" by Alex Morgan: https://freemusicarchive.org/music/alex-morgan/; \"Slow Muties\" by ROZKOL: https://rozkol.bandcamp.com/; \"Ancient\" by Lightning Traveler: https://open.spotify.com/artist/1oLhhXyQ8Xf4CUrO7Ir0vU; \"Stars\" by Sabine Bloch x Fachhochschule Dortmund: https://sabinebloch.de/; and \"Sad Piano Ambient\" by Life Saturation: https://litesaturation.com/. Harmony House: https://harmonyhousewv.com/ Help support this show and unlock bonus content! Become a member at https://maximumfun.org/jointaz",
+      "image_url": "https://image.simplecastcdn.com/images/ab2ecf0d-35c9-4d5a-928d-82855fd0f7c9/0f52a5b6-b9bf-4911-96f5-b9ade4f48df6/3000x3000/tazprovcoverfinal.jpg?aid=rss_feed",
+      "enclosure_url": "https://afp-9384.calisto.simplecastaudio.com/e7ec86c9-5b4f-4c1c-af7b-0957921e175d/episodes/dffde3dc-e9af-43f0-a627-ebeb523750bf/audio/128/default.mp3?aid=rss_feed&awCollectionId=e7ec86c9-5b4f-4c1c-af7b-0957921e175d&awEpisodeId=dffde3dc-e9af-43f0-a627-ebeb523750bf&feed=cYQVc__c",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "66664038",
+      "itunes_duration": "00:53:45",
+      "speakers": [],
+      "topics": [
+        "adventure",
+        "zone",
+        "providence"
+      ]
+    },
     {
       "key": "4398d98bb9fbb0ecbfe709eeb723181667a7b93b",
       "title": "The Adventure Zone Providence: Episode 5",
@@ -8257,6 +8275,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-10 — The Adventure Zone Providence: Episode 6
 - 2026-11-26 — The Adventure Zone Providence: Episode 5
 - 2026-11-12 — The Adventure Zone Providence: Episode 4
 - 2026-10-29 — The Adventure Zone Providence: Episode 3 — speakers: Tintatbula Spira

@@ -250,8 +250,8 @@
       "etag": "\"djEuMi4wOjE3OTYxNDQ0Mzk0Nzc=\""
     },
     "worlds-beyond-number": {
-      "last_checked_at": "2026-12-10T09:47:11+00:00",
-      "last_checked_unix": 1796896033,
+      "last_checked_at": "2026-12-11T05:57:20+00:00",
+      "last_checked_unix": 1796968643,
       "etag": "\"db89acdd449f98270e3890b31a3fd166\"",
       "last_modified": "Tue, 08 Dec 2026 16:52:16 GMT"
     },
@@ -285,8 +285,8 @@
       "consecutive_failures": 0
     },
     "dumbgeons-and-dragons-a-funny-rules-light-d-d-actual-play-podcast": {
-      "last_checked_at": "2026-12-10T09:47:11+00:00",
-      "last_checked_unix": 1796896034,
+      "last_checked_at": "2026-12-11T05:57:20+00:00",
+      "last_checked_unix": 1796968644,
       "last_modified": "Wed, 09 Dec 2026 08:00:00 GMT",
       "consecutive_failures": 0
     },
@@ -302,14 +302,14 @@
       "consecutive_failures": 0
     },
     "force-majeure-a-star-wars-actual-play-podcast": {
-      "last_checked_at": "2026-12-10T09:47:11+00:00",
-      "last_checked_unix": 1796896034,
+      "last_checked_at": "2026-12-11T05:57:20+00:00",
+      "last_checked_unix": 1796968644,
       "etag": "\"dabe5733b3fdce58f1e3eddcef97e11b\"",
       "last_modified": "Sat, 05 Dec 2026 17:10:58 GMT"
     },
     "friends-at-the-table": {
-      "last_checked_at": "2026-12-10T09:47:11+00:00",
-      "last_checked_unix": 1796896034,
+      "last_checked_at": "2026-12-11T05:57:20+00:00",
+      "last_checked_unix": 1796968644,
       "etag": "\"34a0363d2786247b1ac2f7ba924095c3\"",
       "last_modified": "Wed, 25 Nov 2026 00:56:03 GMT"
     },
@@ -409,11 +409,11 @@
       "last_modified": "Sat, 06 Dec 2025 17:09:19 GMT"
     },
     "legendlark": {
-      "last_checked_at": "2026-12-10T09:47:11+00:00",
-      "last_checked_unix": 1796896036,
+      "last_checked_at": "2026-12-11T05:57:20+00:00",
+      "last_checked_unix": 1796968645,
       "etag": "W/\"12341e-nT0zTWrDKxOBU5onRLN1jasZ+UQ\"",
       "consecutive_failures": 0,
-      "last_modified": "Thu, 26 Nov 2026 22:06:38 GMT"
+      "last_modified": "Thu, 10 Dec 2026 23:23:16 GMT"
     },
     "nerd-poker": {
       "last_checked_at": "2026-12-10T09:47:11+00:00",
@@ -422,14 +422,14 @@
       "last_modified": "Thu, 10 Dec 2026 02:12:56 GMT"
     },
     "not-another-d-d-podcast": {
-      "last_checked_at": "2026-12-04T04:29:29+00:00",
-      "last_checked_unix": 1796358572,
-      "last_modified": "Fri, 04 Dec 2026 03:41:20 GMT",
+      "last_checked_at": "2026-12-11T05:57:20+00:00",
+      "last_checked_unix": 1796968646,
+      "last_modified": "Fri, 11 Dec 2026 04:10:40 GMT",
       "consecutive_failures": 0
     },
     "one-shot": {
-      "last_checked_at": "2026-12-10T09:47:11+00:00",
-      "last_checked_unix": 1796896036,
+      "last_checked_at": "2026-12-11T05:57:20+00:00",
+      "last_checked_unix": 1796968645,
       "last_modified": "Mon, 30 Nov 2026 15:23:38 GMT",
       "consecutive_failures": 0
     },
@@ -463,8 +463,8 @@
       "disabled_reason": "3 consecutive failures"
     },
     "archives-fandible-actual-play-podcast": {
-      "last_checked_at": "2026-12-10T09:47:11+00:00",
-      "last_checked_unix": 1796896036,
+      "last_checked_at": "2026-12-11T05:57:20+00:00",
+      "last_checked_unix": 1796968645,
       "etag": "\"39c10df96207567a408c895e24dd58e6\"",
       "consecutive_failures": 0
     },
@@ -495,8 +495,8 @@
       "etag": "\"djEuMi4wOjE3OTY4MDMyMzk2MDE=\""
     },
     "roll-the-hard-20-podcast": {
-      "last_checked_at": "2026-12-10T09:47:11+00:00",
-      "last_checked_unix": 1796896036,
+      "last_checked_at": "2026-12-11T05:57:20+00:00",
+      "last_checked_unix": 1796968646,
       "etag": "W/\"999e4ed2eea67fcf37329628b392d9f1\"",
       "consecutive_failures": 0
     },
@@ -565,8 +565,8 @@
       "last_modified": "Mon, 11 May 2026 10:05:55 GMT"
     },
     "tales-from-the-stinky-dragon": {
-      "last_checked_at": "2026-12-10T09:47:11+00:00",
-      "last_checked_unix": 1796896036,
+      "last_checked_at": "2026-12-11T05:57:20+00:00",
+      "last_checked_unix": 1796968646,
       "last_modified": "Wed, 09 Dec 2026 15:34:24 GMT"
     },
     "taking-initiative": {
@@ -576,10 +576,10 @@
       "last_modified": "Fri, 29 May 2026 14:51:13 GMT"
     },
     "the-adventure-zone": {
-      "last_checked_at": "2026-12-10T09:47:11+00:00",
-      "last_checked_unix": 1796896036,
-      "etag": "\"653df72cd1de28eccfc38222e8afc511\"",
-      "last_modified": "Thu, 26 Nov 2026 12:00:32 GMT"
+      "last_checked_at": "2026-12-11T05:57:20+00:00",
+      "last_checked_unix": 1796968646,
+      "etag": "\"a143f5755d6e659ae461c828a8c1455a\"",
+      "last_modified": "Thu, 10 Dec 2026 12:00:40 GMT"
     },
     "adventure-is-nigh": {
       "last_checked_at": "2026-06-17T22:53:47+00:00",
@@ -623,14 +623,14 @@
       "etag": "W/\"49394-93rvOhz/mk4TnDZc3ZR9MzxFgjI\""
     },
     "the-glass-cannon-podcast": {
-      "last_checked_at": "2026-12-10T09:47:11+00:00",
-      "last_checked_unix": 1796896037,
-      "last_modified": "Wed, 09 Dec 2026 05:00:48 GMT",
-      "etag": "\"12404e9ba01b7b35fa5185b4d174f685\""
+      "last_checked_at": "2026-12-11T05:57:20+00:00",
+      "last_checked_unix": 1796968647,
+      "last_modified": "Fri, 11 Dec 2026 05:01:00 GMT",
+      "etag": "\"ba93d8fbd64f8b62e01e8bd3a7a766de\""
     },
     "the-heresies-of-radulf-burntwine": {
-      "last_checked_at": "2026-12-10T09:47:11+00:00",
-      "last_checked_unix": 1796896037,
+      "last_checked_at": "2026-12-11T05:57:20+00:00",
+      "last_checked_unix": 1796968649,
       "last_modified": "Tue, 17 Nov 2026 02:53:55 GMT"
     },
     "the-iron-realm-mega-dungeon-crawl-dark-fantasy-solo-rpg-gaming-podcast": {
@@ -728,8 +728,8 @@
       "last_modified": "Thu, 29 Oct 2026 17:39:44 GMT"
     },
     "who-lives-who-dice": {
-      "last_checked_at": "2026-12-10T09:47:11+00:00",
-      "last_checked_unix": 1796896037,
+      "last_checked_at": "2026-12-11T05:57:20+00:00",
+      "last_checked_unix": 1796968649,
       "etag": "\"38cf2556dc0e6bb49281209eb5974297\"",
       "last_modified": "Sun, 03 May 2026 08:52:08 GMT",
       "consecutive_failures": 0
@@ -741,5 +741,5 @@
       "etag": "W/\"b031b-LD7/U/lZqze7YJg7MAgKzhv4Rjg\""
     }
   },
-  "updated_at": "2026-12-10T09:47:11+00:00"
+  "updated_at": "2026-12-11T05:57:20+00:00"
 }
