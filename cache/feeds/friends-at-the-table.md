@@ -2,10 +2,10 @@
 
 - slug: `friends-at-the-table`
 - source: `http://friendsatthetable.libsyn.com/rss`
-- fetched_at: `2026-11-25T08:45:57+00:00`
-- checked_at: `2026-11-25T08:45:57+00:00`
-- etag: `"34a0363d2786247b1ac2f7ba924095c3"`
-- last_modified: `Wed, 25 Nov 2026 00:56:03 GMT`
+- fetched_at: `2026-12-12T14:53:57+00:00`
+- checked_at: `2026-12-12T14:53:57+00:00`
+- etag: `"ab6847cd13dc3146fd2923d0701f97bc"`
+- last_modified: `Sat, 12 Dec 2026 03:56:42 GMT`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://friendsatthetable.net",
   "description": "Friends at the Table is an actual play podcast about critical worldbuilding, smart characterization, and fun interaction between good friends. Find us (and a listener guide) @Friends_Table on Twitter.",
   "image_url": "https://static.libsyn.com/p/assets/7/d/8/1/7d815f6a3dd6d5f6d959afa2a1bf1c87/PerpetuaCover-20250314-66jtvbngjf.jpg",
-  "fetched_at": "2026-11-25T08:45:57+00:00",
+  "fetched_at": "2026-12-12T14:53:57+00:00",
   "owners": [
     "Austin Walker"
   ],
@@ -28,6 +28,26 @@
     "actual-play"
   ],
   "episodes": [
+    {
+      "key": "f44c7f01b45f6f8834aa5bed948d8e9b2ada372d",
+      "title": "57: Lucena and the White Lectern 01",
+      "published_at": "2026-12-12T03:41:12+00:00",
+      "link": "https://friendsatthetable.net/57-lucena-and-the-white-lectern-01",
+      "description": "Across the world we now call Perpetua heroes gather to face their fates. But what is fate in a world built on the gyre spinning, destined to whirl from something to nothing and back again? What is a hero in a universal story endlessly retold? Not even a pawn in a game, since a game has many endings, and ours til now, has had but one, rearranged. Thoughts as these are far—for now—from the minds of Antistrophe Landrace, Brontë Adelvys, Caoimhe Wake, Elena Millefiori, Jonathan, Uncle Nicky, and Veile Lynndel. How could they ponder such things? For those now exploring a continent rarely visited, wonder has set in. And for the others, gathered under Lucena's all-bright moon, a clock ticks ever closer towards climactic confrontation. Oh I wish I could speak to all of them down there. I wish I could give them the message I once tried to deliver to Caliginia long before she took that name: Do not seek the white altar. Do not hunt the ancient dragons. Destruction is eternal. Count the days. Creation is eternal. Love your fate. But perhaps such a message, even received, is self-defeating. Perhaps there is no greater call to action than the admonishment of one's passion and will. Perhaps heroes are meant to act, even when their deeds drive the story closer to conclusion, the game closer to its end state. Surely, no message like that would keep me from my journey, seven cycle ago, before I was Zephius, the Old Wind, the Listener in the Air. So let us listen together now, and hear if this is the ending prescribed or something altogether new! Perpetua Guide [In Progress v.065] Some Feedback [Page 83 of 85] TheDiamondRanger So I have a question: Which god would everyone choose to follow? TheUnforgivenIII Religion is a scam. I don't go in for that BS. If I were in Perpetua, I'd be an atheist. Or maybe a Dragon Watcher. They're bad asses. Alukard83 You wouldn't believe in the gods… In Perpetua… Where the gods exist? I swear you might be hopeless. TheUnforgivenIII If a \"god\" told you to jump off a bridge, would you do it? Sounds like yes. Then you'd die and you'd learn the truth. Except you wouldn't. Because you'd be dead. And dead people can't learn a damn thing. CarlsSr It's funny how you can actually hear Unforgiven's brain slowly spinning around in circles even though forums are a textual medium. Doom_Tree_Anne I'm afraid I'll have to side with TheUnforgivenIII in this one, actually. (Well, not in real life! Though I am not religious I AM spiritual, and I believe that many of Earth's religions have a lot of good ideas, it's just a matter of finding the parts that make sense for you!) Inside of Perpetua, the Ennead are certainly very powerful beings, but are they really \"gods\" in the traditional sense? They all seem to begin as mortals and work their way into temporary Ennead-status. They live a long time, but they aren't immortal (or if they are immortal, they don't stay in power forever). They have lots of power and clear domains of influence, but they also seem limited in authority, not only in terms of what they can directly effect, but also in terms of certain rules about interaction and information. (Remember how Caliginia couldn't reveal certain things to Antistrophe?) Now that we know about \"the Gambler\" and \"the Poet,\" it seems like there may be god-like-powers in Perpetua, I'm just not sure the Ennead are those. And for those reasons, I'm not sure how much we can trust them, and therefore I think (like TheUnforgivenIII) I'd be reticent to support one of them directly. But that's just my opinion! TheDiamondRanger I think I'd follow Gritt, he seems tough! JesseSetGo Hey everyone, sorry to barge in, I just finally got the full game and I was wondering if there was a guide to this dancing game? It doesn't make any sense to me. Hosted by Austin Walker ( austinwalker.bsky.social ) Featuring Janine Hawkins ( @bleatingheart ), Sylvi Bullet ( @sylvibullet ), and Keith J Carberry ( @keithjcarberry ) Produced by Ali Acampora Music by Jack de Quidt ( available on bandcamp ) Cover Art by Ben McEntee ( https://linktr.ee/benmce.art) With thanks to Amelia Renee, Arthur B., Aster Maragos, Bill Kaszubski, Cassie Jones, Clark, DB, Daniel Laloggia, Diana Crowley, Edwin Adelsberger, Emrys, Greg Cobb, Ian O'Dea, Ian Urbina, Irina A., Jack Shirai, Jake Strang, Katie Diekhaus, Ken George, Konisforce, Kristina Harris Esq, L Tantivy, Lawson Coleman, Mark Conner, Mike & Ruby, Muna A, Nat Knight, Olive Perry, Quinn Pollock, Robert Lasica, Shawn Drape, Shawn Hall, Summer Rose, TeganEden, Thomas Whitney, Voi, chocoube, deepFlaw, fen, & weakmint This episode was made with support from listeners like you! To support us, you can go to friendsatthetable.cash .",
+      "image_url": "https://static.libsyn.com/p/assets/b/4/e/4/b4e46712407f7fa3e55e3c100dce7605/fatt_perpetua.jpg",
+      "enclosure_url": "https://traffic.libsyn.com/secure/friendsatthetable/Perpetua_57_Lucena_and_the_White_Lectern_01.mp3?dest-id=550849",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "84430261",
+      "itunes_duration": "01:27:57",
+      "speakers": [
+        "Austin Walker"
+      ],
+      "topics": [
+        "lucena",
+        "white",
+        "lectern"
+      ]
+    },
     {
       "key": "7226cb9e4f4293c8bded530f7a91a6d858385a68",
       "title": "Perpetua 56: Up and Down 04",
@@ -11798,6 +11818,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-12 — 57: Lucena and the White Lectern 01 — speakers: Austin Walker
 - 2026-11-19 — Perpetua 56: Up and Down 04 — speakers: Antistrophe Landrace, Austin Walker
 - 2026-11-14 — Perpetua 55: Up and Down 03 — speakers: Austin Walker
 - 2026-11-03 — Perpetua 54: Up and Down 02 — speakers: Antistrophe Landrace, Austin Walker
