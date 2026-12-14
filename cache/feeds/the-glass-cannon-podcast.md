@@ -2,10 +2,10 @@
 
 - slug: `the-glass-cannon-podcast`
 - source: `https://feeds.megaphone.fm/QCD8414694967`
-- fetched_at: `2026-12-11T05:57:20+00:00`
-- checked_at: `2026-12-11T05:57:20+00:00`
-- etag: `"ba93d8fbd64f8b62e01e8bd3a7a766de"`
-- last_modified: `Fri, 11 Dec 2026 05:01:00 GMT`
+- fetched_at: `2026-12-14T14:24:51+00:00`
+- checked_at: `2026-12-14T14:24:51+00:00`
+- etag: `"58c5512368c145bcb21b3ad743134ab5"`
+- last_modified: `Mon, 14 Dec 2026 05:00:45 GMT`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://the-glass-cannon-podcast.simplecast.com",
   "description": "Welcome to the Glass Cannon Podcast! In the spirit of old-school D&D, a collection of comedians, actors and super-nerds come together to create what is widely considered to be the gold standard of actual play podcasts. Interweaving immersive storytelling with irreverent, improvised humor, the Glass Cannon Podcast delivers, like no other, the experience of what it's really like to sit around a table rolling dice and busting chops with your best buds. Here you will find our original 326 plus episode complete campaign of the Pathfinder 1E Giantslayer Adventure Path, our brand new and highly anticipated Shadowdark campaign, our complete Pathfinder 2E Gatewalkers campaign, our Call of Cthulhu 7E Masks of Nyarlathotep series Time For Chaos currently in its third season, our 2025 Glass Cannon Live! tour featuring the Pathfinder 2E homebrew Ascension campaign, our ongoing Glass Cannon Live! tour of the Pathfinder 1E Strange Aeons Adventure Path converted halfway through to Pathfinder 2E and so much more!",
   "image_url": "https://image.simplecastcdn.com/images/8205897d-9648-4dfc-b506-ebc10f4e89c8/46109deb-f36d-4541-b12d-b5599c7ce340/3000x3000/gcp_sotb_podcast_platforms_graphic.jpg?aid=rss_feed",
-  "fetched_at": "2026-12-11T05:57:20+00:00",
+  "fetched_at": "2026-12-14T14:24:51+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -26,6 +26,30 @@
     "actual-play"
   ],
   "episodes": [
+    {
+      "key": "f35d81b2b5fd9cb8a926978bf0f6615199f9108a",
+      "title": "Avalanche | Blood of the Wild S1 E52 | Pathfinder 2E Quest for the Frozen Flame",
+      "published_at": "2026-12-14T05:00:00+00:00",
+      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/avalanche-blood-of-the-wild-s1-e52-pathfinder-2e-quest-for-the-frozen-flame-byjuCPbt",
+      "description": "To enter Lost Mammoth Valley, the Tip of the Spear must survive a fight with Pakano...and lots of snow. Access every available episode of Blood of the Wild along with exclusive podcasts, ad-free episodes, and so much more at ⁠⁠⁠⁠⁠⁠http://www.jointhenaish.com⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "image_url": "https://image.simplecastcdn.com/images/8205897d-9648-4dfc-b506-ebc10f4e89c8/57490eef-d4d0-4d92-8fa6-c0e161759ea5/3000x3000/blood_of_the_wild_final.jpg?aid=rss_feed",
+      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/2bd8a537-0168-4f94-b177-1bfed1682d66/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=2bd8a537-0168-4f94-b177-1bfed1682d66&feed=UTUNOAis",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "66653732",
+      "itunes_duration": "01:09:25",
+      "speakers": [
+        "Frozen Flame"
+      ],
+      "topics": [
+        "avalanche",
+        "blood",
+        "wild",
+        "pathfinder",
+        "quest",
+        "frozen",
+        "flame"
+      ]
+    },
     {
       "key": "701d4d07d82d5fb9629360b788896d02f08579fb",
       "title": "Diabolical | The Glass Cannon Podcast: Shadows of the Broken E8 | Shadowdark RPG",
@@ -21709,28 +21733,6 @@
         "giantslayer",
         "pathfinder"
       ]
-    },
-    {
-      "key": "b3bb8bc0149c145fd1ebe60627d4254f033bca8e",
-      "title": "Enter the Wagon 2: I'll Hag What She's Hagging | The Glass Cannon Podcast Giantslayer E157 | Pathfinder 1E",
-      "published_at": "2018-05-29T04:00:00+00:00",
-      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/enter-the-wagon-2-i-ll-hag-what-shes-hagging-the-glass-cannon-podcast-giantslayer-e157-pathfinder-1e-hGjJNthB",
-      "description": "While hailstones mercilessly rain down upon the escaped slaves, the heroes struggle to survive as the cliffside battle comes to its thrilling conclusion. For more podcasts and livestreams, visit glasscannonnetwork.com . To become an official member of the Naish, subscribe today at http://www.jointhenaish.com . Want to be a part of Glass Cannon Nation? Follow us at twitter.com/glasscannonpod instagram.com/theglasscannon facebook.com/glasscannonnetwork tiktok.com/@glasscannonnetwork Get the best apparel and gaming accessories in the biz at https://glasscannonnetwork.com/store If you enjoyed this, we have several other series featuring Call of Cthulhu - Time For Chaos Delta Green - Get in the Trunk Pathfinder 2E - Glass Cannon Live! Strange Aeons Pathfinder 1E - Legacy of the Ancients Traveller - Voyagers of the Jump and so much more! Join us every Thursday night for Campaign Two of The Glass Cannon Podcast – a playthrough of the Pathfinder 2E Gatewalkers Adventure Path! Videos premiere on YouTube Thursday nights at 8PM ET with a companion podcast available at midnight. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "image_url": null,
-      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/88abd03f-e39f-49ea-96cc-3bd8af8ba32e/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=88abd03f-e39f-49ea-96cc-3bd8af8ba32e&feed=UTUNOAis",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "63334956",
-      "itunes_duration": "01:05:23",
-      "speakers": [],
-      "topics": [
-        "wagon",
-        "hagging",
-        "glass",
-        "cannon",
-        "podcast",
-        "giantslayer",
-        "pathfinder"
-      ]
     }
   ]
 }
@@ -21739,6 +21741,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-14 — Avalanche | Blood of the Wild S1 E52 | Pathfinder 2E Quest for the Frozen Flame — speakers: Frozen Flame
 - 2026-12-11 — Diabolical | The Glass Cannon Podcast: Shadows of the Broken E8 | Shadowdark RPG — speakers: Shadowdark Rpg
 - 2026-12-09 — Counsel, Rest, and Healing | The Secret Fire Chapter 6 | The One Ring RPG — speakers: Paula Deming, Chris Grace
 - 2026-12-07 — GCN Community Update December 7, 2026 — speakers: Community Update December, Darkened Room
@@ -22738,4 +22741,3 @@
 - 2018-06-19 — Welcome Back, Slaughter | The Glass Cannon Podcast Giantslayer E160 | Pathfinder 1E
 - 2018-06-12 — Blood From a Stone Shape | The Glass Cannon Podcast Giantslayer E159 | Pathfinder 1E
 - 2018-06-05 — Bring in 'da Noise, Bring in 'da Monk | The Glass Cannon Podcast Giantslayer E158 | Pathfinder 1E
-- 2018-05-29 — Enter the Wagon 2: I'll Hag What She's Hagging | The Glass Cannon Podcast Giantslayer E157 | Pathfinder 1E

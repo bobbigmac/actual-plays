@@ -201,9 +201,9 @@
       "last_modified": "Thu, 09 Jul 2026 12:00:21 GMT"
     },
     "cosmic-crit-a-starfinder-actual-play-podcast": {
-      "last_checked_at": "2026-12-07T13:44:32+00:00",
-      "last_checked_unix": 1796651077,
-      "last_modified": "Mon, 07 Dec 2026 05:05:00 GMT",
+      "last_checked_at": "2026-12-14T14:24:51+00:00",
+      "last_checked_unix": 1797258296,
+      "last_modified": "Mon, 14 Dec 2026 05:05:00 GMT",
       "consecutive_failures": 0
     },
     "curse-of-strahd-twice-bitten": {
@@ -250,8 +250,8 @@
       "etag": "\"djEuMi4wOjE3OTYxNDQ0Mzk0Nzc=\""
     },
     "worlds-beyond-number": {
-      "last_checked_at": "2026-12-13T21:52:30+00:00",
-      "last_checked_unix": 1797198752,
+      "last_checked_at": "2026-12-14T14:24:51+00:00",
+      "last_checked_unix": 1797258294,
       "etag": "\"db89acdd449f98270e3890b31a3fd166\"",
       "last_modified": "Tue, 08 Dec 2026 16:52:16 GMT"
     },
@@ -302,10 +302,10 @@
       "consecutive_failures": 0
     },
     "force-majeure-a-star-wars-actual-play-podcast": {
-      "last_checked_at": "2026-12-13T21:52:30+00:00",
-      "last_checked_unix": 1797198752,
-      "etag": "\"dabe5733b3fdce58f1e3eddcef97e11b\"",
-      "last_modified": "Sat, 05 Dec 2026 17:10:58 GMT"
+      "last_checked_at": "2026-12-14T14:24:51+00:00",
+      "last_checked_unix": 1797258296,
+      "etag": "\"e38bd54c5b12136247966e4abbac8909\"",
+      "last_modified": "Mon, 14 Dec 2026 00:36:10 GMT"
     },
     "friends-at-the-table": {
       "last_checked_at": "2026-12-12T14:53:57+00:00",
@@ -346,8 +346,8 @@
       "last_modified": "Tue, 08 Dec 2026 14:00:35 GMT"
     },
     "greetings-adventurers-dungeons-and-dragons-5e-actual-play": {
-      "last_checked_at": "2026-12-08T04:27:40+00:00",
-      "last_checked_unix": 1796704063,
+      "last_checked_at": "2026-12-14T14:24:51+00:00",
+      "last_checked_unix": 1797258294,
       "etag": "\"djEuMi4wOjE3OTY2NTkyMzk2MTA=\""
     },
     "happy-jacks-rpg-one-shots": {
@@ -409,8 +409,8 @@
       "last_modified": "Sat, 06 Dec 2025 17:09:19 GMT"
     },
     "legendlark": {
-      "last_checked_at": "2026-12-13T21:52:30+00:00",
-      "last_checked_unix": 1797198753,
+      "last_checked_at": "2026-12-14T14:24:51+00:00",
+      "last_checked_unix": 1797258295,
       "etag": "W/\"12341e-nT0zTWrDKxOBU5onRLN1jasZ+UQ\"",
       "consecutive_failures": 0,
       "last_modified": "Thu, 10 Dec 2026 23:23:16 GMT"
@@ -428,9 +428,9 @@
       "consecutive_failures": 0
     },
     "one-shot": {
-      "last_checked_at": "2026-12-13T21:52:30+00:00",
-      "last_checked_unix": 1797198753,
-      "last_modified": "Mon, 30 Nov 2026 15:23:38 GMT",
+      "last_checked_at": "2026-12-14T14:24:51+00:00",
+      "last_checked_unix": 1797258296,
+      "last_modified": "Mon, 14 Dec 2026 12:47:10 GMT",
       "consecutive_failures": 0
     },
     "one-shots-a-live-play-mini-series-podcast": {
@@ -565,8 +565,8 @@
       "last_modified": "Mon, 11 May 2026 10:05:55 GMT"
     },
     "tales-from-the-stinky-dragon": {
-      "last_checked_at": "2026-12-13T21:52:30+00:00",
-      "last_checked_unix": 1797198753,
+      "last_checked_at": "2026-12-14T14:24:51+00:00",
+      "last_checked_unix": 1797258298,
       "last_modified": "Wed, 09 Dec 2026 15:34:24 GMT"
     },
     "taking-initiative": {
@@ -623,10 +623,10 @@
       "etag": "W/\"49394-93rvOhz/mk4TnDZc3ZR9MzxFgjI\""
     },
     "the-glass-cannon-podcast": {
-      "last_checked_at": "2026-12-13T21:52:30+00:00",
-      "last_checked_unix": 1797198753,
-      "last_modified": "Fri, 11 Dec 2026 05:01:00 GMT",
-      "etag": "\"ba93d8fbd64f8b62e01e8bd3a7a766de\""
+      "last_checked_at": "2026-12-14T14:24:51+00:00",
+      "last_checked_unix": 1797258298,
+      "last_modified": "Mon, 14 Dec 2026 05:00:45 GMT",
+      "etag": "\"58c5512368c145bcb21b3ad743134ab5\""
     },
     "the-heresies-of-radulf-burntwine": {
       "last_checked_at": "2026-12-11T05:57:20+00:00",
@@ -728,8 +728,8 @@
       "last_modified": "Thu, 29 Oct 2026 17:39:44 GMT"
     },
     "who-lives-who-dice": {
-      "last_checked_at": "2026-12-13T21:52:30+00:00",
-      "last_checked_unix": 1797198753,
+      "last_checked_at": "2026-12-14T14:24:51+00:00",
+      "last_checked_unix": 1797258301,
       "etag": "\"38cf2556dc0e6bb49281209eb5974297\"",
       "last_modified": "Sun, 03 May 2026 08:52:08 GMT",
       "consecutive_failures": 0
@@ -741,5 +741,5 @@
       "etag": "W/\"b031b-LD7/U/lZqze7YJg7MAgKzhv4Rjg\""
     }
   },
-  "updated_at": "2026-12-13T21:52:30+00:00"
+  "updated_at": "2026-12-14T14:24:51+00:00"
 }

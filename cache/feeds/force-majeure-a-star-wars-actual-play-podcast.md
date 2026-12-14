@@ -2,10 +2,10 @@
 
 - slug: `force-majeure-a-star-wars-actual-play-podcast`
 - source: `https://feeds.libsyn.com/110142/rss`
-- fetched_at: `2026-12-10T09:47:11+00:00`
-- checked_at: `2026-12-10T09:47:11+00:00`
-- etag: `"dabe5733b3fdce58f1e3eddcef97e11b"`
-- last_modified: `Sat, 05 Dec 2026 17:10:58 GMT`
+- fetched_at: `2026-12-14T14:24:51+00:00`
+- checked_at: `2026-12-14T14:24:51+00:00`
+- etag: `"e38bd54c5b12136247966e4abbac8909"`
+- last_modified: `Mon, 14 Dec 2026 00:36:10 GMT`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "http://forcemajeurepod.libsyn.com/website",
   "description": "A long time ago, in a galaxy far, far away, there were still stories waiting to be told... Force Majeure is an actual play Star Wars podcast, using FFG's Force and Destiny game system. We follow two groups of emergent Force sensitives, trying to survive the worse the Outer RIm and the Empire can throw at them. Find us online! linktr.ee/albertthellama",
   "image_url": "https://static.libsyn.com/p/assets/5/3/0/e/530eb7d3ea339571/Libsyn-Rebels-11032019.jpg",
-  "fetched_at": "2026-12-10T09:47:11+00:00",
+  "fetched_at": "2026-12-14T14:24:51+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -26,6 +26,27 @@
     "actual-play"
   ],
   "episodes": [
+    {
+      "key": "8d7e25646e5165e4678412bbad4ff9fa3cdb3665",
+      "title": "A Shot At Redemption E23 - Welcome To Valkarin Ro",
+      "published_at": "2026-12-14T00:30:00+00:00",
+      "link": "https://forcemajeurepod.libsyn.com/a-shot-at-redemption-e23-welcome-to-valkarin-ro",
+      "description": "Valkarin Ro! Jewel of Bothanspace, as long as you don't look at it too closely. Where fools come to be parted from their money, the desperate come to change their fortunes and thrillseekers come to slake their thirsts on tastes too tawdry for Canto Bight. Anything you can dare to desire is available somewhere here, as long as you can afford the cost - and you'd have to be very lucky for the price to only be in credits... Cast! Adam Beltaine is your GM, and can be found on Bluesky as @maddambeltaine.bsky.social Lou plays Tryk C Rangavoon, and can be found on Bluesky at @magpiehound.bsky.social Mikey plays Jax Vorn, and can be found on Bluesky at @weaselpunk.bsky.social Tom plays Kip Kazian and can be found on Bluesky at @tcpatrick.bsky.social as well as GMing the wonderful Dice Company podcast Geoff plays Kalro Vatts, and sensibly has no social media presence Follow us on social media! All our links can now be found here: linktr.ee/albertthellama Support Albert the Llama Enterprises! If you like what we do and have some spare money, we have both a Patreon and a Ko-Fi account. We are extremely grateful for your support. https://www.patreon.com/forcemajeurepod ko-fi.com/forcemajeurepod Intro and Supplemental Music: Composed by Sly Fox Audio - check out more of her stuff on soundcloud.com/slyfoxaudio Additional Music: \"Mystery Unsolved\" by Silverman Sound ( www.silvermansound.com ) \"Whiskey on the Mississippi\" by Kevin MacLeod ( www.incompetech.com ) \"Infiltration (No Drips Ambient Only Patreon Exclusive Version)\" \"Infiltration (Music Only Patreon Exclusive Version)\" by Tabletop Audio ( www.tabletopaudio.com ) \"Lament Pt. 2\" by Myuu / Nicholas Gasparini ( https://www.thedarkpiano.com/ ) All used with gratitude under the Creative Commons licence",
+      "image_url": null,
+      "enclosure_url": "https://traffic.libsyn.com/secure/forcemajeurepod/Redemption_E23.mp3?dest-id=604132",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "64392814",
+      "itunes_duration": "53:19",
+      "speakers": [
+        "Valkarin Ro"
+      ],
+      "topics": [
+        "shot",
+        "redemption",
+        "welcome",
+        "valkarin"
+      ]
+    },
     {
       "key": "f1479119381366693535453e1e4ca5d66300f9aa",
       "title": "A Shot At Redemption E22 - Three Months Later",
@@ -4715,6 +4736,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-14 — A Shot At Redemption E23 - Welcome To Valkarin Ro — speakers: Valkarin Ro
 - 2026-11-30 — A Shot At Redemption E22 - Three Months Later
 - 2026-11-16 — A Shot At Redemption E21 - Ashes
 - 2026-11-02 — A Shot At Redemption E20 - The Weight Of All My Sins
