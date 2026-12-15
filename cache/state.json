@@ -250,8 +250,8 @@
       "etag": "\"djEuMi4wOjE3OTYxNDQ0Mzk0Nzc=\""
     },
     "worlds-beyond-number": {
-      "last_checked_at": "2026-12-14T14:24:51+00:00",
-      "last_checked_unix": 1797258294,
+      "last_checked_at": "2026-12-15T12:03:55+00:00",
+      "last_checked_unix": 1797336237,
       "etag": "\"db89acdd449f98270e3890b31a3fd166\"",
       "last_modified": "Tue, 08 Dec 2026 16:52:16 GMT"
     },
@@ -302,8 +302,8 @@
       "consecutive_failures": 0
     },
     "force-majeure-a-star-wars-actual-play-podcast": {
-      "last_checked_at": "2026-12-14T14:24:51+00:00",
-      "last_checked_unix": 1797258296,
+      "last_checked_at": "2026-12-15T12:03:55+00:00",
+      "last_checked_unix": 1797336237,
       "etag": "\"e38bd54c5b12136247966e4abbac8909\"",
       "last_modified": "Mon, 14 Dec 2026 00:36:10 GMT"
     },
@@ -346,9 +346,9 @@
       "last_modified": "Tue, 08 Dec 2026 14:00:35 GMT"
     },
     "greetings-adventurers-dungeons-and-dragons-5e-actual-play": {
-      "last_checked_at": "2026-12-14T14:24:51+00:00",
-      "last_checked_unix": 1797258294,
-      "etag": "\"djEuMi4wOjE3OTY2NTkyMzk2MTA=\""
+      "last_checked_at": "2026-12-15T12:03:55+00:00",
+      "last_checked_unix": 1797336237,
+      "etag": "\"djEuMi4wOjE3OTcyNjQwMzk0MDk=\""
     },
     "happy-jacks-rpg-one-shots": {
       "last_checked_at": "2026-07-27T10:11:20+00:00",
@@ -409,8 +409,8 @@
       "last_modified": "Sat, 06 Dec 2025 17:09:19 GMT"
     },
     "legendlark": {
-      "last_checked_at": "2026-12-14T14:24:51+00:00",
-      "last_checked_unix": 1797258295,
+      "last_checked_at": "2026-12-15T12:03:55+00:00",
+      "last_checked_unix": 1797336237,
       "etag": "W/\"12341e-nT0zTWrDKxOBU5onRLN1jasZ+UQ\"",
       "consecutive_failures": 0,
       "last_modified": "Thu, 10 Dec 2026 23:23:16 GMT"
@@ -565,9 +565,9 @@
       "last_modified": "Mon, 11 May 2026 10:05:55 GMT"
     },
     "tales-from-the-stinky-dragon": {
-      "last_checked_at": "2026-12-14T14:24:51+00:00",
-      "last_checked_unix": 1797258298,
-      "last_modified": "Wed, 09 Dec 2026 15:34:24 GMT"
+      "last_checked_at": "2026-12-15T12:03:55+00:00",
+      "last_checked_unix": 1797336237,
+      "last_modified": "Mon, 14 Dec 2026 21:33:17 GMT"
     },
     "taking-initiative": {
       "last_checked_at": "2026-06-17T22:53:47+00:00",
@@ -623,10 +623,10 @@
       "etag": "W/\"49394-93rvOhz/mk4TnDZc3ZR9MzxFgjI\""
     },
     "the-glass-cannon-podcast": {
-      "last_checked_at": "2026-12-14T14:24:51+00:00",
-      "last_checked_unix": 1797258298,
-      "last_modified": "Mon, 14 Dec 2026 05:00:45 GMT",
-      "etag": "\"58c5512368c145bcb21b3ad743134ab5\""
+      "last_checked_at": "2026-12-15T12:03:55+00:00",
+      "last_checked_unix": 1797336238,
+      "last_modified": "Mon, 14 Dec 2026 21:28:06 GMT",
+      "etag": "\"7b9b1d8f1627a7ae0ec7c6279e40c777\""
     },
     "the-heresies-of-radulf-burntwine": {
       "last_checked_at": "2026-12-11T05:57:20+00:00",
@@ -665,9 +665,9 @@
       "etag": "\"djEuMi4wOjE3OTY3NjAwMzk3ODA=\""
     },
     "the-apocalypse-players": {
-      "last_checked_at": "2026-12-08T04:27:40+00:00",
-      "last_checked_unix": 1796704065,
-      "etag": "\"12d97532c768b5dfdec8962e280d8d89\""
+      "last_checked_at": "2026-12-15T12:03:55+00:00",
+      "last_checked_unix": 1797336240,
+      "etag": "\"f933c9ac54950841c97ecd9fd965761e\""
     },
     "the-otherplace-an-actual-play-rpg-podcast": {
       "last_checked_at": "2026-06-17T22:53:47+00:00",
@@ -728,8 +728,8 @@
       "last_modified": "Thu, 29 Oct 2026 17:39:44 GMT"
     },
     "who-lives-who-dice": {
-      "last_checked_at": "2026-12-14T14:24:51+00:00",
-      "last_checked_unix": 1797258301,
+      "last_checked_at": "2026-12-15T12:03:55+00:00",
+      "last_checked_unix": 1797336240,
       "etag": "\"38cf2556dc0e6bb49281209eb5974297\"",
       "last_modified": "Sun, 03 May 2026 08:52:08 GMT",
       "consecutive_failures": 0
@@ -741,5 +741,5 @@
       "etag": "W/\"b031b-LD7/U/lZqze7YJg7MAgKzhv4Rjg\""
     }
   },
-  "updated_at": "2026-12-14T14:24:51+00:00"
+  "updated_at": "2026-12-15T12:03:55+00:00"
 }

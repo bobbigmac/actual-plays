@@ -2,9 +2,9 @@
 
 - slug: `greetings-adventurers-dungeons-and-dragons-5e-actual-play`
 - source: `https://feeds.acast.com/public/shows/6148f0896701c5001adfa2ca`
-- fetched_at: `2026-12-08T04:27:40+00:00`
-- checked_at: `2026-12-08T04:27:40+00:00`
-- etag: `"djEuMi4wOjE3OTY2NTkyMzk2MTA="`
+- fetched_at: `2026-12-15T12:03:55+00:00`
+- checked_at: `2026-12-15T12:03:55+00:00`
+- etag: `"djEuMi4wOjE3OTcyNjQwMzk0MDk="`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://geeklyinc.com/category/drunks-and-dragons/",
   "description": "The Dungeons and Dragons Podcast",
   "image_url": "https://assets.pippa.io/shows/6148f0896701c5001adfa2ca/1632230041219-5b24639a7e266102e10b24cda47ca8fa.jpeg",
-  "fetched_at": "2026-12-08T04:27:40+00:00",
+  "fetched_at": "2026-12-15T12:03:55+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -26,6 +26,27 @@
     "ttrpg/dnd"
   ],
   "episodes": [
+    {
+      "key": "0e00d65284243150bdfe22eb93dbd1e7cd241fc5",
+      "title": "Bachmann's Quest E5: A Suspicious Amount of Charity",
+      "published_at": "2026-12-14T16:00:00+00:00",
+      "link": "https://shows.acast.com/greetings-adventurers/episodes/bachmanns-quest-e5-a-suspicious-amount-of-charity",
+      "description": "Obviously there are good people in the world that don't keep score on how many good deeds they perform, vs how many are performed for them... but what is this farmers deal? Like, we aren't wrong for asking so many questions when someone we just met gives us a whole cart laden with goods and a mule to pull it. Being nice can cross a line and then it is just creepy so now we have to investigate your obviously evil basement. Not our fault. A new adventure begins with Maggot Stinson ( Nika Howard ) , Peet Cigarette ( Jennifer Cheek ) , Hob Hawthorne ( Michael DiMauro ) , Tommy Cigarette ( Tim Lanning ) , and our Dungeon Master Mike Bachmann . Edited by Vincent. Find more info by clicking right here - https://linktr.ee/GAPCast Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/6148f0896701c5001adfa2ca/1797259674220-27ecfd7b-1ac2-4bb9-b2bc-94fc78083de9.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/open/s/6148f0896701c5001adfa2ca/e/6b20022e9768621b5f9a5680/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "76885635",
+      "itunes_duration": "53:22",
+      "speakers": [
+        "Suspicious Amount",
+        "Charity Obviously"
+      ],
+      "topics": [
+        "bachmann",
+        "quest",
+        "charity"
+      ]
+    },
     {
       "key": "9660bf9dae6d4abd19f6984f5c9ffe4067e12078",
       "title": "Bachmann's Quest E4: Chunkcup's Revenge",
@@ -12868,6 +12889,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-14 — Bachmann's Quest E5: A Suspicious Amount of Charity — speakers: Suspicious Amount, Charity Obviously
 - 2026-12-07 — Bachmann's Quest E4: Chunkcup's Revenge — speakers: Revenge When
 - 2026-11-30 — Bachmann's Quest E3: Away in a Bull Barn — speakers: Bull Barn Another
 - 2026-11-23 — Bachmann's Quest E2: Ghosts of Campaign's Future — speakers: Future After, Cliffhanger Valley
