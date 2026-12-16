@@ -2,10 +2,10 @@
 
 - slug: `the-glass-cannon-podcast`
 - source: `https://feeds.megaphone.fm/QCD8414694967`
-- fetched_at: `2026-12-15T12:03:55+00:00`
-- checked_at: `2026-12-15T12:03:55+00:00`
-- etag: `"7b9b1d8f1627a7ae0ec7c6279e40c777"`
-- last_modified: `Mon, 14 Dec 2026 21:28:06 GMT`
+- fetched_at: `2026-12-16T05:59:44+00:00`
+- checked_at: `2026-12-16T05:59:44+00:00`
+- etag: `"176e1f3fee78deaf639d4c3d4db44a24"`
+- last_modified: `Wed, 16 Dec 2026 05:00:33 GMT`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://the-glass-cannon-podcast.simplecast.com",
   "description": "Welcome to the Glass Cannon Podcast! In the spirit of old-school D&D, a collection of comedians, actors and super-nerds come together to create what is widely considered to be the gold standard of actual play podcasts. Interweaving immersive storytelling with irreverent, improvised humor, the Glass Cannon Podcast delivers, like no other, the experience of what it's really like to sit around a table rolling dice and busting chops with your best buds. Here you will find our original 326 plus episode complete campaign of the Pathfinder 1E Giantslayer Adventure Path, our brand new and highly anticipated Shadowdark campaign, our complete Pathfinder 2E Gatewalkers campaign, our Call of Cthulhu 7E Masks of Nyarlathotep series Time For Chaos currently in its third season, our 2025 Glass Cannon Live! tour featuring the Pathfinder 2E homebrew Ascension campaign, our ongoing Glass Cannon Live! tour of the Pathfinder 1E Strange Aeons Adventure Path converted halfway through to Pathfinder 2E and so much more!",
   "image_url": "https://image.simplecastcdn.com/images/8205897d-9648-4dfc-b506-ebc10f4e89c8/46109deb-f36d-4541-b12d-b5599c7ce340/3000x3000/gcp_sotb_podcast_platforms_graphic.jpg?aid=rss_feed",
-  "fetched_at": "2026-12-15T12:03:55+00:00",
+  "fetched_at": "2026-12-16T05:59:44+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -26,6 +26,47 @@
     "actual-play"
   ],
   "episodes": [
+    {
+      "key": "4a9c71d49d8b80a1dec4032c428718fe360150c1",
+      "title": "Webs on the Water | The Secret Fire Chapter 7 | The One Ring RPG",
+      "published_at": "2026-12-16T05:00:00+00:00",
+      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/webs-on-the-water-the-secret-fire-chapter-7-the-one-ring-rpg-VTi2MQNR",
+      "description": "The company goes on another journey, messing about in boats. Cast: Paula Deming, Chris Grace, Jason Charles Miller, Skid Maher, and Jared Logan Watch the video here: https://youtu.be/abhkaqi6FDw Logo and Original Artwork by Josh Fisher Access every available episode of The Secret Fire along with exclusive podcasts, ad-free episodes, and so much more at http://www.jointhenaish.com⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "image_url": "https://image.simplecastcdn.com/images/8205897d-9648-4dfc-b506-ebc10f4e89c8/a2573889-2b87-49b9-b4eb-27e7ee4ee4e3/3000x3000/tsflogo_with_artsquare4k_3000x3000.jpg?aid=rss_feed",
+      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/b8be1edc-b295-43cc-bd96-16cfb071f0bb/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=b8be1edc-b295-43cc-bd96-16cfb071f0bb&feed=UTUNOAis",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "74531613",
+      "itunes_duration": "01:17:34",
+      "speakers": [
+        "Paula Deming",
+        "Chris Grace"
+      ],
+      "topics": [
+        "webs",
+        "water",
+        "secret",
+        "fire",
+        "chapter",
+        "ring"
+      ]
+    },
+    {
+      "key": "bc7837c3649bb4e162de95b5e8cb71c95b4a3826",
+      "title": "State of the Naish 2026-2027",
+      "published_at": "2026-12-16T05:00:00+00:00",
+      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/state-of-the-naish-2026-2027-28JJhL3y",
+      "description": "It's the 2026 - 2027 State of the Naish. Watch the video here: https://youtube.com/live/G90-KLL-Pjg Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "image_url": "https://image.simplecastcdn.com/images/8205897d-9648-4dfc-b506-ebc10f4e89c8/233c0438-199d-40ac-a001-2a5ae1144ed1/3000x3000/sotn_square_black.png?aid=rss_feed",
+      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/ee6502b1-0d4a-42a4-bdd4-cc99b97565c4/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=ee6502b1-0d4a-42a4-bdd4-cc99b97565c4&feed=UTUNOAis",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "126874713",
+      "itunes_duration": "02:12:09",
+      "speakers": [],
+      "topics": [
+        "state",
+        "naish"
+      ]
+    },
     {
       "key": "75e1a8c373dd498ed16e0ac9dc94af9a63742b0f",
       "title": "GCN Community Update December 14, 2026",
@@ -21685,50 +21726,6 @@
         "giantslayer",
         "pathfinder"
       ]
-    },
-    {
-      "key": "2361e903e4dbe6cd8cb9672bb2bda1180f379fac",
-      "title": "Welcome Back, Slaughter | The Glass Cannon Podcast Giantslayer E160 | Pathfinder 1E",
-      "published_at": "2018-06-19T04:00:00+00:00",
-      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/welcome-back-slaughter-the-glass-cannon-podcast-giantslayer-e160-pathfinder-1e-F_opVbLR",
-      "description": "After stone-shaping into the strange temple deep within Skirgaard, the party comes face to face with a terrifying creature and an old friend. For more podcasts and livestreams, visit glasscannonnetwork.com . To become an official member of the Naish, subscribe today at http://www.jointhenaish.com . Want to be a part of Glass Cannon Nation? Follow us at twitter.com/glasscannonpod instagram.com/theglasscannon facebook.com/glasscannonnetwork tiktok.com/@glasscannonnetwork Get the best apparel and gaming accessories in the biz at https://glasscannonnetwork.com/store If you enjoyed this, we have several other series featuring Call of Cthulhu - Time For Chaos Delta Green - Get in the Trunk Pathfinder 2E - Glass Cannon Live! Strange Aeons Pathfinder 1E - Legacy of the Ancients Traveller - Voyagers of the Jump and so much more! Join us every Thursday night for Campaign Two of The Glass Cannon Podcast – a playthrough of the Pathfinder 2E Gatewalkers Adventure Path! Videos premiere on YouTube Thursday nights at 8PM ET with a companion podcast available at midnight. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "image_url": null,
-      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/d18a7686-4a3e-442b-9e4f-369419fc724a/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=d18a7686-4a3e-442b-9e4f-369419fc724a&feed=UTUNOAis",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "68969417",
-      "itunes_duration": "01:11:15",
-      "speakers": [],
-      "topics": [
-        "slaughter",
-        "glass",
-        "cannon",
-        "podcast",
-        "giantslayer",
-        "pathfinder"
-      ]
-    },
-    {
-      "key": "d0aac20ebfd35a3361dc869fdbb2c4d7d53d158b",
-      "title": "Blood From a Stone Shape | The Glass Cannon Podcast Giantslayer E159 | Pathfinder 1E",
-      "published_at": "2018-06-12T04:00:00+00:00",
-      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/blood-from-a-stone-shape-the-glass-cannon-podcast-giantslayer-e159-pathfinder-1e-pTzw_i1M",
-      "description": "With the freed slaves safely on their way to Skelt, the heroes turn their attention to an as of yet unexplored area of the camp. For more podcasts and livestreams, visit glasscannonnetwork.com . To become an official member of the Naish, subscribe today at http://www.jointhenaish.com . Want to be a part of Glass Cannon Nation? Follow us at twitter.com/glasscannonpod instagram.com/theglasscannon facebook.com/glasscannonnetwork tiktok.com/@glasscannonnetwork Get the best apparel and gaming accessories in the biz at https://glasscannonnetwork.com/store If you enjoyed this, we have several other series featuring Call of Cthulhu - Time For Chaos Delta Green - Get in the Trunk Pathfinder 2E - Glass Cannon Live! Strange Aeons Pathfinder 1E - Legacy of the Ancients Traveller - Voyagers of the Jump and so much more! Join us every Thursday night for Campaign Two of The Glass Cannon Podcast – a playthrough of the Pathfinder 2E Gatewalkers Adventure Path! Videos premiere on YouTube Thursday nights at 8PM ET with a companion podcast available at midnight. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "image_url": null,
-      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/1e313d50-1a9a-4e8c-aa7d-bc32a01c3ee7/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=1e313d50-1a9a-4e8c-aa7d-bc32a01c3ee7&feed=UTUNOAis",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "59363490",
-      "itunes_duration": "01:01:15",
-      "speakers": [],
-      "topics": [
-        "blood",
-        "stone",
-        "shape",
-        "glass",
-        "cannon",
-        "podcast",
-        "giantslayer",
-        "pathfinder"
-      ]
     }
   ]
 }
@@ -21737,6 +21734,8 @@
 
 ## Episodes (newest first)
 
+- 2026-12-16 — Webs on the Water | The Secret Fire Chapter 7 | The One Ring RPG — speakers: Paula Deming, Chris Grace
+- 2026-12-16 — State of the Naish 2026-2027
 - 2026-12-14 — GCN Community Update December 14, 2026
 - 2026-12-14 — Avalanche | Blood of the Wild S1 E52 | Pathfinder 2E Quest for the Frozen Flame — speakers: Frozen Flame
 - 2026-12-11 — Diabolical | The Glass Cannon Podcast: Shadows of the Broken E8 | Shadowdark RPG — speakers: Shadowdark Rpg
@@ -22735,5 +22734,3 @@
 - 2018-07-10 — Bear With Us | The Glass Cannon Podcast Giantslayer E163 | Pathfinder 1E
 - 2018-07-03 — Half-Orc Will Travel 2: When Nature Kalls | The Glass Cannon Podcast Giantslayer E162 | Pathfinder 1E — speakers: Nature Kalls
 - 2018-06-26 — Of Scythe and Men | The Glass Cannon Podcast Giantslayer E161 | Pathfinder 1E
-- 2018-06-19 — Welcome Back, Slaughter | The Glass Cannon Podcast Giantslayer E160 | Pathfinder 1E
-- 2018-06-12 — Blood From a Stone Shape | The Glass Cannon Podcast Giantslayer E159 | Pathfinder 1E

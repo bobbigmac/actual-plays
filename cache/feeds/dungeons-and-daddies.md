@@ -2,9 +2,9 @@
 
 - slug: `dungeons-and-daddies`
 - source: `https://feeds.acast.com/public/shows/dungeons-and-daddies`
-- fetched_at: `2026-12-02T02:54:17+00:00`
-- checked_at: `2026-12-02T02:54:17+00:00`
-- etag: `"djEuMi4wOjE3OTYxNDQ0Mzk0Nzc="`
+- fetched_at: `2026-12-16T05:59:44+00:00`
+- checked_at: `2026-12-16T05:59:44+00:00`
+- etag: `"djEuMi4wOjE3OTczNTQwMzk2NzI="`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "http://dungeonsanddaddies.com",
   "description": "A Dungeons and Dragons podcast about four dads from our world transported into a realm of high fantasy and magic and their quest to rescue their sons.",
   "image_url": "https://assets.pippa.io/shows/61b7633a16956271a5e9503b/show-cover.jpg",
-  "fetched_at": "2026-12-02T02:54:17+00:00",
+  "fetched_at": "2026-12-16T05:59:44+00:00",
   "owners": [
     "Anthony Burch",
     "Matt Arnold",
@@ -32,6 +32,28 @@
     "ttrpg/dnd"
   ],
   "episodes": [
+    {
+      "key": "fc5d61ea2d8602315cee107f82647fdf16090a79",
+      "title": "S4 Ep. 23 - The Fall Guys",
+      "published_at": "2026-12-15T17:00:00+00:00",
+      "link": "https://patreon.com/dungeonsanddads",
+      "description": "dnd rules max fall damage This episode contains Profanity, Violence, and Sexual Content. This is our last main episode of the year, but we've still got plenty of great Patreon content to come for the rest of the month! December 18th - January 1st we are running a Holiday Patreon Discount for 15% off your first month of membership at any tier. Just use the promo code hohoho! Season 4 returns to the feed on Tuesday, January 12th. But first: 🎁 ❄️ Join us for a Holiday Livestream on Friday December 18th at 2pm PT - there will be games, mini painting, magic, and holiday spirit galore! ❄️ 🎁 Also, did you miss out on our Dungeons and Daddies: Not a BDSM Sourcebook crowdfund campaign? Our Late Pledge Store is now open, so you still have a chance to contribute to our zany literary antics. Hurry, though, as we're about to close up shop! Support the show on Patreon! Get merch and more at our website! Follow us on Bluesky @dungeonsanddads ! Check out the subreddit! DM is Anthony Burch Dale Elliot is Matt Arnold Ralph Estarellas is Will Campos Herb “The Worm” Quiggly is Beth May Ashley Birch is Freddie Wong Theme song is “Conventional Wisdom” by Maxton Waller Annissa Omran is our Content Producer Ashley Blood is our Community Manager Kortney Terry is our Community Coordinator Ester Ellis is our Lead Editor Travis Reaves and Omar Romolino provide Additional Editing Cover art and episode art by Alex Moore ( @notanotheralex ) Get in contact: https://www.dungeonsanddaddies.com/contact The story, all names, characters, and incidents portrayed in this production are fictitious. No identification with actual persons (living or deceased), places, buildings, and products is intended or should be inferred. Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61b7633a16956271a5e9503b/1797295148406-ebaa48cd-ff57-4854-b4c9-8873462f5ada.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/dungeons-and-daddies/e/6b208cf8421133bd58b1b956/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "56094720",
+      "itunes_duration": "58:25",
+      "speakers": [
+        "Anthony Burch",
+        "Matt Arnold",
+        "Freddie Wong",
+        "Beth May",
+        "Will Campos"
+      ],
+      "topics": [
+        "fall"
+      ]
+    },
     {
       "key": "6fbb6d1a3ff10814dfbc4ea58c4a7590afd88aa2",
       "title": "S4 Ep. 22 - Working Hard Light, or Hard Lightly Working",
@@ -5051,6 +5073,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-15 — S4 Ep. 23 - The Fall Guys — speakers: Anthony Burch, Matt Arnold, Freddie Wong, Beth May, Will Campos
 - 2026-12-01 — S4 Ep. 22 - Working Hard Light, or Hard Lightly Working — speakers: Anthony Burch, Matt Arnold, Freddie Wong, Beth May, Will Campos
 - 2026-11-17 — S4 Ep. 21 - The Meowman Prophecies — speakers: Anthony Burch, Matt Arnold, Freddie Wong, Beth May, Will Campos
 - 2026-11-03 — S4 Ep. 20 - A-ja - Take On Me (Official Episode)[4k] — speakers: Anthony Burch, Matt Arnold, Freddie Wong, Beth May, Will Campos

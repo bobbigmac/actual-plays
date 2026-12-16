@@ -2,9 +2,9 @@
 
 - slug: `natural-six`
 - source: `https://feeds.acast.com/public/shows/natural-six`
-- fetched_at: `2026-12-09T05:53:25+00:00`
-- checked_at: `2026-12-09T05:53:25+00:00`
-- etag: `"djEuMi4wOjE3OTY3NjAwMzk3ODA="`
+- fetched_at: `2026-12-16T05:59:44+00:00`
+- checked_at: `2026-12-16T05:59:44+00:00`
+- etag: `"djEuMi4wOjE3OTczNjQ4Mzk1Nzg="`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://shows.acast.com/natural-six",
   "description": "Dungeons & Dragons 5e Actual Play",
   "image_url": "https://assets.pippa.io/shows/65de51ac5568ae001627fe39/1712568369965-6c55533b9dba4cdc3e5f90b179737451.jpeg",
-  "fetched_at": "2026-12-09T05:53:25+00:00",
+  "fetched_at": "2026-12-16T05:59:44+00:00",
   "owners": [
     "Harry McEntire",
     "Ben Starr",
@@ -31,6 +31,31 @@
     "entertainment"
   ],
   "episodes": [
+    {
+      "key": "2370ed49b761139dbfb25ba7542926e61e14db5f",
+      "title": "Action Surge Episode 69",
+      "published_at": "2026-12-15T20:00:00+00:00",
+      "link": "https://shows.acast.com/natural-six/episodes/action-surge-episode-69",
+      "description": "This week we’re a Wilson down and personally blaming Robert Pattinson for the lack of available acting roles that each and every one of us face. Moments later, Harry and Alex trade stories about screaming for help and faking injuries, which may or may not be related to their acting careers, there’s only one way to find out! Bottles of wine were opened and flowed freely in this episode as the gangs gets to the bottom of what could have been. Harry waxes lyrical about the nature of secretive organisations and the flow of information within them. The conversation progresses in leaps and bounds. Speaking of leaps, it’s time to talk about the Frog in the room. Everyone is shocked to see Ben play strategically, just imagine what he’ll be able to do if he rolls well! --- Support us on Patreon! https://www.patreon.com/naturalsix Join our Discord! https://discord.gg/HNV56DADnJ Follow us on Twitter: https://www.twitter.com/naturalsix Follow us on Instagram: https://www.instagram.com/natural_six Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/65de51ac5568ae001627fe39/1712568369965-6c55533b9dba4cdc3e5f90b179737451.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/open/s/65de51ac5568ae001627fe39/e/6b16984474e9ebcc86f3cf38/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "80570851",
+      "itunes_duration": "55:56",
+      "speakers": [
+        "Robert Pattinson",
+        "Harry McEntire",
+        "Ben Starr",
+        "Hollie Bennett",
+        "Alex Jordan",
+        "Aoife Wilson",
+        "Doug Cockle"
+      ],
+      "topics": [
+        "action",
+        "surge"
+      ]
+    },
     {
       "key": "2d7fba6e437195bda01fb1e775e4e534d1e8713f",
       "title": "Ep. 69 The Taste of Betrayal",
@@ -3590,6 +3615,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-15 — Action Surge Episode 69 — speakers: Robert Pattinson, Harry McEntire, Ben Starr, Hollie Bennett, Alex Jordan, Aoife Wilson, Doug Cockle
 - 2026-12-08 — Ep. 69 The Taste of Betrayal — speakers: Betrayal There, Harry McEntire, Ben Starr, Hollie Bennett, Alex Jordan, Aoife Wilson, Doug Cockle
 - 2026-12-01 — Action Surge Episode 68 — speakers: Harry McEntire, Ben Starr, Hollie Bennett, Alex Jordan, Aoife Wilson, Doug Cockle
 - 2026-11-24 — Ep. 68 Another Breakthrough — speakers: Another Breakthrough Exclamations, Harry McEntire, Ben Starr, Hollie Bennett, Alex Jordan, Aoife Wilson, Doug Cockle

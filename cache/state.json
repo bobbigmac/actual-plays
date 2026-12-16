@@ -245,13 +245,13 @@
       "consecutive_failures": 0
     },
     "dungeons-and-daddies": {
-      "last_checked_at": "2026-12-02T02:54:17+00:00",
-      "last_checked_unix": 1796180061,
-      "etag": "\"djEuMi4wOjE3OTYxNDQ0Mzk0Nzc=\""
+      "last_checked_at": "2026-12-16T05:59:44+00:00",
+      "last_checked_unix": 1797400786,
+      "etag": "\"djEuMi4wOjE3OTczNTQwMzk2NzI=\""
     },
     "worlds-beyond-number": {
-      "last_checked_at": "2026-12-15T12:03:55+00:00",
-      "last_checked_unix": 1797336237,
+      "last_checked_at": "2026-12-16T05:59:44+00:00",
+      "last_checked_unix": 1797400786,
       "etag": "\"db89acdd449f98270e3890b31a3fd166\"",
       "last_modified": "Tue, 08 Dec 2026 16:52:16 GMT"
     },
@@ -302,8 +302,8 @@
       "consecutive_failures": 0
     },
     "force-majeure-a-star-wars-actual-play-podcast": {
-      "last_checked_at": "2026-12-15T12:03:55+00:00",
-      "last_checked_unix": 1797336237,
+      "last_checked_at": "2026-12-16T05:59:44+00:00",
+      "last_checked_unix": 1797400787,
       "etag": "\"e38bd54c5b12136247966e4abbac8909\"",
       "last_modified": "Mon, 14 Dec 2026 00:36:10 GMT"
     },
@@ -340,10 +340,10 @@
       "disabled_reason": "3 consecutive failures"
     },
     "green-box-gaming": {
-      "last_checked_at": "2026-12-08T18:42:08+00:00",
-      "last_checked_unix": 1796755332,
-      "etag": "\"e6a3b3d184c98cd61f8de717117ae84e\"",
-      "last_modified": "Tue, 08 Dec 2026 14:00:35 GMT"
+      "last_checked_at": "2026-12-16T05:59:44+00:00",
+      "last_checked_unix": 1797400787,
+      "etag": "\"92f1e6aaacc09b4d4090c835fdd3f169\"",
+      "last_modified": "Tue, 15 Dec 2026 14:00:26 GMT"
     },
     "greetings-adventurers-dungeons-and-dragons-5e-actual-play": {
       "last_checked_at": "2026-12-15T12:03:55+00:00",
@@ -409,17 +409,17 @@
       "last_modified": "Sat, 06 Dec 2025 17:09:19 GMT"
     },
     "legendlark": {
-      "last_checked_at": "2026-12-15T12:03:55+00:00",
-      "last_checked_unix": 1797336237,
+      "last_checked_at": "2026-12-16T05:59:44+00:00",
+      "last_checked_unix": 1797400789,
       "etag": "W/\"12341e-nT0zTWrDKxOBU5onRLN1jasZ+UQ\"",
       "consecutive_failures": 0,
       "last_modified": "Thu, 10 Dec 2026 23:23:16 GMT"
     },
     "nerd-poker": {
-      "last_checked_at": "2026-12-10T09:47:11+00:00",
-      "last_checked_unix": 1796896036,
-      "etag": "\"0c662807c9a3ed47ab34de2a4b2c9fa9\"",
-      "last_modified": "Thu, 10 Dec 2026 02:12:56 GMT"
+      "last_checked_at": "2026-12-16T05:59:44+00:00",
+      "last_checked_unix": 1797400789,
+      "etag": "\"e05ea04b70b0b59043392503a79fc9b9\"",
+      "last_modified": "Tue, 15 Dec 2026 19:37:20 GMT"
     },
     "not-another-d-d-podcast": {
       "last_checked_at": "2026-12-11T05:57:20+00:00",
@@ -565,8 +565,8 @@
       "last_modified": "Mon, 11 May 2026 10:05:55 GMT"
     },
     "tales-from-the-stinky-dragon": {
-      "last_checked_at": "2026-12-15T12:03:55+00:00",
-      "last_checked_unix": 1797336237,
+      "last_checked_at": "2026-12-16T05:59:44+00:00",
+      "last_checked_unix": 1797400789,
       "last_modified": "Mon, 14 Dec 2026 21:33:17 GMT"
     },
     "taking-initiative": {
@@ -623,10 +623,10 @@
       "etag": "W/\"49394-93rvOhz/mk4TnDZc3ZR9MzxFgjI\""
     },
     "the-glass-cannon-podcast": {
-      "last_checked_at": "2026-12-15T12:03:55+00:00",
-      "last_checked_unix": 1797336238,
-      "last_modified": "Mon, 14 Dec 2026 21:28:06 GMT",
-      "etag": "\"7b9b1d8f1627a7ae0ec7c6279e40c777\""
+      "last_checked_at": "2026-12-16T05:59:44+00:00",
+      "last_checked_unix": 1797400789,
+      "last_modified": "Wed, 16 Dec 2026 05:00:33 GMT",
+      "etag": "\"176e1f3fee78deaf639d4c3d4db44a24\""
     },
     "the-heresies-of-radulf-burntwine": {
       "last_checked_at": "2026-12-11T05:57:20+00:00",
@@ -660,9 +660,9 @@
       "last_modified": "Fri, 11 Dec 2026 17:18:46 GMT"
     },
     "natural-six": {
-      "last_checked_at": "2026-12-09T05:53:25+00:00",
-      "last_checked_unix": 1796795610,
-      "etag": "\"djEuMi4wOjE3OTY3NjAwMzk3ODA=\""
+      "last_checked_at": "2026-12-16T05:59:44+00:00",
+      "last_checked_unix": 1797400789,
+      "etag": "\"djEuMi4wOjE3OTczNjQ4Mzk1Nzg=\""
     },
     "the-apocalypse-players": {
       "last_checked_at": "2026-12-15T12:03:55+00:00",
@@ -728,8 +728,8 @@
       "last_modified": "Thu, 29 Oct 2026 17:39:44 GMT"
     },
     "who-lives-who-dice": {
-      "last_checked_at": "2026-12-15T12:03:55+00:00",
-      "last_checked_unix": 1797336240,
+      "last_checked_at": "2026-12-16T05:59:44+00:00",
+      "last_checked_unix": 1797400792,
       "etag": "\"38cf2556dc0e6bb49281209eb5974297\"",
       "last_modified": "Sun, 03 May 2026 08:52:08 GMT",
       "consecutive_failures": 0
@@ -741,5 +741,5 @@
       "etag": "W/\"b031b-LD7/U/lZqze7YJg7MAgKzhv4Rjg\""
     }
   },
-  "updated_at": "2026-12-15T12:03:55+00:00"
+  "updated_at": "2026-12-16T05:59:44+00:00"
 }
