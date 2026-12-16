@@ -2,9 +2,9 @@
 
 - slug: `roll-britannia-a-british-dungeons-dragons-5e-podcast`
 - source: `https://feeds.acast.com/public/shows/68b7ebdab4b4b9b3d2c1a6d9`
-- fetched_at: `2026-12-09T21:15:55+00:00`
-- checked_at: `2026-12-09T21:15:55+00:00`
-- etag: `"djEuMi4wOjE3OTY4MDMyMzk2MDE="`
+- fetched_at: `2026-12-16T17:22:17+00:00`
+- checked_at: `2026-12-16T17:22:17+00:00`
+- etag: `"djEuMi4wOjE3OTc0MDgwMzk3OTE="`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://www.rollbritannia.co.uk/",
   "description": "A British DnD 5e comedy podcast from 6 Brits, with little to no experience in dungeons or dragons. Join James (the DM), Tom (Keth Frostiron), Chip (Jeff Silverbow), Paul (Malrus Tosscoble), and Alex (Derek Normalbeard) on their pirate adventure, as...",
   "image_url": "https://assets.pippa.io/shows/68b7ebdab4b4b9b3d2c1a6d9/1759143365291-108eb10a-a959-46b8-804d-998001513db8.jpeg",
-  "fetched_at": "2026-12-09T21:15:55+00:00",
+  "fetched_at": "2026-12-16T17:22:17+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -26,6 +26,24 @@
     "ttrpg/dnd"
   ],
   "episodes": [
+    {
+      "key": "f314def4eb332341506e71931187b440e5db31af",
+      "title": "Ep. 361: Lastlight in Time - Please Mind The Timeline | #DND",
+      "published_at": "2026-12-16T08:00:00+00:00",
+      "link": "https://www.rollbritannia.co.uk/",
+      "description": "In this Dungeons and Dragons adventure, the end of the universe is not quite the end. As the final stars gutter into darkness, one last traveller steps through a doorway that should not exist and emerges somewhere far earlier than he has any right to be. As the Dice fall, the party is drawn towards the frozen town of Hollyhock, where the trees ring like glass, magic no longer behaves as expected, and a stranger insists he has been travelling with them for days. In true DnD fashion, the obvious questions are quickly buried beneath stranger ones, especially when the forest itself begins to change. High above the rooftops, the scale of the problem finally becomes clear. The frost is not simply cold, and it is not staying where it began. Something is spreading through the woods towards Hollyhock, steady and silent, while somewhere behind the party lies a missing stretch of time that none of them can explain. Who is Christopher, and why does he remember a journey the others do not? What happened inside Piri to fracture their timeline? And what is really moving beneath the frost towards Hollyhock? There's only one way to find out, Grab your Dnd Dice, join Paul ( ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Milo⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ ), ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ Chip ( ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Jeff ), Sophie ( River ) led by James ( The Dungeon Master ) and Roll Britannia. LIVE Events https://www.rollbritannia.co.uk/live | Patreon ⁠⁠⁠⁠⁠⁠⁠⁠⁠http://www.patreon.com/rollbritannia⁠⁠⁠⁠⁠⁠⁠⁠⁠ | Feedspot https://podcast.feedspot.com/dnd_podcasts/ | Sound & music by Syrinscape: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://syrinscape.com/attributions/?id=142440 ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ | Roll Britannia is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast ©Wizards of the Coast LLC. Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/68b7ebdab4b4b9b3d2c1a6d9/1796674824881-da9e286c-4a42-478b-acb3-914513b2132e.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/open/s/68b7ebdab4b4b9b3d2c1a6d9/e/6b14b3cf8bb2c8f3b084864d/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "66882928",
+      "itunes_duration": "46:01",
+      "speakers": [],
+      "topics": [
+        "lastlight",
+        "time",
+        "timeline"
+      ]
+    },
     {
       "key": "4c9bdc6e9d4c2bd4f4eb7060fa66294fa19b1152",
       "title": "Ep. 360: Jammed - The Ratings Have Never Been Higher | #DND",
@@ -8369,6 +8387,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-16 — Ep. 361: Lastlight in Time - Please Mind The Timeline | #DND
 - 2026-12-09 — Ep. 360: Jammed - The Ratings Have Never Been Higher | #DND
 - 2026-12-02 — Ep. 359: Jammed - The Red Light Is On | #DND
 - 2026-11-25 — Ep. 358: Jammed - We’re Going Into a Tunnel | #DND — speakers: Jammed We’re
