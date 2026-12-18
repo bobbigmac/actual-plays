@@ -2,9 +2,9 @@
 
 - slug: `mystery-quest`
 - source: `https://feeds.megaphone.fm/NSR3713660967`
-- fetched_at: `2026-12-11T23:41:30+00:00`
-- checked_at: `2026-12-11T23:41:30+00:00`
-- last_modified: `Fri, 11 Dec 2026 17:18:46 GMT`
+- fetched_at: `2026-12-18T22:08:01+00:00`
+- checked_at: `2026-12-18T22:08:01+00:00`
+- last_modified: `Fri, 18 Dec 2026 19:21:30 GMT`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://feeds.megaphone.fm/NSR3713660967",
   "description": "Welcome to Mystery Quest! A roleplaying podcast where we play a variety of one-shot roleplaying games with a rolling cast of special guests.",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/591c75f0-15ce-11ee-aa07-eba063920870/image/MQ_Hero_art.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-12-11T23:41:30+00:00",
+  "fetched_at": "2026-12-18T22:08:01+00:00",
   "owners": [
     "Tom Bates"
   ],
@@ -26,6 +26,27 @@
     "games"
   ],
   "episodes": [
+    {
+      "key": "17d70b1de07fcfc66576b3b1366ad4e0b201db18",
+      "title": "DREAD : Jingle Royale",
+      "published_at": "2026-12-18T19:03:00+00:00",
+      "link": null,
+      "description": "Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": null,
+      "enclosure_url": "https://www.podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/LRepwp5qpb5gFHpx2dD7/traffic.megaphone.fm/NSR2975767784.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "9957",
+      "speakers": [
+        "Jingle Royale Learn",
+        "Tom Bates"
+      ],
+      "topics": [
+        "dread",
+        "jingle",
+        "royale"
+      ]
+    },
     {
       "key": "b4bc014c0d3a56c41670133918a99ff07dcadf73",
       "title": "Call of Cthulhu | Eyes of Oblivion #4",
@@ -3617,6 +3638,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-18 — DREAD : Jingle Royale — speakers: Jingle Royale Learn, Tom Bates
 - 2026-12-11 — Call of Cthulhu | Eyes of Oblivion #4 — speakers: Tom Bates
 - 2026-12-04 — Call of Cthulhu | Eyes of Oblivion #3 — speakers: Tom Bates
 - 2026-11-27 — Call of Cthulhu | Eyes of Oblivion #2 — speakers: bizarre injuries, Tom Bates
