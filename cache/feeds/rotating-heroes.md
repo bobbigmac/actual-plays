@@ -2,10 +2,10 @@
 
 - slug: `rotating-heroes`
 - source: `https://feeds.captivate.fm/rotating-heroes/`
-- fetched_at: `2026-12-11T23:41:30+00:00`
-- checked_at: `2026-12-11T23:41:30+00:00`
-- etag: `W/"ba1fb4a688a760af2a7e3f1e042ce7df"`
-- last_modified: `Fri, 11 Dec 2026 10:00:00 GMT`
+- fetched_at: `2026-12-18T17:44:55+00:00`
+- checked_at: `2026-12-18T17:44:55+00:00`
+- etag: `W/"60c8fae25921190728c9e0bde39ed406"`
+- last_modified: `Fri, 18 Dec 2026 10:00:00 GMT`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -18,13 +18,33 @@
   "link": "https://audioboom.com/channels/5167570",
   "description": "Follow the adventures of a rotating cast featuring the funniest comedians, actors and improvisors around. Listen as they attempt daring deeds, epic exploits and behave like buffoons in this comedy actual play series from Jasper William Cartwright.",
   "image_url": "https://audioboom.com/i/43479826.jpg",
-  "fetched_at": "2026-12-11T23:41:30+00:00",
+  "fetched_at": "2026-12-18T17:44:55+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
     "games"
   ],
   "episodes": [
+    {
+      "key": "a3a3c078972a70ead426dfe7f7a0c36b627fb67b",
+      "title": "Axis Arc 4 Ep 8 - The Cursed Necklace PART 1",
+      "published_at": "2026-12-18T10:00:00+00:00",
+      "link": "https://audioboom.com/posts/8984254",
+      "description": "Still stuck in time limbo our crew must find the cause of the anomaly if they stand any hope of making it through the caves in one piece. --- GET MORE ROTATING HEROES ACTION ON PATREON ROTATOES! If you enjoyed this episode and need of more space shenanigans in your life, then check out The Rotating Heroes Patreon and be sure to use the code AULLY50 to get 50% off your first month! Get access to exclusive shows like our behind-the-scenes Arc Barks, and Off Leash: Character Creations before each new campaign starts. You'll also receive instant, ad-free access to the ENTIRE back catalogue of campaigns, listen to the latest Axis episodes as soon as they drop, bonus shows, live streams, exclusive character art, AMAs and much, much more! If you haven't checked it out in a while why not also head on over to our merch store , it's getting a revamp soon so this might be your last chance to grab some of the current designs we have in stock! WANT EVEN MORE ACTUAL PLAY GOODNESS? Then check out the official second season from the Oaths & Empires universe , the Book of Kaium! GM Jasper William Cartwright whisks his now not-so-rookie players Tom McKay and Luke Dale off to the brand new continent of Kaium, where the world is bright, golden and playfully dangerous. Joining forces with brand new players Alex McCauley and Anna María, this unlikely party of politicians, pirates and pick-pockets as they take on the mission of their lives. Rotating Heroes is a 12 Sided Studios Production",
+      "image_url": "https://audioboom.com/i/43833898.png",
+      "enclosure_url": "https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8984254.mp3?modified=1796301137&sid=5167570&source=rss",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "2948",
+      "speakers": [
+        "Axis Arc"
+      ],
+      "topics": [
+        "axis",
+        "cursed",
+        "necklace"
+      ]
+    },
     {
       "key": "5406a8746afba972a53601bb106dc0e8a24e685e",
       "title": "Axis Arc 4 Ep 7 - Chain of Memories PART 2",
@@ -3211,6 +3231,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-18 — Axis Arc 4 Ep 8 - The Cursed Necklace PART 1 — speakers: Axis Arc
 - 2026-12-11 — Axis Arc 4 Ep 7 - Chain of Memories PART 2
 - 2026-12-04 — Axis Arc 4 Ep 7 - Chain of Memories PART 1
 - 2026-11-27 — Axis Arc 4 Ep 6 - Clowning Around PART 2
