@@ -2,10 +2,10 @@
 
 - slug: `the-glass-cannon-podcast`
 - source: `https://feeds.megaphone.fm/QCD8414694967`
-- fetched_at: `2026-12-18T09:48:08+00:00`
-- checked_at: `2026-12-18T09:48:08+00:00`
-- etag: `"acaf24e7815eff1cf59f66c5da1c51fc"`
-- last_modified: `Fri, 18 Dec 2026 05:01:24 GMT`
+- fetched_at: `2026-12-19T05:24:40+00:00`
+- checked_at: `2026-12-19T05:24:40+00:00`
+- etag: `"f2602de509f9780d720061ec7352012c"`
+- last_modified: `Sat, 19 Dec 2026 05:00:50 GMT`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://the-glass-cannon-podcast.simplecast.com",
   "description": "Welcome to the Glass Cannon Podcast! In the spirit of old-school D&D, a collection of comedians, actors and super-nerds come together to create what is widely considered to be the gold standard of actual play podcasts. Interweaving immersive storytelling with irreverent, improvised humor, the Glass Cannon Podcast delivers, like no other, the experience of what it's really like to sit around a table rolling dice and busting chops with your best buds. Here you will find our original 326 plus episode complete campaign of the Pathfinder 1E Giantslayer Adventure Path, our brand new and highly anticipated Shadowdark campaign, our complete Pathfinder 2E Gatewalkers campaign, our Call of Cthulhu 7E Masks of Nyarlathotep series Time For Chaos currently in its third season, our 2025 Glass Cannon Live! tour featuring the Pathfinder 2E homebrew Ascension campaign, our ongoing Glass Cannon Live! tour of the Pathfinder 1E Strange Aeons Adventure Path converted halfway through to Pathfinder 2E and so much more!",
   "image_url": "https://image.simplecastcdn.com/images/8205897d-9648-4dfc-b506-ebc10f4e89c8/46109deb-f36d-4541-b12d-b5599c7ce340/3000x3000/gcp_sotb_podcast_platforms_graphic.jpg?aid=rss_feed",
-  "fetched_at": "2026-12-18T09:48:08+00:00",
+  "fetched_at": "2026-12-19T05:24:40+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -26,6 +26,33 @@
     "actual-play"
   ],
   "episodes": [
+    {
+      "key": "5b1252bcdfe1d0bd87e0e657b47ac7de842ad8b9",
+      "title": "GCN Plays... GURPS: Ring of Fire | Steve Jackson Games",
+      "published_at": "2026-12-19T05:00:00+00:00",
+      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/gcn-plays-gurps-ring-of-fire-steve-jackson-games-tgiALTUy",
+      "description": "Jared Logan gets Joe O'Brien, Skid Maher, Sydney Amanuel, and John Minus together to play a one-shot of the upcoming GURPS: Ring of Fire from Steve Jackson Games. In this epic, alternate history setting, an American town in West Virginia is transported back in time to Germany during the height of the Thirty Years' War. Within days, the inhabitants come to the realization that they are not going back and now they must work together to survive amidst one of the most violent and horrific wars in human history. This episode of GCN Plays... is sponsored by Steve Jackson Games. Late pledges are open on Backerkit for you to get your copy of GURPS: Ring of Fire! http://bit.ly/rofbkgcn Bonus content and an ad-free version is available for Premium Subscribers as http://jointhenaish.com Cast: Sydney Amanuel, Matthew Capodicasa, Nick Lowe, Joe O'Brien Watch the video here: https://youtu.be/sSPHN5YHB1s Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "image_url": "https://image.simplecastcdn.com/images/8205897d-9648-4dfc-b506-ebc10f4e89c8/6febf333-af97-4ea0-9803-0e6c027f5a3b/3000x3000/gcn_playssquarelogo.jpg?aid=rss_feed",
+      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/71e9b4bb-fac7-40e2-a373-c2f13e7f1afe/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=71e9b4bb-fac7-40e2-a373-c2f13e7f1afe&feed=UTUNOAis",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "169413121",
+      "itunes_duration": "02:56:27",
+      "speakers": [
+        "Steve Jackson",
+        "Joe O'Brien",
+        "Skid Maher",
+        "Sydney Amanuel",
+        "John Minus"
+      ],
+      "topics": [
+        "plays",
+        "ring",
+        "fire",
+        "steve",
+        "jackson",
+        "games"
+      ]
+    },
     {
       "key": "1c13abd307441be77df395161c025a7d6f54101c",
       "title": "Ice and Metal | The Glass Cannon Podcast: Shadows of the Broken E9 | Shadowdark RPG",
@@ -21703,32 +21730,6 @@
         "giantslayer",
         "pathfinder"
       ]
-    },
-    {
-      "key": "f620adc0c26f5cf5c48db568eecb5e4796974f82",
-      "title": "Half-Orc Will Travel 2: When Nature Kalls | The Glass Cannon Podcast Giantslayer E162 | Pathfinder 1E",
-      "published_at": "2018-07-03T04:00:00+00:00",
-      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/half-orc-will-travel-2-when-nature-kalls-the-glass-cannon-podcast-giantslayer-e162-pathfinder-1e-yXx0mrlP",
-      "description": "With the fate of the world at stake, the heroes look to volatile magics, impossible decisions and old friends. For more podcasts and livestreams, visit glasscannonnetwork.com . To become an official member of the Naish, subscribe today at http://www.jointhenaish.com . Want to be a part of Glass Cannon Nation? Follow us at twitter.com/glasscannonpod instagram.com/theglasscannon facebook.com/glasscannonnetwork tiktok.com/@glasscannonnetwork Get the best apparel and gaming accessories in the biz at https://glasscannonnetwork.com/store If you enjoyed this, we have several other series featuring Call of Cthulhu - Time For Chaos Delta Green - Get in the Trunk Pathfinder 2E - Glass Cannon Live! Strange Aeons Pathfinder 1E - Legacy of the Ancients Traveller - Voyagers of the Jump and so much more! Join us every Thursday night for Campaign Two of The Glass Cannon Podcast – a playthrough of the Pathfinder 2E Gatewalkers Adventure Path! Videos premiere on YouTube Thursday nights at 8PM ET with a companion podcast available at midnight. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "image_url": null,
-      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/dc9c4c42-579c-4be1-9ed7-20c813798d50/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=dc9c4c42-579c-4be1-9ed7-20c813798d50&feed=UTUNOAis",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "80810229",
-      "itunes_duration": "01:23:35",
-      "speakers": [
-        "Nature Kalls"
-      ],
-      "topics": [
-        "half",
-        "travel",
-        "nature",
-        "kalls",
-        "glass",
-        "cannon",
-        "podcast",
-        "giantslayer",
-        "pathfinder"
-      ]
     }
   ]
 }
@@ -21737,6 +21738,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-19 — GCN Plays... GURPS: Ring of Fire | Steve Jackson Games — speakers: Steve Jackson, Joe O'Brien, Skid Maher, Sydney Amanuel, John Minus
 - 2026-12-18 — Ice and Metal | The Glass Cannon Podcast: Shadows of the Broken E9 | Shadowdark RPG — speakers: Shadowdark Rpg
 - 2026-12-16 — Webs on the Water | The Secret Fire Chapter 7 | The One Ring RPG — speakers: Paula Deming, Chris Grace
 - 2026-12-16 — State of the Naish 2026-2027
@@ -22736,4 +22738,3 @@
 - 2018-07-24 — Mummy Issues | The Glass Cannon Podcast Giantslayer E165 | Pathfinder 1E — speakers: Mummy Issues
 - 2018-07-17 — The Temple of Detrimental Evil | The Glass Cannon Podcast Giantslayer E164 | Pathfinder 1E — speakers: Detrimental Evil
 - 2018-07-10 — Bear With Us | The Glass Cannon Podcast Giantslayer E163 | Pathfinder 1E
-- 2018-07-03 — Half-Orc Will Travel 2: When Nature Kalls | The Glass Cannon Podcast Giantslayer E162 | Pathfinder 1E — speakers: Nature Kalls
