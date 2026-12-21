@@ -2,9 +2,9 @@
 
 - slug: `greetings-adventurers-dungeons-and-dragons-5e-actual-play`
 - source: `https://feeds.acast.com/public/shows/6148f0896701c5001adfa2ca`
-- fetched_at: `2026-12-15T12:03:55+00:00`
-- checked_at: `2026-12-15T12:03:55+00:00`
-- etag: `"djEuMi4wOjE3OTcyNjQwMzk0MDk="`
+- fetched_at: `2026-12-21T21:08:29+00:00`
+- checked_at: `2026-12-21T21:08:29+00:00`
+- etag: `"djEuMi4wOjE3OTc4Njg4Mzk1ODA="`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://geeklyinc.com/category/drunks-and-dragons/",
   "description": "The Dungeons and Dragons Podcast",
   "image_url": "https://assets.pippa.io/shows/6148f0896701c5001adfa2ca/1632230041219-5b24639a7e266102e10b24cda47ca8fa.jpeg",
-  "fetched_at": "2026-12-15T12:03:55+00:00",
+  "fetched_at": "2026-12-21T21:08:29+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -27,86 +27,112 @@
   ],
   "episodes": [
     {
+      "key": "8c2f7ce218a8975cd690c1177ebddc7151178516",
+      "title": "Plot Armor E6: Welcome to Port Bort",
+      "published_at": "2026-12-21T16:00:00+00:00",
+      "link": "https://shows.acast.com/greetings-adventurers/episodes/plot-armor-e6-welcome-to-port-bort",
+      "description": "The land's most unlucky travellers catch a brake because it turns out the famed port city of Port Bort is hosting \"Port Bort Port Pour\" while they will be visiting! And, rumour has it, Port Bort is running low on the very items piled dangerously high in their cart! Things are finally turning around. A new adventure begins with Maggot Stinson ( Nika Howard ) , Peet Cigarette ( Jennifer Cheek ) , Hob Hawthorne ( Michael DiMauro ) , Tommy Cigarette ( Tim Lanning ) , and our Dungeon Master Mike Bachmann . Edited by Vincent. The amazing campaign artwork was created by Ben Draws Life ! Find more info by clicking right here - https://linktr.ee/GAPCast Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/6148f0896701c5001adfa2ca/1797862453057-53dbac8b-4360-421d-8b10-5b4fec7b178d.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/open/s/6148f0896701c5001adfa2ca/e/6b2934aa844ab430cedc77f5/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "104445862",
+      "itunes_duration": "1:12:30",
+      "speakers": [
+        "Plot Armor",
+        "Port Bo"
+      ],
+      "topics": [
+        "plot",
+        "armor",
+        "port",
+        "bort"
+      ]
+    },
+    {
       "key": "0e00d65284243150bdfe22eb93dbd1e7cd241fc5",
-      "title": "Bachmann's Quest E5: A Suspicious Amount of Charity",
+      "title": "Plot Armor E5: A Suspicious Amount of Charity",
       "published_at": "2026-12-14T16:00:00+00:00",
       "link": "https://shows.acast.com/greetings-adventurers/episodes/bachmanns-quest-e5-a-suspicious-amount-of-charity",
-      "description": "Obviously there are good people in the world that don't keep score on how many good deeds they perform, vs how many are performed for them... but what is this farmers deal? Like, we aren't wrong for asking so many questions when someone we just met gives us a whole cart laden with goods and a mule to pull it. Being nice can cross a line and then it is just creepy so now we have to investigate your obviously evil basement. Not our fault. A new adventure begins with Maggot Stinson ( Nika Howard ) , Peet Cigarette ( Jennifer Cheek ) , Hob Hawthorne ( Michael DiMauro ) , Tommy Cigarette ( Tim Lanning ) , and our Dungeon Master Mike Bachmann . Edited by Vincent. Find more info by clicking right here - https://linktr.ee/GAPCast Hosted on Acast. See acast.com/privacy for more information.",
-      "image_url": "https://assets.pippa.io/shows/6148f0896701c5001adfa2ca/1797259674220-27ecfd7b-1ac2-4bb9-b2bc-94fc78083de9.jpeg",
+      "description": "Obviously there are good people in the world that don't keep score on how many good deeds they perform, vs how many are performed for them... but what is this farmers deal? Like, we aren't wrong for asking so many questions when someone we just met gives us a whole cart laden with goods and a mule to pull it. Being nice can cross a line and then it is just creepy so now we have to investigate your obviously evil basement. Not our fault. A new adventure begins with Maggot Stinson ( Nika Howard ) , Peet Cigarette ( Jennifer Cheek ) , Hob Hawthorne ( Michael DiMauro ) , Tommy Cigarette ( Tim Lanning ) , and our Dungeon Master Mike Bachmann . Edited by Vincent. The amazing campaign artwork was created by Ben Draws Life ! Find more info by clicking right here - https://linktr.ee/GAPCast Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/6148f0896701c5001adfa2ca/1797862728367-ae986d80-4f17-4469-80c5-38b135f8853c.jpeg",
       "enclosure_url": "https://sphinx.acast.com/p/open/s/6148f0896701c5001adfa2ca/e/6b20022e9768621b5f9a5680/media.mp3",
       "enclosure_type": "audio/mpeg",
       "enclosure_length": "76885635",
       "itunes_duration": "53:22",
       "speakers": [
+        "Plot Armor",
         "Suspicious Amount",
         "Charity Obviously"
       ],
       "topics": [
-        "bachmann",
-        "quest",
+        "plot",
+        "armor",
         "charity"
       ]
     },
     {
       "key": "9660bf9dae6d4abd19f6984f5c9ffe4067e12078",
-      "title": "Bachmann's Quest E4: Chunkcup's Revenge",
+      "title": "Plot Armor E4: Chunkcup's Revenge",
       "published_at": "2026-12-07T16:00:00+00:00",
       "link": "https://shows.acast.com/greetings-adventurers/episodes/bachmanns-quest-e4-chuckcups-revenge",
-      "description": "When you are down on your luck and don't have two copper pieces to rub together a good rule to live by is \"don't spit in the face of hospitality\". Another one: regardless of how many coins you are capable of rubbing, is \"don't mess with the mean and temperamental bull you are sleeping near.\" It's just common sense. A new adventure begins with Maggot Stinson ( Nika Howard ) , Peet Cigarette ( Jennifer Cheek ) , Hob Hawthorne ( Michael DiMauro ) , Tommy Cigarette ( Tim Lanning ) , and our Dungeon Master Mike Bachmann . Edited by Vincent. Find more info by clicking right here - https://linktr.ee/GAPCast Hosted on Acast. See acast.com/privacy for more information.",
-      "image_url": "https://assets.pippa.io/shows/6148f0896701c5001adfa2ca/1796651133899-ac58faf2-049c-4124-ae02-c8fcfa189f68.jpeg",
+      "description": "When you are down on your luck and don't have two copper pieces to rub together a good rule to live by is \"don't spit in the face of hospitality\". Another one: regardless of how many coins you are capable of rubbing, is \"don't mess with the mean and temperamental bull you are sleeping near.\" It's just common sense. A new adventure begins with Maggot Stinson ( Nika Howard ) , Peet Cigarette ( Jennifer Cheek ) , Hob Hawthorne ( Michael DiMauro ) , Tommy Cigarette ( Tim Lanning ) , and our Dungeon Master Mike Bachmann . Edited by Vincent. The amazing campaign artwork was created by Ben Draws Life ! Find more info by clicking right here - https://linktr.ee/GAPCast Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/6148f0896701c5001adfa2ca/1797862767630-3220fa2a-113a-401b-9b3e-df9e09110307.jpeg",
       "enclosure_url": "https://sphinx.acast.com/p/open/s/6148f0896701c5001adfa2ca/e/6b16b8f0211ae0db4635eec7/media.mp3",
       "enclosure_type": "audio/mpeg",
       "enclosure_length": "16044617",
       "itunes_duration": "33:25",
       "speakers": [
+        "Plot Armor",
         "Revenge When"
       ],
       "topics": [
-        "bachmann",
-        "quest",
+        "plot",
+        "armor",
         "chunkcup",
         "revenge"
       ]
     },
     {
       "key": "0652534d7a555ba8d2e95f005d47fe377bf8782a",
-      "title": "Bachmann's Quest E3: Away in a Bull Barn",
+      "title": "Plot Armor E3: Away in a Bull Barn",
       "published_at": "2026-11-30T16:00:00+00:00",
       "link": "https://shows.acast.com/greetings-adventurers/episodes/bachmanns-quest-e3-away-in-a-bull-barn",
-      "description": "Another town exploded while we were in it, but it is probably too early to tell if it's our fault. Twice is still a coincidence. Same with three or four town explosions, generally. It won't be our fault at least into the teens. A new adventure begins with Maggot Stinson ( Nika Howard ) , Petra “Peet” Cigarette ( Jennifer Cheek ) , Hob Hawthorne ( Michael DiMauro ) , Tommy Cigarette ( Tim Lanning ) , and our Dungeon Master Mike Bachmann . Edited by Vincent. Find more info by clicking right here - https://linktr.ee/GAPCast Hosted on Acast. See acast.com/privacy for more information.",
-      "image_url": "https://assets.pippa.io/shows/6148f0896701c5001adfa2ca/1796046633874-829f8819-9d97-46bf-b883-ae0612b4831c.jpeg",
+      "description": "Another town exploded while we were in it, but it is probably too early to tell if it's our fault. Twice is still a coincidence. Same with three or four town explosions, generally. It won't be our fault at least into the teens. A new adventure begins with Maggot Stinson ( Nika Howard ) , Petra “Peet” Cigarette ( Jennifer Cheek ) , Hob Hawthorne ( Michael DiMauro ) , Tommy Cigarette ( Tim Lanning ) , and our Dungeon Master Mike Bachmann . Edited by Vincent. The amazing campaign artwork was created by Ben Draws Life ! Find more info by clicking right here - https://linktr.ee/GAPCast Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/6148f0896701c5001adfa2ca/1797862792848-0e4f977a-2001-4387-85c4-d3dff65d785c.jpeg",
       "enclosure_url": "https://sphinx.acast.com/p/open/s/6148f0896701c5001adfa2ca/e/6b0d7faeac85fa8cb3b01725/media.mp3",
       "enclosure_type": "audio/mpeg",
       "enclosure_length": "77376952",
       "itunes_duration": "53:43",
       "speakers": [
+        "Plot Armor",
         "Bull Barn Another"
       ],
       "topics": [
-        "bachmann",
-        "quest",
+        "plot",
+        "armor",
         "bull",
         "barn"
       ]
     },
     {
       "key": "72cd9ac6c7aec52d8805471df936ac58247b04e3",
-      "title": "Bachmann's Quest E2: Ghosts of Campaign's Future",
+      "title": "Plot Armor E2: Ghosts of Campaign's Future",
       "published_at": "2026-11-23T16:00:00+00:00",
       "link": "https://shows.acast.com/greetings-adventurers/episodes/bachmanns-quest-e2-ghosts-of-campaigns-future",
-      "description": "After arriving in the messed up, spooky town of Cliffhanger Valley, the party of old friends are immediately set upon by scary shadow ghosts. No one is safe, including nice old ladies, and lacking any stats whatsoever our adventure may be doomed before it starts. A new adventure begins with Maggot Stinson ( Nika Howard ) , Petra “Peet” Cigarette ( Jennifer Cheek ) , Hob Hawthorne ( Michael DiMauro ) , Tommy Cigarette ( Tim Lanning ) , and our Dungeon Master Mike Bachmann . Edited by Vincent. Find more info by clicking right here - https://linktr.ee/GAPCast Hosted on Acast. See acast.com/privacy for more information.",
-      "image_url": "https://assets.pippa.io/shows/6148f0896701c5001adfa2ca/1795446062292-08902660-e881-448b-9a89-3f11cd746772.jpeg",
+      "description": "After arriving in the messed up, spooky town of Cliffhanger Valley, the party of old friends are immediately set upon by scary shadow ghosts. No one is safe, including nice old ladies, and lacking any stats whatsoever our adventure may be doomed before it starts. A new adventure begins with Maggot Stinson ( Nika Howard ) , Petra “Peet” Cigarette ( Jennifer Cheek ) , Hob Hawthorne ( Michael DiMauro ) , Tommy Cigarette ( Tim Lanning ) , and our Dungeon Master Mike Bachmann . Edited by Vincent. The amazing campaign artwork was created by Ben Draws Life ! Find more info by clicking right here - https://linktr.ee/GAPCast Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/6148f0896701c5001adfa2ca/1797862819101-0c01e08b-953a-455e-807c-6465f2e10f1a.jpeg",
       "enclosure_url": "https://sphinx.acast.com/p/open/s/6148f0896701c5001adfa2ca/e/6b0455f7794e824f62047d6b/media.mp3",
       "enclosure_type": "audio/mpeg",
       "enclosure_length": "121596769",
       "itunes_duration": "1:24:24",
       "speakers": [
+        "Plot Armor",
         "Future After",
         "Cliffhanger Valley"
       ],
       "topics": [
-        "bachmann",
-        "quest",
+        "plot",
+        "armor",
         "ghost",
         "campaign",
         "future"
@@ -114,11 +140,11 @@
     },
     {
       "key": "8f2617d689c94528190ada1636c944fe2e30f822",
-      "title": "Bachmann's Quest E1: The Well is Perfectly Safe",
+      "title": "Plot Armor E1: The Well is Perfectly Safe",
       "published_at": "2026-11-16T16:00:00+00:00",
       "link": "https://shows.acast.com/greetings-adventurers/episodes/bachmanns-quest-e1-the-well-is-perfectly-safe",
       "description": "Welcome to a world of magic and mayhem straight from the mind of Mike Bachmann. We rolled up new characters up to level 5, but we actually start as level 0 children. Sure, we'll grow up soon, but for now we are still weak little babies who would get beat up by a goat or two. Hopefully our characters will survive long enough to get to level one and maybe get some dang class. A new adventure begins with Maggot Stinson ( Nika Howard ) , Petra “Peet” Cigarette ( Jennifer Cheek ) , Hob Hawthorne ( Michael DiMauro ) , Tommy Cigarette ( Tim Lanning ) , and our Dungeon Master Mike Bachmann . Edited by Vincent. Find more info by clicking right here - https://linktr.ee/GAPCast Hosted on Acast. See acast.com/privacy for more information.",
-      "image_url": "https://assets.pippa.io/shows/6148f0896701c5001adfa2ca/1794842144166-f38104bd-0407-4aab-86ec-583e3104902e.jpeg",
+      "image_url": "https://assets.pippa.io/shows/6148f0896701c5001adfa2ca/1797862841491-e6b7ddc5-718f-4f89-bf8e-0a1ec39ec4ee.jpeg",
       "enclosure_url": "https://sphinx.acast.com/p/open/s/6148f0896701c5001adfa2ca/e/6afb1e738ed174b3492a6a99/media.mp3",
       "enclosure_type": "audio/mpeg",
       "enclosure_length": "116553687",
@@ -127,8 +153,8 @@
         "Mike Bachmann"
       ],
       "topics": [
-        "bachmann",
-        "quest"
+        "plot",
+        "armor"
       ]
     },
     {
@@ -12889,11 +12915,12 @@
 
 ## Episodes (newest first)
 
-- 2026-12-14 — Bachmann's Quest E5: A Suspicious Amount of Charity — speakers: Suspicious Amount, Charity Obviously
-- 2026-12-07 — Bachmann's Quest E4: Chunkcup's Revenge — speakers: Revenge When
-- 2026-11-30 — Bachmann's Quest E3: Away in a Bull Barn — speakers: Bull Barn Another
-- 2026-11-23 — Bachmann's Quest E2: Ghosts of Campaign's Future — speakers: Future After, Cliffhanger Valley
-- 2026-11-16 — Bachmann's Quest E1: The Well is Perfectly Safe — speakers: Mike Bachmann
+- 2026-12-21 — Plot Armor E6: Welcome to Port Bort — speakers: Plot Armor, Port Bo
+- 2026-12-14 — Plot Armor E5: A Suspicious Amount of Charity — speakers: Plot Armor, Suspicious Amount, Charity Obviously
+- 2026-12-07 — Plot Armor E4: Chunkcup's Revenge — speakers: Plot Armor, Revenge When
+- 2026-11-30 — Plot Armor E3: Away in a Bull Barn — speakers: Plot Armor, Bull Barn Another
+- 2026-11-23 — Plot Armor E2: Ghosts of Campaign's Future — speakers: Plot Armor, Future After, Cliffhanger Valley
+- 2026-11-16 — Plot Armor E1: The Well is Perfectly Safe — speakers: Mike Bachmann
 - 2026-11-09 — Bachmann's Campaign: Session 0
 - 2026-11-02 — Owari no Hajimari: Episode 4
 - 2026-10-26 — Owari no Hajimari: Episode 3
