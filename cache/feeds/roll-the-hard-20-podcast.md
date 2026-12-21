@@ -2,9 +2,9 @@
 
 - slug: `roll-the-hard-20-podcast`
 - source: `https://www.rollthehard20podcast.com/podcast-episode?format=rss`
-- fetched_at: `2026-12-13T21:52:30+00:00`
-- checked_at: `2026-12-13T21:52:30+00:00`
-- etag: `W/"90bfc3cbf3daf22eb3009a84bc32dea8"`
+- fetched_at: `2026-12-21T00:28:43+00:00`
+- checked_at: `2026-12-21T00:28:43+00:00`
+- etag: `W/"fe6a4ad4d7ee54ddaab736639de50662"`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://www.rollthehard20podcast.com/podcast-episode/",
   "description": "Dungeons and Dragons weekly actual play and discussions",
   "image_url": "https://images.squarespace-cdn.com/content/v1/5acd2c8bf407b409c6386368/9d3b0539-1955-4096-946d-2fe71cf34e12/TheHardTwenty-DeltaGreen-Greens+2.jpg?format=1500w",
-  "fetched_at": "2026-12-13T21:52:30+00:00",
+  "fetched_at": "2026-12-21T00:28:43+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -25,6 +25,27 @@
     "actual-play"
   ],
   "episodes": [
+    {
+      "key": "3d0ce7518c666fa2ef1e4a81a116fc99dc0a0307",
+      "title": "DELTA GREEN: SUNDERED EPOCH: EP 3",
+      "published_at": "2026-12-19T14:06:19+00:00",
+      "link": "https://www.rollthehard20podcast.com/podcast-episode/2026/12/19/delta-green-sundered-epoch-ep-3",
+      "description": "In the year 2001, The Agents recruit an individual who is familiar with NASA’s Deep Space Program. Listen to current and archived episodes of Roll The Hard 20 Podcast on Apple Podcasts, Spotify, iHeart Radio, Amazon Podcasts, Audible, and our website! And find us on YouTube at Roll The Hard 20! Find us on Apple Podcasts! https://podcasts.apple.com/us/podcast/roll-the-hard-20-podcast/id1408365472 Subscribe to our YouTube channel at: https://www.youtube.com/channel/UCOo3xgvuyt8p_u6HqysDATw/featured?view_as=subscriber Spotify: https://open.spotify.com/show/1kJ6KnJsQFsN4z86N6UjZo?si=6s15B9YuQPGksRzwZyVKLA Pandora https://pandora.app.link/WOmEP5Rf1Cb iHeart Radio: https://www.iheart.com/podcast/256-roll-the-hard-20-podcast-31128285/ Amazon Podcasts: https://www.amazon.com/ROLL-THE-HARD-20-PODCAST/dp/B08K585JWV/ref=sr_1_1?dchild=1&keywords=Roll+the+hard+20+podcast&qid=1618152633&s=audible&sr=1-1 We’re on Audible! https://www.audible.com/pd?asin=B08K55QSGF&source_code=ASSORAP0511160006&share_location=podcast_show_detail Also on Podbean https://www.podbean.com/podcast-detail/vkker-a5316/ROLL-THE-HARD-20-PODCAST/page/6 Contact your Trusted D.M. Brian! Visit the website at: https://www.rollthehard20podcast.com/ Email us at: rollthehard20podcast@gmail.com Want to represent the podcast? Check out our awesome shirts! https://www.amazon.com/ROLL-THE-HARD-20-PODCAST/dp/B07HMMRMMN?keywords=roll+the+hard+20+podcast&qid=1537974976&sr=8-1-fkmrnull&ref=mp_s_a_1_fkmrnull_1 \"Darkling\", \"Laser Groove\" Kevin MacLeod ( incompetech.com ) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/5acd2c8bf407b409c6386368/1797689159402-TAPNJ2O7CTVIKAP3DYBY/TheHardTwenty-DeltaGreen-Greens.jpg?format=1500w",
+      "enclosure_url": "https://static1.squarespace.com/static/5acd2c8bf407b409c6386368/t/6b268f2b2c04dd599de1457e/1797689152034/se+ep+3+-+12%3A19%3A26%2C+8.50%E2%80%AFAM.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "107811656",
+      "itunes_duration": "56:31",
+      "speakers": [
+        "Nasa’s Deep Space Program"
+      ],
+      "topics": [
+        "delta",
+        "green",
+        "sundered",
+        "epoch"
+      ]
+    },
     {
       "key": "bd0d0155859c7ac3093d34e991230a68a16d8b10",
       "title": "DELTA GREEN: SUNDERED EPOCH: EP 2",
@@ -5682,25 +5703,6 @@
         "storm",
         "interrupt"
       ]
-    },
-    {
-      "key": "522b490d73def975270cae158dd91678b70f616a",
-      "title": "RIDERS ON THE STORM EP 38 (PT 1): THE ARCHIVES OF VENDERGRENE",
-      "published_at": "2019-04-14T23:52:47+00:00",
-      "link": "https://www.rollthehard20podcast.com/podcast-episode/2019/4/14/riders-on-the-storm-ep-38-pt-1-the-archives-of-vendergrene",
-      "description": "Get in touch with the show! Visit the website at https://www.rollthehard20podcast.com/ Email us at Rollthehard20podcast@gmail.com Follow oursocial media footprints at https://m.facebook.com/groups/202767550592121 https://Twitter.com/RollTheHard20P1 And on Instagram @ Roll The Hard 20 Want to represent the podcast? Check out our awesome shirts at https://www.amazon.com/ROLL-THE-HARD-20-PODCAST/dp/B07HMMRMMN?keywords=roll+the+hard+20+podcast&qid=1537974976&sr=8-1-fkmrnull&ref=mp_s_a_1_fkmrnull_1 ROLL THE HARD 20 PODCAST https://play.google.com/music/listen?u=0#/ps/I6hmrdymr2wovuwdhe6oxwcll2a roll-the-hard-20-podcast https://podcasters.spotify.com/podcast/1kJ6KnJsQFsN4z86N6UjZo",
-      "image_url": "https://images.squarespace-cdn.com/content/v1/5acd2c8bf407b409c6386368/1561909078837-TPZ40H8JBMW6NRG1Q0XW/fav1.png?format=1500w",
-      "enclosure_url": "https://static1.squarespace.com/static/5acd2c8bf407b409c6386368/t/5cb3c4f06e9a7f1034aae0cb/1555285732130/Riders+on+the+Storm+EP+38+PT+1+The+Archives+of+Vendergrene.mp3",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "98415931",
-      "itunes_duration": "1:08:20",
-      "speakers": [],
-      "topics": [
-        "rider",
-        "storm",
-        "archive",
-        "vendergrene"
-      ]
     }
   ]
 }
@@ -5709,6 +5711,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-19 — DELTA GREEN: SUNDERED EPOCH: EP 3 — speakers: Nasa’s Deep Space Program
 - 2026-12-13 — DELTA GREEN: SUNDERED EPOCH: EP 2
 - 2026-12-05 — DELTA GREEN: SUNDERED EPOCH: EP 1
 - 2026-11-29 — DELTA GREEN: (INTERLUDE) DARK PROPHESIES: EP 2
@@ -6008,4 +6011,3 @@
 - 2019-05-04 — RIDERS ON THE STORM EP 40: HANGIN' BRAIN
 - 2019-04-27 — RIDERS ON THE STORM EP 39: TIME OUT OF MIND
 - 2019-04-20 — RIDERS ON THE STORM EP 38 (PT 2): SORRY TO INTERRUPT YOU
-- 2019-04-14 — RIDERS ON THE STORM EP 38 (PT 1): THE ARCHIVES OF VENDERGRENE
