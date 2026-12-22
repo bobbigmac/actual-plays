@@ -260,10 +260,10 @@
       "last_checked_unix": 1790746803
     },
     "dodoborne-a-daggerheart-actual-play-podcast": {
-      "last_checked_at": "2026-12-22T10:25:21+00:00",
-      "last_checked_unix": 1797935124,
+      "last_checked_at": "2026-12-22T19:26:11+00:00",
+      "last_checked_unix": 1797967574,
       "etag": "W/\"91e44761f594e4711c6e1fe9af69ee45\"",
-      "last_modified": "Tue, 08 Dec 2026 08:06:33 GMT"
+      "last_modified": "Tue, 22 Dec 2026 18:29:21 GMT"
     },
     "dragons-greed-gaming-presents-blade-runner-the-roleplaying-game": {
       "last_checked_at": "2026-06-18T15:55:30+00:00",
@@ -302,10 +302,10 @@
       "consecutive_failures": 0
     },
     "force-majeure-a-star-wars-actual-play-podcast": {
-      "last_checked_at": "2026-12-22T10:25:21+00:00",
-      "last_checked_unix": 1797935124,
-      "etag": "\"e38bd54c5b12136247966e4abbac8909\"",
-      "last_modified": "Mon, 14 Dec 2026 00:36:10 GMT"
+      "last_checked_at": "2026-12-22T19:26:11+00:00",
+      "last_checked_unix": 1797967575,
+      "etag": "\"df39f6ff8881df9194ba16eb848647ad\"",
+      "last_modified": "Tue, 22 Dec 2026 14:56:31 GMT"
     },
     "friends-at-the-table": {
       "last_checked_at": "2026-12-18T09:48:08+00:00",
@@ -340,10 +340,10 @@
       "disabled_reason": "3 consecutive failures"
     },
     "green-box-gaming": {
-      "last_checked_at": "2026-12-16T05:59:44+00:00",
-      "last_checked_unix": 1797400787,
-      "etag": "\"92f1e6aaacc09b4d4090c835fdd3f169\"",
-      "last_modified": "Tue, 15 Dec 2026 14:00:26 GMT"
+      "last_checked_at": "2026-12-22T19:26:11+00:00",
+      "last_checked_unix": 1797967574,
+      "etag": "\"51167c4d93c2c60a5f19cbf399fc5898\"",
+      "last_modified": "Tue, 22 Dec 2026 14:00:26 GMT"
     },
     "greetings-adventurers-dungeons-and-dragons-5e-actual-play": {
       "last_checked_at": "2026-12-21T21:08:29+00:00",
@@ -409,15 +409,15 @@
       "last_modified": "Sat, 06 Dec 2025 17:09:19 GMT"
     },
     "legendlark": {
-      "last_checked_at": "2026-12-22T10:25:21+00:00",
-      "last_checked_unix": 1797935125,
+      "last_checked_at": "2026-12-22T19:26:11+00:00",
+      "last_checked_unix": 1797967576,
       "etag": "W/\"12341e-nT0zTWrDKxOBU5onRLN1jasZ+UQ\"",
       "consecutive_failures": 0,
-      "last_modified": "Thu, 10 Dec 2026 23:23:16 GMT"
+      "last_modified": "Tue, 22 Dec 2026 17:41:04 GMT"
     },
     "nerd-poker": {
-      "last_checked_at": "2026-12-16T05:59:44+00:00",
-      "last_checked_unix": 1797400789,
+      "last_checked_at": "2026-12-22T19:26:11+00:00",
+      "last_checked_unix": 1797967576,
       "etag": "\"e05ea04b70b0b59043392503a79fc9b9\"",
       "last_modified": "Tue, 15 Dec 2026 19:37:20 GMT"
     },
@@ -428,9 +428,9 @@
       "consecutive_failures": 0
     },
     "one-shot": {
-      "last_checked_at": "2026-12-22T10:25:21+00:00",
-      "last_checked_unix": 1797935124,
-      "last_modified": "Mon, 14 Dec 2026 12:47:10 GMT",
+      "last_checked_at": "2026-12-22T19:26:11+00:00",
+      "last_checked_unix": 1797967576,
+      "last_modified": "Tue, 22 Dec 2026 12:33:24 GMT",
       "consecutive_failures": 0
     },
     "one-shots-a-live-play-mini-series-podcast": {
@@ -486,8 +486,8 @@
       "consecutive_failures": 0
     },
     "role-radio-a-5e-actual-play-dungeons-dragons-podcast": {
-      "last_checked_at": "2026-12-22T10:25:21+00:00",
-      "last_checked_unix": 1797935125
+      "last_checked_at": "2026-12-22T19:26:11+00:00",
+      "last_checked_unix": 1797967576
     },
     "roll-britannia-a-british-dungeons-dragons-5e-podcast": {
       "last_checked_at": "2026-12-16T17:22:17+00:00",
@@ -565,8 +565,8 @@
       "last_modified": "Mon, 11 May 2026 10:05:55 GMT"
     },
     "tales-from-the-stinky-dragon": {
-      "last_checked_at": "2026-12-22T10:25:21+00:00",
-      "last_checked_unix": 1797935125,
+      "last_checked_at": "2026-12-22T19:26:11+00:00",
+      "last_checked_unix": 1797967577,
       "last_modified": "Fri, 18 Dec 2026 23:55:38 GMT"
     },
     "taking-initiative": {
@@ -576,8 +576,8 @@
       "last_modified": "Fri, 29 May 2026 14:51:13 GMT"
     },
     "the-adventure-zone": {
-      "last_checked_at": "2026-12-22T10:25:21+00:00",
-      "last_checked_unix": 1797935125,
+      "last_checked_at": "2026-12-22T19:26:11+00:00",
+      "last_checked_unix": 1797967577,
       "etag": "\"a143f5755d6e659ae461c828a8c1455a\"",
       "last_modified": "Thu, 10 Dec 2026 12:00:40 GMT"
     },
@@ -623,8 +623,8 @@
       "etag": "W/\"49394-93rvOhz/mk4TnDZc3ZR9MzxFgjI\""
     },
     "the-glass-cannon-podcast": {
-      "last_checked_at": "2026-12-22T10:25:21+00:00",
-      "last_checked_unix": 1797935125,
+      "last_checked_at": "2026-12-22T19:26:11+00:00",
+      "last_checked_unix": 1797967578,
       "last_modified": "Mon, 21 Dec 2026 20:09:53 GMT",
       "etag": "\"257d8ac863bccc103b151072bd7254eb\""
     },
@@ -660,9 +660,9 @@
       "last_modified": "Fri, 18 Dec 2026 19:21:30 GMT"
     },
     "natural-six": {
-      "last_checked_at": "2026-12-16T05:59:44+00:00",
-      "last_checked_unix": 1797400789,
-      "etag": "\"djEuMi4wOjE3OTczNjQ4Mzk1Nzg=\""
+      "last_checked_at": "2026-12-22T19:26:11+00:00",
+      "last_checked_unix": 1797967578,
+      "etag": "\"djEuMi4wOjE3OTc5NTkxMDI2Njg=\""
     },
     "the-apocalypse-players": {
       "last_checked_at": "2026-12-22T02:43:11+00:00",
@@ -728,8 +728,8 @@
       "last_modified": "Thu, 29 Oct 2026 17:39:44 GMT"
     },
     "who-lives-who-dice": {
-      "last_checked_at": "2026-12-22T10:25:21+00:00",
-      "last_checked_unix": 1797935125,
+      "last_checked_at": "2026-12-22T19:26:11+00:00",
+      "last_checked_unix": 1797967578,
       "etag": "\"38cf2556dc0e6bb49281209eb5974297\"",
       "last_modified": "Sun, 03 May 2026 08:52:08 GMT",
       "consecutive_failures": 0
@@ -741,5 +741,5 @@
       "etag": "W/\"b031b-LD7/U/lZqze7YJg7MAgKzhv4Rjg\""
     }
   },
-  "updated_at": "2026-12-22T10:25:21+00:00"
+  "updated_at": "2026-12-22T19:26:11+00:00"
 }

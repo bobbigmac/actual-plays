@@ -2,10 +2,10 @@
 
 - slug: `green-box-gaming`
 - source: `https://media.rss.com/green-box-gaming/feed.xml`
-- fetched_at: `2026-12-16T05:59:44+00:00`
-- checked_at: `2026-12-16T05:59:44+00:00`
-- etag: `"92f1e6aaacc09b4d4090c835fdd3f169"`
-- last_modified: `Tue, 15 Dec 2026 14:00:26 GMT`
+- fetched_at: `2026-12-22T19:26:11+00:00`
+- checked_at: `2026-12-22T19:26:11+00:00`
+- etag: `"51167c4d93c2c60a5f19cbf399fc5898"`
+- last_modified: `Tue, 22 Dec 2026 14:00:26 GMT`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://rss.com/podcasts/green-box-gaming",
   "description": "Four friends launch into a game of horror, mystery, and conspiracy where regular people fight against the unknown at the expense of their relationships, sanity, and lives in Delta Green. We are playing Delta Green, Call of Cthulhu, DnD, and other TTRPGs! We play our recorded session live on Twitch every other Saturday! Come and join us live or catch up with weekly episodes on Twitch, YouTube, and all major podcast platforms. Drop by our subreddit to say hi and to receive updates and announcements. ========== Check out the show, socials, and support links here!",
   "image_url": "https://media.rss.com/green-box-gaming/20221110_081103_f6c1a208507e8fbd11a36b99054d6573.jpg",
-  "fetched_at": "2026-12-16T05:59:44+00:00",
+  "fetched_at": "2026-12-22T19:26:11+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -26,6 +26,25 @@
     "actual-play"
   ],
   "episodes": [
+    {
+      "key": "13a8fbaf74be95f830c7cc0af0cabd11b29bcb5f",
+      "title": "Ep1 | Delta Green: Everyone is Agent Johnson - The Ties That Bind",
+      "published_at": "2026-12-22T14:00:00+00:00",
+      "link": "https://rss.com/podcasts/green-box-gaming/3422444",
+      "description": "Brad, Dace, and Gian embark on this snippy oneshot that takes them for a... loop. Everyone is Agent Johnson, also known as Operation HESTIA is by Colin and Patrick! Want to run it? Get the guide here for free: https://oxford-coma.itch.io/everybody-is-agent-johnson ========== Check out the show, socials, and support links here! ========== Published by arrangement with the Delta Green Partnership. The intellectual property known as Delta Green is a trademark and copyright owned by the Delta Green Partnership who has licensed its use here. The contents of this media are © Green Box Gaming 2024, excepting those elements that are components of the Delta Green intellectual property.",
+      "image_url": null,
+      "enclosure_url": "https://content.rss.com/episodes/164361/3422444/green-box-gaming/2026_12_15_08_02_25_7f7b0571-b47b-4e1b-8063-71a7eb28745d.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "89838235",
+      "itunes_duration": "5614",
+      "speakers": [],
+      "topics": [
+        "delta",
+        "green",
+        "agent",
+        "johnson"
+      ]
+    },
     {
       "key": "d4aeba5b3ca1c32725d4e521cf9d5caf36f46788",
       "title": "Ep3 | Delta Green: Dawn of the Lepus - The Kid",
@@ -4616,6 +4635,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-22 — Ep1 | Delta Green: Everyone is Agent Johnson - The Ties That Bind
 - 2026-12-15 — Ep3 | Delta Green: Dawn of the Lepus - The Kid
 - 2026-12-08 — Ep2 | Delta Green: Dawn of the Lepus - Like a Wrecking Ball
 - 2026-12-01 — Ep1 | Delta Green: Dawn of the Lepus - Rude Awakening

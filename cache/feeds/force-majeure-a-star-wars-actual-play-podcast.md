@@ -2,10 +2,10 @@
 
 - slug: `force-majeure-a-star-wars-actual-play-podcast`
 - source: `https://feeds.libsyn.com/110142/rss`
-- fetched_at: `2026-12-14T14:24:51+00:00`
-- checked_at: `2026-12-14T14:24:51+00:00`
-- etag: `"e38bd54c5b12136247966e4abbac8909"`
-- last_modified: `Mon, 14 Dec 2026 00:36:10 GMT`
+- fetched_at: `2026-12-22T19:26:11+00:00`
+- checked_at: `2026-12-22T19:26:11+00:00`
+- etag: `"df39f6ff8881df9194ba16eb848647ad"`
+- last_modified: `Tue, 22 Dec 2026 14:56:31 GMT`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "http://forcemajeurepod.libsyn.com/website",
   "description": "A long time ago, in a galaxy far, far away, there were still stories waiting to be told... Force Majeure is an actual play Star Wars podcast, using FFG's Force and Destiny game system. We follow two groups of emergent Force sensitives, trying to survive the worse the Outer RIm and the Empire can throw at them. Find us online! linktr.ee/albertthellama",
   "image_url": "https://static.libsyn.com/p/assets/5/3/0/e/530eb7d3ea339571/Libsyn-Rebels-11032019.jpg",
-  "fetched_at": "2026-12-14T14:24:51+00:00",
+  "fetched_at": "2026-12-22T19:26:11+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
