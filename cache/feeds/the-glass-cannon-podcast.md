@@ -2,10 +2,10 @@
 
 - slug: `the-glass-cannon-podcast`
 - source: `https://feeds.megaphone.fm/QCD8414694967`
-- fetched_at: `2026-12-21T10:48:08+00:00`
-- checked_at: `2026-12-21T10:48:08+00:00`
-- etag: `"204fbb59e82f8dbf2fe822799232ccf6"`
-- last_modified: `Mon, 21 Dec 2026 05:00:47 GMT`
+- fetched_at: `2026-12-22T10:25:21+00:00`
+- checked_at: `2026-12-22T10:25:21+00:00`
+- etag: `"257d8ac863bccc103b151072bd7254eb"`
+- last_modified: `Mon, 21 Dec 2026 20:09:53 GMT`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://the-glass-cannon-podcast.simplecast.com",
   "description": "Welcome to the Glass Cannon Podcast! In the spirit of old-school D&D, a collection of comedians, actors and super-nerds come together to create what is widely considered to be the gold standard of actual play podcasts. Interweaving immersive storytelling with irreverent, improvised humor, the Glass Cannon Podcast delivers, like no other, the experience of what it's really like to sit around a table rolling dice and busting chops with your best buds. Here you will find our original 326 plus episode complete campaign of the Pathfinder 1E Giantslayer Adventure Path, our brand new and highly anticipated Shadowdark campaign, our complete Pathfinder 2E Gatewalkers campaign, our Call of Cthulhu 7E Masks of Nyarlathotep series Time For Chaos currently in its third season, our 2025 Glass Cannon Live! tour featuring the Pathfinder 2E homebrew Ascension campaign, our ongoing Glass Cannon Live! tour of the Pathfinder 1E Strange Aeons Adventure Path converted halfway through to Pathfinder 2E and so much more!",
   "image_url": "https://image.simplecastcdn.com/images/8205897d-9648-4dfc-b506-ebc10f4e89c8/46109deb-f36d-4541-b12d-b5599c7ce340/3000x3000/gcp_sotb_podcast_platforms_graphic.jpg?aid=rss_feed",
-  "fetched_at": "2026-12-21T10:48:08+00:00",
+  "fetched_at": "2026-12-22T10:25:21+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -26,6 +26,29 @@
     "actual-play"
   ],
   "episodes": [
+    {
+      "key": "aa357ad50761b35e8d5877a59b443818bff57e04",
+      "title": "GCN Community Update December 21, 2026",
+      "published_at": "2026-12-21T20:09:21+00:00",
+      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/gcn-community-update-december-21-2026-ZDZry_Q7",
+      "description": "Call of Cthulhu Live! Philadelphia Night 1 premieres Christmas Eve, Brindlewood Bay drops on Christmas Day, and McD has a chat with one of GCN's editors, C.J. Paschall. All that and more on this week's GCN Community Update. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "image_url": "https://image.simplecastcdn.com/images/8205897d-9648-4dfc-b506-ebc10f4e89c8/f220c62f-9d22-47d4-afde-a89275878878/3000x3000/gcn_community_update_logo.jpg?aid=rss_feed",
+      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/e5e40e51-c9b0-42ca-ba33-f30258dfbe14/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=e5e40e51-c9b0-42ca-ba33-f30258dfbe14&feed=UTUNOAis",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "51004347",
+      "itunes_duration": "00:53:07",
+      "speakers": [
+        "Community Update December",
+        "Philadelphia Night",
+        "Christmas Eve",
+        "Brindlewood Bay"
+      ],
+      "topics": [
+        "community",
+        "update",
+        "december"
+      ]
+    },
     {
       "key": "6d0d803312cfeca58760ca11ff53f7103c8de4b3",
       "title": "Introduction to Spelunking | Blood of the Wild S2 E1 | Pathfinder 2E Quest for the Frozen Flame",
@@ -21709,31 +21732,6 @@
         "giantslayer",
         "pathfinder"
       ]
-    },
-    {
-      "key": "cab3842df1925538181e9c89a06240d5a0fe1ad1",
-      "title": "The Temple of Detrimental Evil | The Glass Cannon Podcast Giantslayer E164 | Pathfinder 1E",
-      "published_at": "2018-07-17T04:00:00+00:00",
-      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/the-temple-of-detrimental-evil-the-glass-cannon-podcast-giantslayer-e164-pathfinder-1e-_BXWu__7",
-      "description": "The party uncovers a new kind of evil as they venture deeper into the strange temple. For more podcasts and livestreams, visit glasscannonnetwork.com . To become an official member of the Naish, subscribe today at http://www.jointhenaish.com . Want to be a part of Glass Cannon Nation? Follow us at twitter.com/glasscannonpod instagram.com/theglasscannon facebook.com/glasscannonnetwork tiktok.com/@glasscannonnetwork Get the best apparel and gaming accessories in the biz at https://glasscannonnetwork.com/store If you enjoyed this, we have several other series featuring Call of Cthulhu - Time For Chaos Delta Green - Get in the Trunk Pathfinder 2E - Glass Cannon Live! Strange Aeons Pathfinder 1E - Legacy of the Ancients Traveller - Voyagers of the Jump and so much more! Join us every Thursday night for Campaign Two of The Glass Cannon Podcast – a playthrough of the Pathfinder 2E Gatewalkers Adventure Path! Videos premiere on YouTube Thursday nights at 8PM ET with a companion podcast available at midnight. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "image_url": null,
-      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/8bd4235a-b024-425f-a4c8-37e604aaf0ab/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=8bd4235a-b024-425f-a4c8-37e604aaf0ab&feed=UTUNOAis",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "60884824",
-      "itunes_duration": "01:02:50",
-      "speakers": [
-        "Detrimental Evil"
-      ],
-      "topics": [
-        "temple",
-        "detrimental",
-        "evil",
-        "glass",
-        "cannon",
-        "podcast",
-        "giantslayer",
-        "pathfinder"
-      ]
     }
   ]
 }
@@ -21742,6 +21740,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-21 — GCN Community Update December 21, 2026 — speakers: Community Update December, Philadelphia Night, Christmas Eve, Brindlewood Bay
 - 2026-12-21 — Introduction to Spelunking | Blood of the Wild S2 E1 | Pathfinder 2E Quest for the Frozen Flame — speakers: Frozen Flame
 - 2026-12-19 — GCN Plays... GURPS: Ring of Fire | Steve Jackson Games — speakers: Steve Jackson, Joe O'Brien, Skid Maher, Sydney Amanuel, John Minus
 - 2026-12-18 — Ice and Metal | The Glass Cannon Podcast: Shadows of the Broken E9 | Shadowdark RPG — speakers: Shadowdark Rpg
@@ -22741,4 +22740,3 @@
 - 2018-08-07 — Church and Destroy | The Glass Cannon Podcast Giantslayer E167 | Pathfinder 1E
 - 2018-07-31 — Chapel of My Eye | The Glass Cannon Podcast Giantslayer E166 | Pathfinder 1E
 - 2018-07-24 — Mummy Issues | The Glass Cannon Podcast Giantslayer E165 | Pathfinder 1E — speakers: Mummy Issues
-- 2018-07-17 — The Temple of Detrimental Evil | The Glass Cannon Podcast Giantslayer E164 | Pathfinder 1E — speakers: Detrimental Evil

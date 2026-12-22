@@ -2,10 +2,10 @@
 
 - slug: `worlds-beyond-number`
 - source: `https://feeds.simplecast.com/IAPnSSRO`
-- fetched_at: `2026-12-08T18:42:08+00:00`
-- checked_at: `2026-12-08T18:42:08+00:00`
-- etag: `"db89acdd449f98270e3890b31a3fd166"`
-- last_modified: `Tue, 08 Dec 2026 16:52:16 GMT`
+- fetched_at: `2026-12-22T10:25:21+00:00`
+- checked_at: `2026-12-22T10:25:21+00:00`
+- etag: `"482f500ebac39420e6369e8d0899f62d"`
+- last_modified: `Tue, 22 Dec 2026 10:00:25 GMT`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://worlds-beyond-number.simplecast.com",
   "description": "An epic, improvised storytelling podcast where Brennan Lee Mulligan, Erika Ishii, Aabria Iyengar, and Lou Wilson hang out together, play games, build worlds, and make stories.",
   "image_url": "https://image.simplecastcdn.com/images/c89bbbb6-e942-4583-ad73-4877d9c0b2f6/dfae107c-3b1e-4c37-acf7-a48a1ff6e445/3000x3000/wbn-album-logo-art-2024-3000x3000.jpg?aid=rss_feed",
-  "fetched_at": "2026-12-08T18:42:08+00:00",
+  "fetched_at": "2026-12-22T10:25:21+00:00",
   "owners": [
     "Brennan Lee Mulligan",
     "Aabria Iyengar",
@@ -31,6 +31,30 @@
     "actual-play"
   ],
   "episodes": [
+    {
+      "key": "a223f62a4f865ace7773fafd182df43a3efcd41c",
+      "title": "Talkback for World Turner",
+      "published_at": "2026-12-22T10:00:00+00:00",
+      "link": "https://worlds-beyond-number.simplecast.com/episodes/talkback-for-world-turner-eacgQ2CH",
+      "description": "Lou, Brennan, Erika, and special quest Ally Beardsley gather to answer your questions about World Turner! For more chats like this, join us on our Patreon! We are: Brennan Lee Mulligan Erika Ishii Ally Beardsley Lou Wilson World Turner was produced by Worlds Beyond Number Edit and Sound Design by Jino Jang-Hansen at Big Giant Head Score by Will Savino https://wsavino.com/ Head of Production and Operations: Melanie Bowman Social Media Manager: Shannon H Lorekeeper and Transcriptionist: Jack Morgan E.F. Lavandowska Recording Engineer: Rainie Toll Character Art by Elisabeth Mkheidze Cover Art by Lu Tomkiewicz Additional Game Design by Mazey Veselak You can find transcripts of all our episodes on our Patreon. Just navigate to the post for the episode and the transcript will be attached. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "image_url": "https://image.simplecastcdn.com/images/52465498-1509-439a-8bae-5a0586d07e7b/ba9210a5-1db7-4f0c-a726-0049563880fa/3000x3000/world_turner_album_art_v6.png?aid=rss_feed",
+      "enclosure_url": "https://afp-970414-injected.calisto.simplecastaudio.com/796e3e14-8749-4922-8d84-ba47ea7afc1c/episodes/d473f8fd-63fd-4024-98e3-b52bc4b0c618/audio/128/default.mp3?aid=rss_feed&awCollectionId=796e3e14-8749-4922-8d84-ba47ea7afc1c&awEpisodeId=d473f8fd-63fd-4024-98e3-b52bc4b0c618&feed=IAPnSSRO",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "85237740",
+      "itunes_duration": "01:08:59",
+      "speakers": [
+        "Ally Beardsley",
+        "Brennan Lee Mulligan",
+        "Aabria Iyengar",
+        "Erika Ishii",
+        "Lou Wilson"
+      ],
+      "topics": [
+        "talkback",
+        "world",
+        "turner"
+      ]
+    },
     {
       "key": "ff4bcf423ffb11864e901362383828ba3d29b334",
       "title": "World Turner: Episode 8 - Yearkeeper",
@@ -2352,6 +2376,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-22 — Talkback for World Turner — speakers: Ally Beardsley, Brennan Lee Mulligan, Aabria Iyengar, Erika Ishii, Lou Wilson
 - 2026-12-08 — World Turner: Episode 8 - Yearkeeper — speakers: World Turner, Yearkeeper Green, Within Branch, Brennan Lee Mulligan, Aabria Iyengar, Erika Ishii, Lou Wilson
 - 2026-11-24 — World Turner: Episode 7 - Vix Institute — speakers: Brennan Lee Mulligan, Aabria Iyengar, Erika Ishii, Lou Wilson
 - 2026-11-10 — World Turner: Episode 6 - Meridian Hall — speakers: World Turner, Meridian Hall Quiet, Content Warning, Brennan Lee Mulligan, Aabria Iyengar, Erika Ishii, Lou Wilson
