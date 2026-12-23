@@ -2,9 +2,9 @@
 
 - slug: `natural-six`
 - source: `https://feeds.acast.com/public/shows/natural-six`
-- fetched_at: `2026-12-22T19:26:11+00:00`
-- checked_at: `2026-12-22T19:26:11+00:00`
-- etag: `"djEuMi4wOjE3OTc5NTkxMDI2Njg="`
+- fetched_at: `2026-12-23T01:27:48+00:00`
+- checked_at: `2026-12-23T01:27:48+00:00`
+- etag: `"djEuMi4wOjE3OTc5Njk2MzkyOTM="`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://shows.acast.com/natural-six",
   "description": "Dungeons & Dragons 5e Actual Play",
   "image_url": "https://assets.pippa.io/shows/65de51ac5568ae001627fe39/1712568369965-6c55533b9dba4cdc3e5f90b179737451.jpeg",
-  "fetched_at": "2026-12-22T19:26:11+00:00",
+  "fetched_at": "2026-12-23T01:27:48+00:00",
   "owners": [
     "Harry McEntire",
     "Ben Starr",
@@ -31,6 +31,35 @@
     "entertainment"
   ],
   "episodes": [
+    {
+      "key": "4af90396a8498038e39af96600d38940ab7aea9c",
+      "title": "Natural Six Christmas Special | Actual Play to Actual Party",
+      "published_at": "2026-12-22T20:00:00+00:00",
+      "link": "https://shows.acast.com/natural-six/episodes/natural-six-christmas-special-questionably-chaotic",
+      "description": "Another year, another Christmas Special! This year, the gang reunites for a follow up to their infamous 2024 special, gathering around the table to share gifts, enjoy a few (too many) drinks in open containers and take part in some questionable quizzes. Will Grabby Hands return? Well, legally, he's not allowed within 60ft of Alex, but that won't stop us from being suitably chaotic. So, get cosy and enjoy some festive cheer with the Natural Six cast and crew! (Don't worry, we'll be back to our usual schedule on January 5th with Episode 70!) --- Support us on Patreon! https://www.patreon.com/naturalsix Join our Discord! https://discord.gg/HNV56DADnJ Follow us on Twitter: https://www.twitter.com/naturalsix Follow us on Instagram: https://www.instagram.com/natural_six Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/65de51ac5568ae001627fe39/1712568369965-6c55533b9dba4cdc3e5f90b179737451.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/open/s/65de51ac5568ae001627fe39/e/6b2a070661fd82b08608b01f/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "236308689",
+      "itunes_duration": "4:06:09",
+      "speakers": [
+        "Natural Six Christmas Special",
+        "Actual Play",
+        "Actual Party Another",
+        "Christmas Special",
+        "Harry McEntire",
+        "Ben Starr",
+        "Hollie Bennett",
+        "Alex Jordan"
+      ],
+      "topics": [
+        "natural",
+        "christmas",
+        "special",
+        "play",
+        "party"
+      ]
+    },
     {
       "key": "2370ed49b761139dbfb25ba7542926e61e14db5f",
       "title": "Action Surge Episode 69",
@@ -3615,6 +3644,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-22 — Natural Six Christmas Special | Actual Play to Actual Party — speakers: Natural Six Christmas Special, Actual Play, Actual Party Another, Christmas Special, Harry McEntire, Ben Starr, Hollie Bennett, Alex Jordan
 - 2026-12-15 — Action Surge Episode 69 — speakers: Robert Pattinson, Harry McEntire, Ben Starr, Hollie Bennett, Alex Jordan, Aoife Wilson, Doug Cockle
 - 2026-12-08 — Ep. 69 The Taste of Betrayal — speakers: Betrayal There, Harry McEntire, Ben Starr, Hollie Bennett, Alex Jordan, Aoife Wilson, Doug Cockle
 - 2026-12-01 — Action Surge Episode 68 — speakers: Harry McEntire, Ben Starr, Hollie Bennett, Alex Jordan, Aoife Wilson, Doug Cockle
