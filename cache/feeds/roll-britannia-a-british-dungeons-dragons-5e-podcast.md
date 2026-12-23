@@ -2,9 +2,9 @@
 
 - slug: `roll-britannia-a-british-dungeons-dragons-5e-podcast`
 - source: `https://feeds.acast.com/public/shows/68b7ebdab4b4b9b3d2c1a6d9`
-- fetched_at: `2026-12-16T17:22:17+00:00`
-- checked_at: `2026-12-16T17:22:17+00:00`
-- etag: `"djEuMi4wOjE3OTc0MDgwMzk3OTE="`
+- fetched_at: `2026-12-23T10:20:55+00:00`
+- checked_at: `2026-12-23T10:20:55+00:00`
+- etag: `"djEuMi4wOjE3OTgwMTI4Mzk1Mzg="`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://www.rollbritannia.co.uk/",
   "description": "A British DnD 5e comedy podcast from 6 Brits, with little to no experience in dungeons or dragons. Join James (the DM), Tom (Keth Frostiron), Chip (Jeff Silverbow), Paul (Malrus Tosscoble), and Alex (Derek Normalbeard) on their pirate adventure, as...",
   "image_url": "https://assets.pippa.io/shows/68b7ebdab4b4b9b3d2c1a6d9/1759143365291-108eb10a-a959-46b8-804d-998001513db8.jpeg",
-  "fetched_at": "2026-12-16T17:22:17+00:00",
+  "fetched_at": "2026-12-23T10:20:55+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -26,6 +26,25 @@
     "ttrpg/dnd"
   ],
   "episodes": [
+    {
+      "key": "c2b018395272812f147c2063e11b23c4eddf7027",
+      "title": "Ep. 362: Lastlight in Time - Wolves with Thumbs | #DND",
+      "published_at": "2026-12-23T08:00:00+00:00",
+      "link": "https://www.rollbritannia.co.uk/",
+      "description": "In this Dungeons and Dragons adventure, the frozen beauty of Hollyhock begins to reveal something far less natural beneath the surface. Glass-like trees crowd the forest, the bells no longer seem to agree with the hour, and even the smallest fragments of the strange blight refuse to behave as they should. Somewhere beyond the town, something is spreading and it may already be leaving signs for those who know how to look. As the Dice fall, the party follows the creeping crystallisation deeper into the woods, where familiar rules begin to fail and the landscape seems increasingly intent on reshaping itself. Curious patterns hint that Hollyhock’s troubles may be connected to something much larger than a simple curse. In true fashion, the answers remain elusive right up until the forest decides to answer back. Among the crystalline trees, shapes move in the darkness and the apparent threat proves only to be the beginning. Fire offers protection, but not certainty, and somewhere beyond the flames comes the sound of bells where no bells should be. Whatever has taken hold of Hollyhock is no longer content to remain hidden. Why are the fragments arranging themselves into familiar shapes? What is the crystallisation really trying to create? And what has just stepped out of the forest to meet them? There's only one way to find out, Grab your Dnd Dice, join Paul ( ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Milo⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ ), ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ Chip ( ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Jeff ), Sophie ( River ) led by James ( The Dungeon Master ) and Roll Britannia. LIVE Events https://www.rollbritannia.co.uk/live | Patreon ⁠⁠⁠⁠⁠⁠⁠⁠⁠http://www.patreon.com/rollbritannia⁠⁠⁠⁠⁠⁠⁠⁠⁠ | Feedspot https://podcast.feedspot.com/dnd_podcasts/ | Sound & music by Syrinscape: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://syrinscape.com/attributions/?id=142440 ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ | Roll Britannia is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast ©Wizards of the Coast LLC. Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/68b7ebdab4b4b9b3d2c1a6d9/1796674881797-d2283907-969f-4235-b450-f85a23a653c7.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/open/s/68b7ebdab4b4b9b3d2c1a6d9/e/6b14b45b74e9ebcc8642cdee/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "43659598",
+      "itunes_duration": "45:28",
+      "speakers": [],
+      "topics": [
+        "lastlight",
+        "time",
+        "wolves",
+        "thumbs"
+      ]
+    },
     {
       "key": "f314def4eb332341506e71931187b440e5db31af",
       "title": "Ep. 361: Lastlight in Time - Please Mind The Timeline | #DND",
@@ -8387,6 +8406,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-23 — Ep. 362: Lastlight in Time - Wolves with Thumbs | #DND
 - 2026-12-16 — Ep. 361: Lastlight in Time - Please Mind The Timeline | #DND
 - 2026-12-09 — Ep. 360: Jammed - The Ratings Have Never Been Higher | #DND
 - 2026-12-02 — Ep. 359: Jammed - The Red Light Is On | #DND

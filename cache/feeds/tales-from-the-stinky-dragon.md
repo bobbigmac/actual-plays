@@ -2,9 +2,9 @@
 
 - slug: `tales-from-the-stinky-dragon`
 - source: `https://feeds.megaphone.fm/stinkydragon`
-- fetched_at: `2026-12-19T05:24:40+00:00`
-- checked_at: `2026-12-19T05:24:40+00:00`
-- last_modified: `Fri, 18 Dec 2026 23:55:38 GMT`
+- fetched_at: `2026-12-23T10:20:55+00:00`
+- checked_at: `2026-12-23T10:20:55+00:00`
+- last_modified: `Wed, 23 Dec 2026 08:00:09 GMT`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://patreon.com/stinkydragon",
   "description": "Tales from the Stinky Dragon is an actual-play D&D comedy podcast that features four foolish friends and their (very patient) dungeon master. Join along for an auditory adventure with a fully-voiced cast of characters, immersive sound design, a catchy soundtrack, and gripping stories of exotic lands and strange creatures. Tales From The Stinky Dragon is a fun and easy award-winning podcast for all ages, and is the perfect experience for both seasoned D&D players and those just getting into the genre.",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/aea7fa88-9ec7-11eb-ac98-035d697b0c6b/image/5548f242d94662eec70ad325f3e92631.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-12-19T05:24:40+00:00",
+  "fetched_at": "2026-12-23T10:20:55+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -26,6 +26,23 @@
     "fiction"
   ],
   "episodes": [
+    {
+      "key": "0fc093df4be172ba4b8d53caf81bcc641815df7a",
+      "title": "C03 - Ep. 59 - Finding the Path Finder - Hi 5, 6-7",
+      "published_at": "2026-12-23T08:00:00+00:00",
+      "link": null,
+      "description": "Brutaliteam levels up to level 9 as they begin their journey into the escarpment of exiles with an Ironklad showdown. Support us directly on Patreon https://www.patreon.com/stinkydragon - get access to ad-free episodes, bonus content like Stinky Dragon Adventures & Second Wind, our patreon-exclusive discord, and more! Check out our new merch at store.stinkydragonpod.com ! Follow us on our socials at https://linktr.ee/TalesFromTheStinkyDragon Cast: Gus Sorola, Blaine Gibson, Barbara Dunkelman, Jon Risinger, Chris Demarais Writer/Editor/Composer: Micah Risinger Producer: Benjamin Ernst Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/4fb7ebb4-dadb-11f0-a213-130576320fed/image/151a97cd70d7382fb676e5cfb10f2fd8.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "enclosure_url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/6bpBPtHL977KJxLX2zPs/pscrb.fm/rss/p/clrtpod.com/m/mgln.ai/e/485/traffic.megaphone.fm/GLSS4441733804.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "5035",
+      "speakers": [],
+      "topics": [
+        "path",
+        "finder"
+      ]
+    },
     {
       "key": "47156e033d11928c59aeb144f8b6331c9d112d85",
       "title": "C03 - Ep. 58 - Under Oondar Fire - Escape to Escarpment",
@@ -4612,6 +4629,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-23 — C03 - Ep. 59 - Finding the Path Finder - Hi 5, 6-7
 - 2026-12-09 — C03 - Ep. 58 - Under Oondar Fire - Escape to Escarpment — speakers: Under Oondar Fire, Escarpment Brutaliteams, Last Forest
 - 2026-11-25 — C03 - Ep. 57 - Under Oondar Fire - Happily Ever Thereafter — speakers: Under Oondar Fire, Happily Ever Thereafter Brutaliteam
 - 2026-11-18 — [Tavern Tales] Jingle’s Jangles 2026 Holiday One Shot w/ Travis McElroy — speakers: Travis McElroy, Jangle Gronch

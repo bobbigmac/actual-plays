@@ -2,10 +2,10 @@
 
 - slug: `the-glass-cannon-podcast`
 - source: `https://feeds.megaphone.fm/QCD8414694967`
-- fetched_at: `2026-12-22T10:25:21+00:00`
-- checked_at: `2026-12-22T10:25:21+00:00`
-- etag: `"257d8ac863bccc103b151072bd7254eb"`
-- last_modified: `Mon, 21 Dec 2026 20:09:53 GMT`
+- fetched_at: `2026-12-23T10:20:55+00:00`
+- checked_at: `2026-12-23T10:20:55+00:00`
+- etag: `"07f4d530abe9ae01b1459f4e0d87c7d4"`
+- last_modified: `Wed, 23 Dec 2026 05:30:21 GMT`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://the-glass-cannon-podcast.simplecast.com",
   "description": "Welcome to the Glass Cannon Podcast! In the spirit of old-school D&D, a collection of comedians, actors and super-nerds come together to create what is widely considered to be the gold standard of actual play podcasts. Interweaving immersive storytelling with irreverent, improvised humor, the Glass Cannon Podcast delivers, like no other, the experience of what it's really like to sit around a table rolling dice and busting chops with your best buds. Here you will find our original 326 plus episode complete campaign of the Pathfinder 1E Giantslayer Adventure Path, our brand new and highly anticipated Shadowdark campaign, our complete Pathfinder 2E Gatewalkers campaign, our Call of Cthulhu 7E Masks of Nyarlathotep series Time For Chaos currently in its third season, our 2025 Glass Cannon Live! tour featuring the Pathfinder 2E homebrew Ascension campaign, our ongoing Glass Cannon Live! tour of the Pathfinder 1E Strange Aeons Adventure Path converted halfway through to Pathfinder 2E and so much more!",
   "image_url": "https://image.simplecastcdn.com/images/8205897d-9648-4dfc-b506-ebc10f4e89c8/46109deb-f36d-4541-b12d-b5599c7ce340/3000x3000/gcp_sotb_podcast_platforms_graphic.jpg?aid=rss_feed",
-  "fetched_at": "2026-12-22T10:25:21+00:00",
+  "fetched_at": "2026-12-23T10:20:55+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -26,6 +26,166 @@
     "actual-play"
   ],
   "episodes": [
+    {
+      "key": "38e4d1a91ed7d0cc35d857728553828426c4dcf7",
+      "title": "Stakeout | Get in the Trunk Twilight Specter E6 | Delta Green",
+      "published_at": "2026-12-23T05:30:00+00:00",
+      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/stakeout-get-in-the-trunk-twilight-specter-e6-delta-green-9q751P2f",
+      "description": "The agents post up outside of a large federal campus, gathering information and planning their infiltration. Access every available episode of Get in the Trunk along with exclusive podcasts, ad-free episodes, and so much more at ⁠⁠⁠⁠⁠⁠http://www.jointhenaish.com⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "image_url": "https://image.simplecastcdn.com/images/8205897d-9648-4dfc-b506-ebc10f4e89c8/f45c0de6-e7bc-46ad-be04-57c6e7e4e06a/3000x3000/gittsquarelogo.jpg?aid=rss_feed",
+      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/436eace7-dedf-4391-aadb-c1b77c3be301/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=436eace7-dedf-4391-aadb-c1b77c3be301&feed=UTUNOAis",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "78043231",
+      "itunes_duration": "01:21:17",
+      "speakers": [
+        "Trunk Twilight Specter"
+      ],
+      "topics": [
+        "trunk",
+        "twilight",
+        "specter",
+        "delta",
+        "green"
+      ]
+    },
+    {
+      "key": "ace2593553adb7f2d3903ed65377fa3d0869cf58",
+      "title": "KGB Mode | Get in the Trunk Twilight Specter E5 | Delta Green",
+      "published_at": "2026-12-23T05:25:00+00:00",
+      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/kgb-mode-get-in-the-trunk-twilight-specter-e5-delta-green-k0txceuf",
+      "description": "Elise digs into the Mullen murder, Gene searches for answers to his lost time, and Andrei begins a risky surveillance. Access every available episode of Get in the Trunk along with exclusive podcasts, ad-free episodes, and so much more at ⁠⁠⁠⁠⁠⁠http://www.jointhenaish.com⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "image_url": "https://image.simplecastcdn.com/images/8205897d-9648-4dfc-b506-ebc10f4e89c8/7b6c25b3-9c4c-4107-b0d3-da0a701ca2ec/3000x3000/gittsquarelogo.jpg?aid=rss_feed",
+      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/f8a3bcc7-e6b7-496d-a1e5-b639899c9f53/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=f8a3bcc7-e6b7-496d-a1e5-b639899c9f53&feed=UTUNOAis",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "80682225",
+      "itunes_duration": "01:24:02",
+      "speakers": [
+        "Kgb Mode"
+      ],
+      "topics": [
+        "mode",
+        "trunk",
+        "twilight",
+        "specter",
+        "delta",
+        "green"
+      ]
+    },
+    {
+      "key": "e304d92e8c0bb550e56ad2045f3cec35942fe7b4",
+      "title": "Losing Time | Get in the Trunk Twilight Specter E4 | Delta Green",
+      "published_at": "2026-12-23T05:20:00+00:00",
+      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/losing-time-get-in-the-trunk-twilight-specter-e4-delta-green-_nqyqVpm",
+      "description": "The agents divide and conquer in an attempt to gather the equipment and materials they will need for a complicated surveillance. Access every available episode of Get in the Trunk along with exclusive podcasts, ad-free episodes, and so much more at ⁠⁠⁠⁠⁠⁠http://www.jointhenaish.com⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "image_url": "https://image.simplecastcdn.com/images/8205897d-9648-4dfc-b506-ebc10f4e89c8/d9b6c5cc-0e10-4066-a459-a3e74480dc39/3000x3000/gittsquarelogo.jpg?aid=rss_feed",
+      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/3a8ca6db-2b51-4583-b225-a0e9aa0c4c54/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=3a8ca6db-2b51-4583-b225-a0e9aa0c4c54&feed=UTUNOAis",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "58450558",
+      "itunes_duration": "01:00:52",
+      "speakers": [
+        "Losing Time",
+        "Trunk Twilight Specter"
+      ],
+      "topics": [
+        "time",
+        "trunk",
+        "twilight",
+        "specter",
+        "delta",
+        "green"
+      ]
+    },
+    {
+      "key": "42ceeec4233be939174d770ec9e236f5471cecbe",
+      "title": "Lantern | Get in the Trunk Twilight Specter E3 | Delta Green",
+      "published_at": "2026-12-23T05:15:00+00:00",
+      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/lantern-get-in-the-trunk-twilight-specter-e3-delta-green-Ys_h37vz",
+      "description": "The agents are presented with a dangerous mission. Access every available episode of Get in the Trunk along with exclusive podcasts, ad-free episodes, and so much more at ⁠⁠⁠⁠⁠⁠http://www.jointhenaish.com⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "image_url": "https://image.simplecastcdn.com/images/8205897d-9648-4dfc-b506-ebc10f4e89c8/442178ae-b63a-41c3-b1b2-44bd48b9d973/3000x3000/gittsquarelogo.jpg?aid=rss_feed",
+      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/a0b143e2-8e86-4b92-8919-7c0624bc7971/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=a0b143e2-8e86-4b92-8919-7c0624bc7971&feed=UTUNOAis",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "79255730",
+      "itunes_duration": "01:22:33",
+      "speakers": [],
+      "topics": [
+        "lantern",
+        "trunk",
+        "twilight",
+        "specter",
+        "delta",
+        "green"
+      ]
+    },
+    {
+      "key": "2472f8bf9cbf5090490302767f5b5956ad9985f0",
+      "title": "Dead Drop | Get in the Trunk Twilight Specter E2 | Delta Green",
+      "published_at": "2026-12-23T05:10:00+00:00",
+      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/dead-drop-get-in-the-trunk-twilight-specter-e2-delta-green-Ft2o2MnJ",
+      "description": "A Delta Green handler makes contact with the agents. Access every available episode of Get in the Trunk along with exclusive podcasts, ad-free episodes, and so much more at ⁠⁠⁠⁠⁠⁠http://www.jointhenaish.com⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "image_url": "https://image.simplecastcdn.com/images/8205897d-9648-4dfc-b506-ebc10f4e89c8/7e59768c-d596-44b9-a037-ca0eb3ab901a/3000x3000/gittsquarelogo.jpg?aid=rss_feed",
+      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/03bef2c9-90db-4bfa-a444-cb13b39b9f1c/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=03bef2c9-90db-4bfa-a444-cb13b39b9f1c&feed=UTUNOAis",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "55098107",
+      "itunes_duration": "00:57:23",
+      "speakers": [
+        "Dead Drop"
+      ],
+      "topics": [
+        "drop",
+        "trunk",
+        "twilight",
+        "specter",
+        "delta",
+        "green"
+      ]
+    },
+    {
+      "key": "6c10e2e9e336f5f71addc63231079ab08b4f34d4",
+      "title": "Devious Hands | Get in the Trunk Twilight Specter E1 | Delta Green",
+      "published_at": "2026-12-23T05:05:00+00:00",
+      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/devious-hands-get-in-the-trunk-twilight-specter-e1-delta-green-oMj8_xKh",
+      "description": "Twilight Specter kicks off with a bit of everything as we get a glimpse into the real lives of three Delta Green agents who are about to have their world turned upside down. Access every available episode of Get in the Trunk along with exclusive podcasts, ad-free episodes, and so much more at ⁠⁠⁠⁠⁠⁠http://www.jointhenaish.com⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "image_url": "https://image.simplecastcdn.com/images/8205897d-9648-4dfc-b506-ebc10f4e89c8/c346731b-e88a-4447-a15f-34cfe8728504/3000x3000/gittsquarelogo.jpg?aid=rss_feed",
+      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/c2c8d274-b473-46ee-a595-1015f917bd2c/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=c2c8d274-b473-46ee-a595-1015f917bd2c&feed=UTUNOAis",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "85600482",
+      "itunes_duration": "01:29:09",
+      "speakers": [],
+      "topics": [
+        "hands",
+        "trunk",
+        "twilight",
+        "specter",
+        "delta",
+        "green"
+      ]
+    },
+    {
+      "key": "b9bc298bed6aa1042b29e3db196c117e6abdc4f3",
+      "title": "Fort Arlas | The Secret Fire Chapter 8 | The One Ring RPG",
+      "published_at": "2026-12-23T05:00:00+00:00",
+      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/fort-arlas-the-secret-fire-chapter-8-the-one-ring-rpg-kEPOAupt",
+      "description": "A nest of evil in an abandoned fort. Cast: Paula Deming, Chris Grace, Jason Charles Miller, Skid Maher, and Jared Logan Watch the video here: https://youtu.be/QBkb7swiB4U Logo and Original Artwork by Josh Fisher Access every available episode of The Secret Fire along with exclusive podcasts, ad-free episodes, and so much more at http://www.jointhenaish.com⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "image_url": "https://image.simplecastcdn.com/images/8205897d-9648-4dfc-b506-ebc10f4e89c8/b5c5347b-35fb-4672-bafb-9469f155d3aa/3000x3000/tsflogo_with_artsquare4k_3000x3000.jpg?aid=rss_feed",
+      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/19a033da-5bd0-4103-9bad-b1051d6043da/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=19a033da-5bd0-4103-9bad-b1051d6043da&feed=UTUNOAis",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "97975566",
+      "itunes_duration": "01:41:59",
+      "speakers": [
+        "Paula Deming",
+        "Chris Grace",
+        "Jason Charles Miller",
+        "Skid Mah"
+      ],
+      "topics": [
+        "fort",
+        "arlas",
+        "secret",
+        "fire",
+        "chapter",
+        "ring"
+      ]
+    },
     {
       "key": "aa357ad50761b35e8d5877a59b443818bff57e04",
       "title": "GCN Community Update December 21, 2026",
@@ -21577,161 +21737,6 @@
         "giantslayer",
         "pathfinder"
       ]
-    },
-    {
-      "key": "cd176dad3a9ca194b46272b9e0e77fd2784afaea",
-      "title": "Days of Sunder | The Glass Cannon Podcast Giantslayer E171 | Pathfinder 1E",
-      "published_at": "2018-09-04T04:00:00+00:00",
-      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/days-of-sunder-the-glass-cannon-podcast-giantslayer-e171-pathfinder-1e-DUkor5_N",
-      "description": "The party finally decides to infiltrate the mysterious longhouse on the north side of the camp. For more podcasts and livestreams, visit glasscannonnetwork.com . To become an official member of the Naish, subscribe today at http://www.jointhenaish.com . Want to be a part of Glass Cannon Nation? Follow us at twitter.com/glasscannonpod instagram.com/theglasscannon facebook.com/glasscannonnetwork tiktok.com/@glasscannonnetwork Get the best apparel and gaming accessories in the biz at https://glasscannonnetwork.com/store If you enjoyed this, we have several other series featuring Call of Cthulhu - Time For Chaos Delta Green - Get in the Trunk Pathfinder 2E - Glass Cannon Live! Strange Aeons Pathfinder 1E - Legacy of the Ancients Traveller - Voyagers of the Jump and so much more! Join us every Thursday night for Campaign Two of The Glass Cannon Podcast – a playthrough of the Pathfinder 2E Gatewalkers Adventure Path! Videos premiere on YouTube Thursday nights at 8PM ET with a companion podcast available at midnight. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "image_url": null,
-      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/02843fb3-ec14-4ea0-9e8a-4d0b82ec63f6/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=02843fb3-ec14-4ea0-9e8a-4d0b82ec63f6&feed=UTUNOAis",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "74913618",
-      "itunes_duration": "01:17:27",
-      "speakers": [],
-      "topics": [
-        "sunder",
-        "glass",
-        "cannon",
-        "podcast",
-        "giantslayer",
-        "pathfinder"
-      ]
-    },
-    {
-      "key": "be50c597a1779756a5d1adb52f8ba86423b7b190",
-      "title": "The Birds and the Bears | The Glass Cannon Podcast Giantslayer E170 | Pathfinder 1E",
-      "published_at": "2018-08-28T04:00:00+00:00",
-      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/the-birds-and-the-bears-the-glass-cannon-podcast-giantslayer-e170-pathfinder-1e-RTTEI_45",
-      "description": "The heroes must make a daring escape from a burning building before deciding where to turn their attention to next! For more podcasts and livestreams, visit glasscannonnetwork.com . To become an official member of the Naish, subscribe today at http://www.jointhenaish.com . Want to be a part of Glass Cannon Nation? Follow us at twitter.com/glasscannonpod instagram.com/theglasscannon facebook.com/glasscannonnetwork tiktok.com/@glasscannonnetwork Get the best apparel and gaming accessories in the biz at https://glasscannonnetwork.com/store If you enjoyed this, we have several other series featuring Call of Cthulhu - Time For Chaos Delta Green - Get in the Trunk Pathfinder 2E - Glass Cannon Live! Strange Aeons Pathfinder 1E - Legacy of the Ancients Traveller - Voyagers of the Jump and so much more! Join us every Thursday night for Campaign Two of The Glass Cannon Podcast – a playthrough of the Pathfinder 2E Gatewalkers Adventure Path! Videos premiere on YouTube Thursday nights at 8PM ET with a companion podcast available at midnight. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "image_url": null,
-      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/3cf70d31-2c8b-46b2-a56b-cbc270621581/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=3cf70d31-2c8b-46b2-a56b-cbc270621581&feed=UTUNOAis",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "73201687",
-      "itunes_duration": "01:15:40",
-      "speakers": [],
-      "topics": [
-        "birds",
-        "bears",
-        "glass",
-        "cannon",
-        "podcast",
-        "giantslayer",
-        "pathfinder"
-      ]
-    },
-    {
-      "key": "b8a0e97e9da4d36f2283369c3c85e336f7931981",
-      "title": "Worm Warfare | The Glass Cannon Podcast Giantslayer E169 | Pathfinder 1E",
-      "published_at": "2018-08-21T04:00:00+00:00",
-      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/worm-warfare-the-glass-cannon-podcast-giantslayer-e169-pathfinder-1e-81XvQohu",
-      "description": "The battle with the blacksmith giants on the frozen pond awakens the secret source of the forge's heat below. For more podcasts and livestreams, visit glasscannonnetwork.com . To become an official member of the Naish, subscribe today at http://www.jointhenaish.com . Want to be a part of Glass Cannon Nation? Follow us at twitter.com/glasscannonpod instagram.com/theglasscannon facebook.com/glasscannonnetwork tiktok.com/@glasscannonnetwork Get the best apparel and gaming accessories in the biz at https://glasscannonnetwork.com/store If you enjoyed this, we have several other series featuring Call of Cthulhu - Time For Chaos Delta Green - Get in the Trunk Pathfinder 2E - Glass Cannon Live! Strange Aeons Pathfinder 1E - Legacy of the Ancients Traveller - Voyagers of the Jump and so much more! Join us every Thursday night for Campaign Two of The Glass Cannon Podcast – a playthrough of the Pathfinder 2E Gatewalkers Adventure Path! Videos premiere on YouTube Thursday nights at 8PM ET with a companion podcast available at midnight. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "image_url": null,
-      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/af8dc766-a4b2-4ca6-8ee5-01aafff829da/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=af8dc766-a4b2-4ca6-8ee5-01aafff829da&feed=UTUNOAis",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "95409513",
-      "itunes_duration": "01:38:48",
-      "speakers": [],
-      "topics": [
-        "worm",
-        "warfare",
-        "glass",
-        "cannon",
-        "podcast",
-        "giantslayer",
-        "pathfinder"
-      ]
-    },
-    {
-      "key": "8d40b01dce1b7e7a45f302f99248e3e5bb8872a5",
-      "title": "A Tale of Frost and Flame | The Glass Cannon Podcast Giantslayer E168 | Pathfinder 1E",
-      "published_at": "2018-08-14T04:00:00+00:00",
-      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/a-tale-of-frost-and-flame-the-glass-cannon-podcast-giantslayer-e168-pathfinder-1e-zQjqpv21",
-      "description": "The heroes attempt to infiltrate the mysterious makeshift forge of Skirgaard, but their plans to ambush the giants inside take an unexpected turn. For more podcasts and livestreams, visit glasscannonnetwork.com . To become an official member of the Naish, subscribe today at http://www.jointhenaish.com . Want to be a part of Glass Cannon Nation? Follow us at twitter.com/glasscannonpod instagram.com/theglasscannon facebook.com/glasscannonnetwork tiktok.com/@glasscannonnetwork Get the best apparel and gaming accessories in the biz at https://glasscannonnetwork.com/store If you enjoyed this, we have several other series featuring Call of Cthulhu - Time For Chaos Delta Green - Get in the Trunk Pathfinder 2E - Glass Cannon Live! Strange Aeons Pathfinder 1E - Legacy of the Ancients Traveller - Voyagers of the Jump and so much more! Join us every Thursday night for Campaign Two of The Glass Cannon Podcast – a playthrough of the Pathfinder 2E Gatewalkers Adventure Path! Videos premiere on YouTube Thursday nights at 8PM ET with a companion podcast available at midnight. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "image_url": null,
-      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/7a59083b-24e6-4354-b89a-07742cbd6384/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=7a59083b-24e6-4354-b89a-07742cbd6384&feed=UTUNOAis",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "54447437",
-      "itunes_duration": "00:56:07",
-      "speakers": [],
-      "topics": [
-        "tale",
-        "frost",
-        "flame",
-        "glass",
-        "cannon",
-        "podcast",
-        "giantslayer",
-        "pathfinder"
-      ]
-    },
-    {
-      "key": "85919279add3173b9be7e577832079ed80848711",
-      "title": "Church and Destroy | The Glass Cannon Podcast Giantslayer E167 | Pathfinder 1E",
-      "published_at": "2018-08-07T04:00:00+00:00",
-      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/church-and-destroy-the-glass-cannon-podcast-giantslayer-e167-pathfinder-1e-HYcSb94t",
-      "description": "A mysterious letter leaves the team with more questions than answers as they regroup and ready another assault on the camp. For more podcasts and livestreams, visit glasscannonnetwork.com . To become an official member of the Naish, subscribe today at http://www.jointhenaish.com . Want to be a part of Glass Cannon Nation? Follow us at twitter.com/glasscannonpod instagram.com/theglasscannon facebook.com/glasscannonnetwork tiktok.com/@glasscannonnetwork Get the best apparel and gaming accessories in the biz at https://glasscannonnetwork.com/store If you enjoyed this, we have several other series featuring Call of Cthulhu - Time For Chaos Delta Green - Get in the Trunk Pathfinder 2E - Glass Cannon Live! Strange Aeons Pathfinder 1E - Legacy of the Ancients Traveller - Voyagers of the Jump and so much more! Join us every Thursday night for Campaign Two of The Glass Cannon Podcast – a playthrough of the Pathfinder 2E Gatewalkers Adventure Path! Videos premiere on YouTube Thursday nights at 8PM ET with a companion podcast available at midnight. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "image_url": null,
-      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/e408ddce-7b4a-4e29-9731-594962949e70/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=e408ddce-7b4a-4e29-9731-594962949e70&feed=UTUNOAis",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "74533308",
-      "itunes_duration": "01:17:03",
-      "speakers": [],
-      "topics": [
-        "church",
-        "destroy",
-        "glass",
-        "cannon",
-        "podcast",
-        "giantslayer",
-        "pathfinder"
-      ]
-    },
-    {
-      "key": "1011106b978b219b4aa7e955a59bfec3ad92b67b",
-      "title": "Chapel of My Eye | The Glass Cannon Podcast Giantslayer E166 | Pathfinder 1E",
-      "published_at": "2018-07-31T04:00:00+00:00",
-      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/chapel-of-my-eye-the-glass-cannon-podcast-giantslayer-e166-pathfinder-1e-76j1yPsZ",
-      "description": "With the priestess and her retinue vanquished, the heroes go about searching the rest of the temple, seeking clues as to how Urgathoa worship has seeped into the frost giant training camp. For more podcasts and livestreams, visit glasscannonnetwork.com . To become an official member of the Naish, subscribe today at http://www.jointhenaish.com . Want to be a part of Glass Cannon Nation? Follow us at twitter.com/glasscannonpod instagram.com/theglasscannon facebook.com/glasscannonnetwork tiktok.com/@glasscannonnetwork Get the best apparel and gaming accessories in the biz at https://glasscannonnetwork.com/store If you enjoyed this, we have several other series featuring Call of Cthulhu - Time For Chaos Delta Green - Get in the Trunk Pathfinder 2E - Glass Cannon Live! Strange Aeons Pathfinder 1E - Legacy of the Ancients Traveller - Voyagers of the Jump and so much more! Join us every Thursday night for Campaign Two of The Glass Cannon Podcast – a playthrough of the Pathfinder 2E Gatewalkers Adventure Path! Videos premiere on YouTube Thursday nights at 8PM ET with a companion podcast available at midnight. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "image_url": null,
-      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/f3afca34-e848-4d4a-97b6-c9637c95757b/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=f3afca34-e848-4d4a-97b6-c9637c95757b&feed=UTUNOAis",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "69801653",
-      "itunes_duration": "01:12:07",
-      "speakers": [],
-      "topics": [
-        "chapel",
-        "glass",
-        "cannon",
-        "podcast",
-        "giantslayer",
-        "pathfinder"
-      ]
-    },
-    {
-      "key": "b9807b8592fa9fa9e516b591e0b1aa17577a843a",
-      "title": "Mummy Issues | The Glass Cannon Podcast Giantslayer E165 | Pathfinder 1E",
-      "published_at": "2018-07-24T04:00:00+00:00",
-      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/mummy-issues-the-glass-cannon-podcast-giantslayer-e165-pathfinder-1e-ZyHaC3AF",
-      "description": "The party continues their battle against the depraved daughter of Urgathoa and her temple servitors. For more podcasts and livestreams, visit glasscannonnetwork.com . To become an official member of the Naish, subscribe today at http://www.jointhenaish.com . Want to be a part of Glass Cannon Nation? Follow us at twitter.com/glasscannonpod instagram.com/theglasscannon facebook.com/glasscannonnetwork tiktok.com/@glasscannonnetwork Get the best apparel and gaming accessories in the biz at https://glasscannonnetwork.com/store If you enjoyed this, we have several other series featuring Call of Cthulhu - Time For Chaos Delta Green - Get in the Trunk Pathfinder 2E - Glass Cannon Live! Strange Aeons Pathfinder 1E - Legacy of the Ancients Traveller - Voyagers of the Jump and so much more! Join us every Thursday night for Campaign Two of The Glass Cannon Podcast – a playthrough of the Pathfinder 2E Gatewalkers Adventure Path! Videos premiere on YouTube Thursday nights at 8PM ET with a companion podcast available at midnight. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "image_url": null,
-      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/3729e0ea-9e49-4d8c-8290-52b4bf82d459/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=3729e0ea-9e49-4d8c-8290-52b4bf82d459&feed=UTUNOAis",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "70730268",
-      "itunes_duration": "01:13:05",
-      "speakers": [
-        "Mummy Issues"
-      ],
-      "topics": [
-        "mummy",
-        "issue",
-        "glass",
-        "cannon",
-        "podcast",
-        "giantslayer",
-        "pathfinder"
-      ]
     }
   ]
 }
@@ -21740,6 +21745,13 @@
 
 ## Episodes (newest first)
 
+- 2026-12-23 — Stakeout | Get in the Trunk Twilight Specter E6 | Delta Green — speakers: Trunk Twilight Specter
+- 2026-12-23 — KGB Mode | Get in the Trunk Twilight Specter E5 | Delta Green — speakers: Kgb Mode
+- 2026-12-23 — Losing Time | Get in the Trunk Twilight Specter E4 | Delta Green — speakers: Losing Time, Trunk Twilight Specter
+- 2026-12-23 — Lantern | Get in the Trunk Twilight Specter E3 | Delta Green
+- 2026-12-23 — Dead Drop | Get in the Trunk Twilight Specter E2 | Delta Green — speakers: Dead Drop
+- 2026-12-23 — Devious Hands | Get in the Trunk Twilight Specter E1 | Delta Green
+- 2026-12-23 — Fort Arlas | The Secret Fire Chapter 8 | The One Ring RPG — speakers: Paula Deming, Chris Grace, Jason Charles Miller, Skid Mah
 - 2026-12-21 — GCN Community Update December 21, 2026 — speakers: Community Update December, Philadelphia Night, Christmas Eve, Brindlewood Bay
 - 2026-12-21 — Introduction to Spelunking | Blood of the Wild S2 E1 | Pathfinder 2E Quest for the Frozen Flame — speakers: Frozen Flame
 - 2026-12-19 — GCN Plays... GURPS: Ring of Fire | Steve Jackson Games — speakers: Steve Jackson, Joe O'Brien, Skid Maher, Sydney Amanuel, John Minus
@@ -22733,10 +22745,3 @@
 - 2018-09-25 — Acts of the Colossals | The Glass Cannon Podcast Giantslayer E174 | Pathfinder 1E
 - 2018-09-18 — Hersir and Present Danger | The Glass Cannon Podcast Giantslayer E173 | Pathfinder 1E — speakers: Hersir Greggano
 - 2018-09-11 — Magic-User Unfriendly | The Glass Cannon Podcast Giantslayer E172 | Pathfinder 1E — speakers: User Unfriendly
-- 2018-09-04 — Days of Sunder | The Glass Cannon Podcast Giantslayer E171 | Pathfinder 1E
-- 2018-08-28 — The Birds and the Bears | The Glass Cannon Podcast Giantslayer E170 | Pathfinder 1E
-- 2018-08-21 — Worm Warfare | The Glass Cannon Podcast Giantslayer E169 | Pathfinder 1E
-- 2018-08-14 — A Tale of Frost and Flame | The Glass Cannon Podcast Giantslayer E168 | Pathfinder 1E
-- 2018-08-07 — Church and Destroy | The Glass Cannon Podcast Giantslayer E167 | Pathfinder 1E
-- 2018-07-31 — Chapel of My Eye | The Glass Cannon Podcast Giantslayer E166 | Pathfinder 1E
-- 2018-07-24 — Mummy Issues | The Glass Cannon Podcast Giantslayer E165 | Pathfinder 1E — speakers: Mummy Issues
