@@ -2,10 +2,10 @@
 
 - slug: `nerd-poker`
 - source: `http://brianposehnsnerdpoker.libsyn.com/rss`
-- fetched_at: `2026-12-16T05:59:44+00:00`
-- checked_at: `2026-12-16T05:59:44+00:00`
-- etag: `"e05ea04b70b0b59043392503a79fc9b9"`
-- last_modified: `Tue, 15 Dec 2026 19:37:20 GMT`
+- fetched_at: `2026-12-24T10:35:55+00:00`
+- checked_at: `2026-12-24T10:35:55+00:00`
+- etag: `"2a92cb2cb32cc1f1d92728d588b3decf"`
+- last_modified: `Thu, 24 Dec 2026 05:16:05 GMT`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "http://www.nerdpokerpod.com",
   "description": "Each week, under dark of night, in a dining room in Encino, a group of warriors led by Brian Posehn plays Dungeons & Dragons and you're invited to attend!",
   "image_url": "https://static.libsyn.com/p/assets/c/f/1/3/cf137200d33ffa65d959afa2a1bf1c87/NerdPokerLogo1-20241126-9cdxr13i44.png",
-  "fetched_at": "2026-12-16T05:59:44+00:00",
+  "fetched_at": "2026-12-24T10:35:55+00:00",
   "owners": [
     "Brian Posehn"
   ],
@@ -28,6 +28,25 @@
     "actual-play"
   ],
   "episodes": [
+    {
+      "key": "950842ab7dc871854657de1fa74a8ef3e3880aae",
+      "title": "The Cavern Campaign - Episode 19",
+      "published_at": "2026-12-24T05:14:00+00:00",
+      "link": "https://brianposehnsnerdpoker.libsyn.com/the-cavern-campaign-episode-19",
+      "description": "We are almost done pulverizing the massive throbbing wood shafts. Hmm... Not sure why that sentence sounds strange in hindsight. For 3 bonus episodes a month and more, subscribe to our Patreon at patreon.com/nerdpoker. For merch, social media, and more, be sure to head to nerdpokerpod.com",
+      "image_url": null,
+      "enclosure_url": "https://traffic.libsyn.com/secure/brianposehnsnerdpoker/NERD-S8-019-20261207-SKv01.mp3?dest-id=510364",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "128032448",
+      "itunes_duration": "53:21",
+      "speakers": [
+        "Brian Posehn"
+      ],
+      "topics": [
+        "cavern",
+        "campaign"
+      ]
+    },
     {
       "key": "558eb74ba31153ce1f3f633adb6d38cde0fa3473",
       "title": "The Cavern Campaign - Episode 18",
@@ -9471,6 +9490,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-24 — The Cavern Campaign - Episode 19 — speakers: Brian Posehn
 - 2026-12-15 — The Cavern Campaign - Episode 18 — speakers: Brian Posehn
 - 2026-12-10 — The Cavern Campaign - Episode 17 — speakers: Brian Posehn
 - 2026-12-02 — The Cavern Campaign - Episode 16 — speakers: All Curlies, Brian Posehn
