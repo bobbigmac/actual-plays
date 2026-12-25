@@ -2,9 +2,9 @@
 
 - slug: `mystery-quest`
 - source: `https://feeds.megaphone.fm/NSR3713660967`
-- fetched_at: `2026-12-18T22:08:01+00:00`
-- checked_at: `2026-12-18T22:08:01+00:00`
-- last_modified: `Fri, 18 Dec 2026 19:21:30 GMT`
+- fetched_at: `2026-12-25T18:47:39+00:00`
+- checked_at: `2026-12-25T18:47:39+00:00`
+- last_modified: `Fri, 25 Dec 2026 17:07:57 GMT`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://feeds.megaphone.fm/NSR3713660967",
   "description": "Welcome to Mystery Quest! A roleplaying podcast where we play a variety of one-shot roleplaying games with a rolling cast of special guests.",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/591c75f0-15ce-11ee-aa07-eba063920870/image/MQ_Hero_art.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-12-18T22:08:01+00:00",
+  "fetched_at": "2026-12-25T18:47:39+00:00",
   "owners": [
     "Tom Bates"
   ],
@@ -27,18 +27,40 @@
   ],
   "episodes": [
     {
+      "key": "8d6f0559eb8c7c68beda81b962b17f5d7994738c",
+      "title": "Mystery Quest Awards 2026",
+      "published_at": "2026-12-25T17:00:00+00:00",
+      "link": null,
+      "description": "Welcome to a very special instalment of Mystery Quest as we celebrate the RPG adventures of 2026. Join the cast and crew on the red carpet for some of the best moments of the past year with nominations from the community. Thanks so much for all of your support, it means the world. Hope you'll join us for more quests in 2027! Join: https://www.youtube.com/channel/UCd5_xAWJ4yX6NZ5cZaccqPw/join Community Discord: https://discord.gg/z2NW53APFa Merch: https://mystery-quest-shop.fourthwall.com/en-gbp Podcast: https://www.pickaxe.uk/mystery-quest Patreon link: https://www.patreon.com/MysteryQuest Follow the Cast: Tom: https://www.youtube.com/angorytom Editing & Sound Design: Oscar Henderson Production Team: Alex Turner, Oscar Henderson, TJ, Daf Thumbnail Art: Jack Bailey Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": null,
+      "enclosure_url": "https://www.podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/LRepwp5qpb5gFHpx2dD7/traffic.megaphone.fm/NSR1593276422.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "6791",
+      "speakers": [
+        "Mystery Quest Awards",
+        "Mystery Quest",
+        "Tom Bates"
+      ],
+      "topics": [
+        "mystery",
+        "quest",
+        "awards"
+      ]
+    },
+    {
       "key": "17d70b1de07fcfc66576b3b1366ad4e0b201db18",
       "title": "DREAD : Jingle Royale",
       "published_at": "2026-12-18T19:03:00+00:00",
       "link": null,
-      "description": "Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "description": "Welcome to Toy Town! Join the Cthulhu, Waluigi, Stress Ball and Mushroom plushy, Fly Gary for a hilarious battle royale to determine who's going to be Christmas toy of the year! This episode was produced live for Jingle Jam 2026 and has been remastered for your viewing pleasure! Join: https://www.youtube.com/channel/UCd5_xAWJ4yX6NZ5cZaccqPw/join Community Discord: https://discord.gg/z2NW53APFa Merch: https://mystery-quest-shop.fourthwall.com/en-gbp Members and Patrons get $7 off your order - that’s like a free membership along with your stylish new adventuring attire! Check out the game here: https://www.tiltingatwindmills.net/buy-stuff/ Podcast: https://www.pickaxe.uk/mystery-quest Patreon link: https://www.patreon.com/MysteryQuest Follow the Cast: Tom: https://www.youtube.com/angorytom Lydia: @SquidGame Ben: @GamesNight Dom: https://x.com/domjallen Sullivan: https://linktr.ee/sullivanbrown No Rolls Barred: ‪@NoRollsBarred‬ Editing & Sound Design: Oscar Henderson Thumbnail Art: Jack Bailey Learn more about your ad choices. Visit podcastchoices.com/adchoices",
       "image_url": null,
       "enclosure_url": "https://www.podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/LRepwp5qpb5gFHpx2dD7/traffic.megaphone.fm/NSR2975767784.mp3",
       "enclosure_type": "audio/mpeg",
       "enclosure_length": "0",
-      "itunes_duration": "9957",
+      "itunes_duration": "10017",
       "speakers": [
-        "Jingle Royale Learn",
+        "Fly Gary",
         "Tom Bates"
       ],
       "topics": [
@@ -3638,7 +3660,8 @@
 
 ## Episodes (newest first)
 
-- 2026-12-18 — DREAD : Jingle Royale — speakers: Jingle Royale Learn, Tom Bates
+- 2026-12-25 — Mystery Quest Awards 2026 — speakers: Mystery Quest Awards, Mystery Quest, Tom Bates
+- 2026-12-18 — DREAD : Jingle Royale — speakers: Fly Gary, Tom Bates
 - 2026-12-11 — Call of Cthulhu | Eyes of Oblivion #4 — speakers: Tom Bates
 - 2026-12-04 — Call of Cthulhu | Eyes of Oblivion #3 — speakers: Tom Bates
 - 2026-11-27 — Call of Cthulhu | Eyes of Oblivion #2 — speakers: bizarre injuries, Tom Bates
