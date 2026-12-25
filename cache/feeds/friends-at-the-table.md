@@ -2,10 +2,10 @@
 
 - slug: `friends-at-the-table`
 - source: `http://friendsatthetable.libsyn.com/rss`
-- fetched_at: `2026-12-18T09:48:08+00:00`
-- checked_at: `2026-12-18T09:48:08+00:00`
-- etag: `"dbc52594ba1e32a99c16f2b993186e7c"`
-- last_modified: `Fri, 18 Dec 2026 06:25:40 GMT`
+- fetched_at: `2026-12-25T10:44:38+00:00`
+- checked_at: `2026-12-25T10:44:38+00:00`
+- etag: `"f2d426a03af6f5f8741a40d14f4bafc3"`
+- last_modified: `Thu, 24 Dec 2026 07:02:31 GMT`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://friendsatthetable.net",
   "description": "Friends at the Table is an actual play podcast about critical worldbuilding, smart characterization, and fun interaction between good friends. Find us (and a listener guide) @Friends_Table on Twitter.",
   "image_url": "https://static.libsyn.com/p/assets/7/d/8/1/7d815f6a3dd6d5f6d959afa2a1bf1c87/PerpetuaCover-20250314-66jtvbngjf.jpg",
-  "fetched_at": "2026-12-18T09:48:08+00:00",
+  "fetched_at": "2026-12-25T10:44:38+00:00",
   "owners": [
     "Austin Walker"
   ],
@@ -30,7 +30,7 @@
   "episodes": [
     {
       "key": "cac8d9f61e263ad17838e1e948b11e212e5b0f38",
-      "title": "Perpeta 58: Lucena and the White Lectern 02",
+      "title": "Perpetua 58: Lucena and the White Lectern 02",
       "published_at": "2026-12-17T22:44:00+00:00",
       "link": "https://friendsatthetable.net/perpeta-58-lucena-and-the-white-lectern-02",
       "description": "The fallen Dragon Tower east of Rilspur. The occupied shoreside city of Calatega Bay. The homey hills of Spillaway Peaks. The depths of reality itself in the Dragon Path and the Castle Eschatonica. A circuitous route has brought the crew of the Little Snail to a corner of the world that few have ever visited, and none have ever returned from. Soon, they will discover why…. This week on Perpetua: Lucena and the White Lectern 02 Perpetua Guide [In Progress v.065] Some Feedback [Page 86 of 87] FriendOfNei So, as everyone knows, I'm starting in on the end of Disc 1, and I have a question that's about one of the more interesting elements of the story so far: the gems and the heroes trapped within. As far as I know, none of the characters in the gems are actually from the specific games referenced, they're just from those game worlds. But those games aren't about the end of the world/universe/etc. Or at least, to the degree that they are, they aren't about the Perpetuan cycle, right? I know this doesn't really matter for the writing of the guide, I just find it strange. Anyone have any thoughts? Zelgadysk Oh, I've actually only played two of the Armidurge games (but didn't clear them) and… Wow. I thought there was another one I played but now I can't remember ANYTHING about it, must be holiday stress getting to me XD Anyway, I guess I assumed that those games were self contained stories but that they had like… clues? about Perpetua or something. Is there really no deep connection here? I feel like DoomTreeAnne might know something here…. JesseSetGo I know I'm still playing catch up here (I'm just starting Eschatonica) but it is kind of sad isn't it? Like, I worked so hard to get the true ending in Armidirge III: The Unrecorded Records, and I spent ages grinding so I could complete all the side quests in Springsong: Wayward Scions. But those worlds end anyway? I'm not mad, don't get me wrong. Like. I get it. Everyone dies eventually. Even legendary heroes aren't immortal (normally). But it's sad. It's not just like I worked hard, they did too… but in the end, all of that is just wiped away? I kind of get why Veile is so gung-ho about this quest now. TheDiamondRanger Are you sure you want to be posting here? If you're not careful you're gonna get the story ruined for you! CarlsSr What? You don't even have the game, kid. TheDiamondRanger I asked Santa for it… TheUnforgivenIII Hey asshats. Don't. Even. If any of you ruins Christmas for the kid, I swear I'll find you. Hosted by Austin Walker ( austinwalker.bsky.social ) Featuring Janine Hawkins ( @bleatingheart ), Sylvi Bullet ( @sylvibullet ), and Keith J Carberry ( @keithjcarberry ) Produced by Ali Acampora Music by Jack de Quidt ( available on bandcamp ) Cover Art by Ben McEntee ( https://linktr.ee/benmce.art) With thanks to Amelia Renee, Arthur B., Aster Maragos, Bill Kaszubski, Cassie Jones, Clark, DB, Daniel Laloggia, Diana Crowley, Edwin Adelsberger, Emrys, Greg Cobb, Ian O'Dea, Ian Urbina, Irina A., Jack Shirai, Jake Strang, Katie Diekhaus, Ken George, Konisforce, Kristina Harris Esq, L Tantivy, Lawson Coleman, Mark Conner, Mike & Ruby, Muna A, Nat Knight, Olive Perry, Quinn Pollock, Robert Lasica, Shawn Drape, Shawn Hall, Summer Rose, TeganEden, Thomas Whitney, Voi, chocoube, deepFlaw, fen, & weakmint This episode was made with support from listeners like you! To support us, you can go to friendsatthetable.cash .",
@@ -44,7 +44,7 @@
         "Austin Walker"
       ],
       "topics": [
-        "perpeta",
+        "perpetua",
         "lucena",
         "white",
         "lectern"
@@ -11841,7 +11841,7 @@
 
 ## Episodes (newest first)
 
-- 2026-12-17 — Perpeta 58: Lucena and the White Lectern 02 — speakers: Calatega Bay, Austin Walker
+- 2026-12-17 — Perpetua 58: Lucena and the White Lectern 02 — speakers: Calatega Bay, Austin Walker
 - 2026-12-12 — Perpetua 57: Lucena and the White Lectern 01 — speakers: Austin Walker
 - 2026-11-19 — Perpetua 56: Up and Down 04 — speakers: Antistrophe Landrace, Austin Walker
 - 2026-11-14 — Perpetua 55: Up and Down 03 — speakers: Austin Walker

@@ -2,10 +2,10 @@
 
 - slug: `the-glass-cannon-podcast`
 - source: `https://feeds.megaphone.fm/QCD8414694967`
-- fetched_at: `2026-12-23T10:20:55+00:00`
-- checked_at: `2026-12-23T10:20:55+00:00`
-- etag: `"07f4d530abe9ae01b1459f4e0d87c7d4"`
-- last_modified: `Wed, 23 Dec 2026 05:30:21 GMT`
+- fetched_at: `2026-12-25T10:44:38+00:00`
+- checked_at: `2026-12-25T10:44:38+00:00`
+- etag: `"4d7ff4507ee3f8bbffaa8b246bbdab66"`
+- last_modified: `Fri, 25 Dec 2026 05:01:06 GMT`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://the-glass-cannon-podcast.simplecast.com",
   "description": "Welcome to the Glass Cannon Podcast! In the spirit of old-school D&D, a collection of comedians, actors and super-nerds come together to create what is widely considered to be the gold standard of actual play podcasts. Interweaving immersive storytelling with irreverent, improvised humor, the Glass Cannon Podcast delivers, like no other, the experience of what it's really like to sit around a table rolling dice and busting chops with your best buds. Here you will find our original 326 plus episode complete campaign of the Pathfinder 1E Giantslayer Adventure Path, our brand new and highly anticipated Shadowdark campaign, our complete Pathfinder 2E Gatewalkers campaign, our Call of Cthulhu 7E Masks of Nyarlathotep series Time For Chaos currently in its third season, our 2025 Glass Cannon Live! tour featuring the Pathfinder 2E homebrew Ascension campaign, our ongoing Glass Cannon Live! tour of the Pathfinder 1E Strange Aeons Adventure Path converted halfway through to Pathfinder 2E and so much more!",
   "image_url": "https://image.simplecastcdn.com/images/8205897d-9648-4dfc-b506-ebc10f4e89c8/46109deb-f36d-4541-b12d-b5599c7ce340/3000x3000/gcp_sotb_podcast_platforms_graphic.jpg?aid=rss_feed",
-  "fetched_at": "2026-12-23T10:20:55+00:00",
+  "fetched_at": "2026-12-25T10:44:38+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -26,6 +26,48 @@
     "actual-play"
   ],
   "episodes": [
+    {
+      "key": "e904f50a9792eb159376f3199b371b92f325c243",
+      "title": "Curtain Call | Call of Cthulhu Live! | Philadelphia Night One 2026 | Modern Call of Cthulhu",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/curtain-call-call-of-cthulhu-live-philadelphia-night-one-2026-modern-call-of-cthulhu-yk8fMZUD",
+      "description": "A group of strangers brought together by a clandestine organization known as Quiet Horizon sets out to perform a wellness check on a heavy metal rock star. Cast: Matthew Capodicasa, Paula Deming, Rob Kerkovich, Joe O'Brien, and Troy Lavallee Watch the video here: https://youtu.be/P8wDj9yGlgM Access ad-free episodes, exclusive podcasts, and more at ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠jointhenaish.com⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "image_url": "https://image.simplecastcdn.com/images/8205897d-9648-4dfc-b506-ebc10f4e89c8/81ebe9a0-5475-4b62-a9a0-7f3a1e60cef1/3000x3000/callofcthulhulivepodcastphiladelphianightoneright.jpg?aid=rss_feed",
+      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/49913967-e2a3-469b-83ec-ce6bb479f4a2/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=49913967-e2a3-469b-83ec-ce6bb479f4a2&feed=UTUNOAis",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "153521645",
+      "itunes_duration": "02:39:53",
+      "speakers": [
+        "Quiet Horizon"
+      ],
+      "topics": [
+        "curtain",
+        "cthulhu",
+        "philadelphia",
+        "night",
+        "modern"
+      ]
+    },
+    {
+      "key": "feb82b7cbc94414a2f1500f58c66e1fd3def99fd",
+      "title": "GCN Plays... Brindlewood Bay: Christmas Day",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/gcn-plays-brindlewood-bay-christmas-day-uBGYH3_Q",
+      "description": "Twas a night like any other here in Brindlewood Bay A wintery quaint evening where snowy trees sway. Carolers sing songs to all who will hear, but something is wrong, not all is as it would appear. A murder most un-jolly has occurred on this night To most residents this would give them a fright. But not our Murder Mavens, who fly into action to solve the crime, find the culprit, and then go back to relaxing. We hope you enjoy Jingle Bell Shock and our special gals Merry Christmas to all of you, our favorite Naish Pals. Cast: Sydney Amanuel, Skid Maher, Francis Mrema, Joe O'Brien, Kate Stamas Watch the video here: https://youtu.be/y0RQpVzw_8E Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "image_url": "https://image.simplecastcdn.com/images/8205897d-9648-4dfc-b506-ebc10f4e89c8/3a111482-20e6-45c7-bb7a-c7af6ac08de8/3000x3000/gcn_playssquarelogo.jpg?aid=rss_feed",
+      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/272f4c6d-c2fb-4480-a733-940508450f92/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=272f4c6d-c2fb-4480-a733-940508450f92&feed=UTUNOAis",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "168420560",
+      "itunes_duration": "02:55:25",
+      "speakers": [
+        "Brindlewood Bay"
+      ],
+      "topics": [
+        "plays",
+        "brindlewood",
+        "christmas"
+      ]
+    },
     {
       "key": "38e4d1a91ed7d0cc35d857728553828426c4dcf7",
       "title": "Stakeout | Get in the Trunk Twilight Specter E6 | Delta Green",
@@ -21687,56 +21729,6 @@
         "giantslayer",
         "pathfinder"
       ]
-    },
-    {
-      "key": "2a6fc78f3226ab71c2d3759c02ffbd86c6722778",
-      "title": "Hersir and Present Danger | The Glass Cannon Podcast Giantslayer E173 | Pathfinder 1E",
-      "published_at": "2018-09-18T04:01:00+00:00",
-      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/hersir-and-present-danger-the-glass-cannon-podcast-giantslayer-e173-pathfinder-1e-gd1IJWNe",
-      "description": "The party tries desperately to overcome the awesome might of Skirkatla's chieftain - Hersir Gregganor! For more podcasts and livestreams, visit glasscannonnetwork.com . To become an official member of the Naish, subscribe today at http://www.jointhenaish.com . Want to be a part of Glass Cannon Nation? Follow us at twitter.com/glasscannonpod instagram.com/theglasscannon facebook.com/glasscannonnetwork tiktok.com/@glasscannonnetwork Get the best apparel and gaming accessories in the biz at https://glasscannonnetwork.com/store If you enjoyed this, we have several other series featuring Call of Cthulhu - Time For Chaos Delta Green - Get in the Trunk Pathfinder 2E - Glass Cannon Live! Strange Aeons Pathfinder 1E - Legacy of the Ancients Traveller - Voyagers of the Jump and so much more! Join us every Thursday night for Campaign Two of The Glass Cannon Podcast – a playthrough of the Pathfinder 2E Gatewalkers Adventure Path! Videos premiere on YouTube Thursday nights at 8PM ET with a companion podcast available at midnight. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "image_url": null,
-      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/7578bf51-3a80-4cde-82d6-d11c08cde0aa/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=7578bf51-3a80-4cde-82d6-d11c08cde0aa&feed=UTUNOAis",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "90582926",
-      "itunes_duration": "01:33:46",
-      "speakers": [
-        "Hersir Greggano"
-      ],
-      "topics": [
-        "hersir",
-        "present",
-        "danger",
-        "glass",
-        "cannon",
-        "podcast",
-        "giantslayer",
-        "pathfinder"
-      ]
-    },
-    {
-      "key": "e8e71eac0046286622dcdf49a86f99bc910a6861",
-      "title": "Magic-User Unfriendly | The Glass Cannon Podcast Giantslayer E172 | Pathfinder 1E",
-      "published_at": "2018-09-11T04:00:00+00:00",
-      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/magic-user-unfriendly-the-glass-cannon-podcast-giantslayer-e172-pathfinder-1e-ew7SiMN5",
-      "description": "Clouded memories of the past linger as the heroes face one of their most formidable opponents yet! For more podcasts and livestreams, visit glasscannonnetwork.com . To become an official member of the Naish, subscribe today at http://www.jointhenaish.com . Want to be a part of Glass Cannon Nation? Follow us at twitter.com/glasscannonpod instagram.com/theglasscannon facebook.com/glasscannonnetwork tiktok.com/@glasscannonnetwork Get the best apparel and gaming accessories in the biz at https://glasscannonnetwork.com/store If you enjoyed this, we have several other series featuring Call of Cthulhu - Time For Chaos Delta Green - Get in the Trunk Pathfinder 2E - Glass Cannon Live! Strange Aeons Pathfinder 1E - Legacy of the Ancients Traveller - Voyagers of the Jump and so much more! Join us every Thursday night for Campaign Two of The Glass Cannon Podcast – a playthrough of the Pathfinder 2E Gatewalkers Adventure Path! Videos premiere on YouTube Thursday nights at 8PM ET with a companion podcast available at midnight. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "image_url": null,
-      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/226bcfcd-fee5-4b6f-a8ec-f50c3184d217/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=226bcfcd-fee5-4b6f-a8ec-f50c3184d217&feed=UTUNOAis",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "75326990",
-      "itunes_duration": "01:17:52",
-      "speakers": [
-        "User Unfriendly"
-      ],
-      "topics": [
-        "magic",
-        "user",
-        "unfriendly",
-        "glass",
-        "cannon",
-        "podcast",
-        "giantslayer",
-        "pathfinder"
-      ]
     }
   ]
 }
@@ -21745,6 +21737,8 @@
 
 ## Episodes (newest first)
 
+- 2026-12-25 — Curtain Call | Call of Cthulhu Live! | Philadelphia Night One 2026 | Modern Call of Cthulhu — speakers: Quiet Horizon
+- 2026-12-25 — GCN Plays... Brindlewood Bay: Christmas Day — speakers: Brindlewood Bay
 - 2026-12-23 — Stakeout | Get in the Trunk Twilight Specter E6 | Delta Green — speakers: Trunk Twilight Specter
 - 2026-12-23 — KGB Mode | Get in the Trunk Twilight Specter E5 | Delta Green — speakers: Kgb Mode
 - 2026-12-23 — Losing Time | Get in the Trunk Twilight Specter E4 | Delta Green — speakers: Losing Time, Trunk Twilight Specter
@@ -22743,5 +22737,3 @@
 - 2018-10-09 — And the Disband Played On | The Glass Cannon Podcast Giantslayer E176 | Pathfinder 1E
 - 2018-10-02 — Something Wicker This Way Comes | The Glass Cannon Podcast Giantslayer E175 | Pathfinder 1E
 - 2018-09-25 — Acts of the Colossals | The Glass Cannon Podcast Giantslayer E174 | Pathfinder 1E
-- 2018-09-18 — Hersir and Present Danger | The Glass Cannon Podcast Giantslayer E173 | Pathfinder 1E — speakers: Hersir Greggano
-- 2018-09-11 — Magic-User Unfriendly | The Glass Cannon Podcast Giantslayer E172 | Pathfinder 1E — speakers: User Unfriendly

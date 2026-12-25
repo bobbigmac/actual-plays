@@ -2,10 +2,10 @@
 
 - slug: `dodoborne-a-daggerheart-actual-play-podcast`
 - source: `https://feeds.transistor.fm/dodoborne`
-- fetched_at: `2026-12-25T01:25:15+00:00`
-- checked_at: `2026-12-25T01:25:15+00:00`
+- fetched_at: `2026-12-25T10:44:38+00:00`
+- checked_at: `2026-12-25T10:44:38+00:00`
 - etag: `W/"91e44761f594e4711c6e1fe9af69ee45"`
-- last_modified: `Thu, 24 Dec 2026 21:51:28 GMT`
+- last_modified: `Fri, 25 Dec 2026 08:07:26 GMT`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://feeds.transistor.fm/dodoborne",
   "description": "DodoBorne is an improvised comedy storytelling podcast where five friends dive into Daggerheart, the tabletop roleplaying game from Darrington Press. Whether you're looking for adventure, romance, mystery, or nonsense, DodoBorne offers a welcoming mix of humor, heart, and collaborative storytelling that we hope will keep you coming back for more. With Season 3 serving as a fresh starting point for new viewers, there's never been a better time to join the flock! New episodes air the first Tuesday of every month.",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/05e7c1b6-d144-11f1-a5e4-83b221d68cbd/image/39deffe8f882beb99d144e5676f4ba83.jpeg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-12-25T01:25:15+00:00",
+  "fetched_at": "2026-12-25T10:44:38+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -27,6 +27,22 @@
     "ttrpg/daggerheart"
   ],
   "episodes": [
+    {
+      "key": "3d58265c30d006f1e5ebf3bd099ab3cd1e584ca3",
+      "title": "3.8 Crying in The Club",
+      "published_at": "2026-12-25T08:00:00+00:00",
+      "link": null,
+      "description": "The dodos get a night off.... sort of. Join the Flock on our ⁠⁠ Patreon ⁠⁠ for episode talk backs, GM insights, deleted scenes, and more! Powered by the Daggerheart TTRPG, DodoBorne blends character-driven storytelling, collaborative roleplaying, heartfelt moments, and plenty of laughs around the table. System: Daggerheart Genre: Fantasy Actual Play Learn more at Dodoborne.com Character sheets and user interface in Dodoborne powered by ⁠⁠ Demiplane.com ⁠⁠ Music in this episode created by: Daniel Bukin Raine B The Beekeeper CEO Zorak Listen to the music from this episode and other Dodotunes ⁠⁠ HERE ⁠⁠ ! ⁠⁠★ Support this podcast on Patreon ★ Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": null,
+      "enclosure_url": "https://traffic.megaphone.fm/NSR6635808005.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "3974",
+      "speakers": [],
+      "topics": [
+        "club"
+      ]
+    },
     {
       "key": "bdf70acebdcd5fb997456b7b4e41a9d4dc3c0a11",
       "title": "3.7 Covert Contracts",
@@ -1037,6 +1053,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-25 — 3.8 Crying in The Club
 - 2026-12-08 — 3.7 Covert Contracts
 - 2026-11-03 — 3.6 Ceaseless Corridors — speakers: Ceaseless Corridors Through
 - 2026-10-06 — 3.5 Confidential Conduct
