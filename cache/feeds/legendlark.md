@@ -2,10 +2,10 @@
 
 - slug: `legendlark`
 - source: `http://feeds.soundcloud.com/users/soundcloud:users:274780359/sounds.rss`
-- fetched_at: `2026-12-24T01:31:55+00:00`
-- checked_at: `2026-12-24T01:31:55+00:00`
+- fetched_at: `2026-12-25T01:25:15+00:00`
+- checked_at: `2026-12-25T01:25:15+00:00`
 - etag: `W/"12341e-nT0zTWrDKxOBU5onRLN1jasZ+UQ"`
-- last_modified: `Wed, 23 Dec 2026 22:49:00 GMT`
+- last_modified: `Thu, 24 Dec 2026 22:05:59 GMT`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "http://feeds.soundcloud.com/users/soundcloud:users:274780359/sounds.rss",
   "description": "..🚂🚃🚋🚃🚃🚋🚋🚋🚃...... A train pulls into the station. A circus raises its tents. Welcome, one and all, to NEVERNOWHERE— a place where your memories are currency, every dream is reality, and crime really does pay. LegendLark is a narrative comedy TTRPG podcast. Updates every 2nd Thursday! www.legendlark.com",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/38353ab8-2938-11f1-b716-1b70c557bb65/image/5002d6217f82605e3208708900cb0514.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-12-24T01:31:55+00:00",
+  "fetched_at": "2026-12-25T01:25:15+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -26,6 +26,26 @@
     "actual-play"
   ],
   "episodes": [
+    {
+      "key": "92f66216024eb13a7808089d09178d923738f415",
+      "title": "NEVERNOWHERE: The Bluebird Report #2",
+      "published_at": "2026-12-24T22:00:00+00:00",
+      "link": null,
+      "description": "Chirp, chirp-- It's the Bluebird Report! Tune in NOW for a quick report of recent happenings in NeverNowhere and out in the city. Need the latest on known gangs? Recent scores? Weird new passengers? Our intrepid child reporters have the scoop! 🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛🐦‍⬛💨 🌎 WEBSITE: legendlark.com 🔒 PATREON: patreon.com/legendlark ⁠ 🛒 STORE: legendlark.store ⁠ 🎶 SOUNDTRACK: noelshiri.bandcamp This episode edited by the Larks and Wray Van Winkle. Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/5247468a-ff20-11f1-81bf-07c65113e4cb/image/2ba5de32b4e835ecf988f30654996903.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "enclosure_url": "https://traffic.megaphone.fm/NSR4711079611.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "1685",
+      "speakers": [
+        "Bluebird Report"
+      ],
+      "topics": [
+        "nevernowhere",
+        "bluebird",
+        "report"
+      ]
+    },
     {
       "key": "a02b48f4e200b59dfc6089d03530da5ae6542407",
       "title": "NEVERNOWHERE 35. A Message from the Maestra",
@@ -4349,6 +4369,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-24 — NEVERNOWHERE: The Bluebird Report #2 — speakers: Bluebird Report
 - 2026-12-10 — NEVERNOWHERE 35. A Message from the Maestra — speakers: Maestra Friedrich
 - 2026-11-26 — NEVERNOWHERE 34. Heist Sweet Home — speakers: Sweet Home
 - 2026-11-12 — NEVERNOWHERE 33. Home Sweet Hoax — speakers: Sweet Hoax Valerian

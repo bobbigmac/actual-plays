@@ -2,10 +2,10 @@
 
 - slug: `dodoborne-a-daggerheart-actual-play-podcast`
 - source: `https://feeds.transistor.fm/dodoborne`
-- fetched_at: `2026-12-22T19:26:11+00:00`
-- checked_at: `2026-12-22T19:26:11+00:00`
+- fetched_at: `2026-12-25T01:25:15+00:00`
+- checked_at: `2026-12-25T01:25:15+00:00`
 - etag: `W/"91e44761f594e4711c6e1fe9af69ee45"`
-- last_modified: `Tue, 22 Dec 2026 18:29:21 GMT`
+- last_modified: `Thu, 24 Dec 2026 21:51:28 GMT`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://feeds.transistor.fm/dodoborne",
   "description": "DodoBorne is an improvised comedy storytelling podcast where five friends dive into Daggerheart, the tabletop roleplaying game from Darrington Press. Whether you're looking for adventure, romance, mystery, or nonsense, DodoBorne offers a welcoming mix of humor, heart, and collaborative storytelling that we hope will keep you coming back for more. With Season 3 serving as a fresh starting point for new viewers, there's never been a better time to join the flock! New episodes air the first Tuesday of every month.",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/05e7c1b6-d144-11f1-a5e4-83b221d68cbd/image/39deffe8f882beb99d144e5676f4ba83.jpeg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-12-22T19:26:11+00:00",
+  "fetched_at": "2026-12-25T01:25:15+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
