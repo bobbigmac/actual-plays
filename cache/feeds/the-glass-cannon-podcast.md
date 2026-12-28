@@ -2,10 +2,10 @@
 
 - slug: `the-glass-cannon-podcast`
 - source: `https://feeds.megaphone.fm/QCD8414694967`
-- fetched_at: `2026-12-25T10:44:38+00:00`
-- checked_at: `2026-12-25T10:44:38+00:00`
-- etag: `"4d7ff4507ee3f8bbffaa8b246bbdab66"`
-- last_modified: `Fri, 25 Dec 2026 05:01:06 GMT`
+- fetched_at: `2026-12-28T11:47:07+00:00`
+- checked_at: `2026-12-28T11:47:07+00:00`
+- etag: `"a042a04c003f6a7384216e14956146ef"`
+- last_modified: `Mon, 28 Dec 2026 05:01:11 GMT`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://the-glass-cannon-podcast.simplecast.com",
   "description": "Welcome to the Glass Cannon Podcast! In the spirit of old-school D&D, a collection of comedians, actors and super-nerds come together to create what is widely considered to be the gold standard of actual play podcasts. Interweaving immersive storytelling with irreverent, improvised humor, the Glass Cannon Podcast delivers, like no other, the experience of what it's really like to sit around a table rolling dice and busting chops with your best buds. Here you will find our original 326 plus episode complete campaign of the Pathfinder 1E Giantslayer Adventure Path, our brand new and highly anticipated Shadowdark campaign, our complete Pathfinder 2E Gatewalkers campaign, our Call of Cthulhu 7E Masks of Nyarlathotep series Time For Chaos currently in its third season, our 2025 Glass Cannon Live! tour featuring the Pathfinder 2E homebrew Ascension campaign, our ongoing Glass Cannon Live! tour of the Pathfinder 1E Strange Aeons Adventure Path converted halfway through to Pathfinder 2E and so much more!",
   "image_url": "https://image.simplecastcdn.com/images/8205897d-9648-4dfc-b506-ebc10f4e89c8/46109deb-f36d-4541-b12d-b5599c7ce340/3000x3000/gcp_sotb_podcast_platforms_graphic.jpg?aid=rss_feed",
-  "fetched_at": "2026-12-25T10:44:38+00:00",
+  "fetched_at": "2026-12-28T11:47:07+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -26,6 +26,28 @@
     "actual-play"
   ],
   "episodes": [
+    {
+      "key": "85dd2911cb20eebe619023622905cd12e1277b54",
+      "title": "The Mammoth God Is Happy With Us | Blood of the Wild S2 E2 | Pathfinder 2E Quest for the Frozen Flame",
+      "published_at": "2026-12-28T05:00:00+00:00",
+      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/the-mammoth-god-is-happy-with-us-blood-of-the-wild-s2-e2-pathfinder-2e-quest-for-the-frozen-flame-3HB2yb1e",
+      "description": "Our heroes fruit-ninja some bats and discover a mysterious shrine. Access every available episode of Blood of the Wild along with exclusive podcasts, ad-free episodes, and so much more at ⁠⁠⁠⁠⁠⁠http://www.jointhenaish.com⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "image_url": "https://image.simplecastcdn.com/images/8205897d-9648-4dfc-b506-ebc10f4e89c8/b5e35667-0b00-42c7-9af9-8293f1427ce7/3000x3000/blood_of_the_wild_final.jpg?aid=rss_feed",
+      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/d9d1db67-8f25-42bb-a405-2bc58810f378/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=d9d1db67-8f25-42bb-a405-2bc58810f378&feed=UTUNOAis",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "59544246",
+      "itunes_duration": "01:02:01",
+      "speakers": [],
+      "topics": [
+        "mammoth",
+        "blood",
+        "wild",
+        "pathfinder",
+        "quest",
+        "frozen",
+        "flame"
+      ]
+    },
     {
       "key": "e904f50a9792eb159376f3199b371b92f325c243",
       "title": "Curtain Call | Call of Cthulhu Live! | Philadelphia Night One 2026 | Modern Call of Cthulhu",
@@ -21708,27 +21730,6 @@
         "giantslayer",
         "pathfinder"
       ]
-    },
-    {
-      "key": "fbe9c467d5b51b09dd9529f35709a401f8c72d74",
-      "title": "Acts of the Colossals | The Glass Cannon Podcast Giantslayer E174 | Pathfinder 1E",
-      "published_at": "2018-09-25T04:00:00+00:00",
-      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/acts-of-the-colossals-the-glass-cannon-podcast-giantslayer-e174-pathfinder-1e-1lFADppi",
-      "description": "As the Hersir flees and the camp is yet again on high alert, the heroes must make a campaign-altering decision whether to press on and pursue or fall back and prepare for a critical strike! For more podcasts and livestreams, visit glasscannonnetwork.com . To become an official member of the Naish, subscribe today at http://www.jointhenaish.com . Want to be a part of Glass Cannon Nation? Follow us at twitter.com/glasscannonpod instagram.com/theglasscannon facebook.com/glasscannonnetwork tiktok.com/@glasscannonnetwork Get the best apparel and gaming accessories in the biz at https://glasscannonnetwork.com/store If you enjoyed this, we have several other series featuring Call of Cthulhu - Time For Chaos Delta Green - Get in the Trunk Pathfinder 2E - Glass Cannon Live! Strange Aeons Pathfinder 1E - Legacy of the Ancients Traveller - Voyagers of the Jump and so much more! Join us every Thursday night for Campaign Two of The Glass Cannon Podcast – a playthrough of the Pathfinder 2E Gatewalkers Adventure Path! Videos premiere on YouTube Thursday nights at 8PM ET with a companion podcast available at midnight. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "image_url": null,
-      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/00e00d14-e437-4e64-bf08-927341cd3e57/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=00e00d14-e437-4e64-bf08-927341cd3e57&feed=UTUNOAis",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "68945679",
-      "itunes_duration": "01:11:14",
-      "speakers": [],
-      "topics": [
-        "colossals",
-        "glass",
-        "cannon",
-        "podcast",
-        "giantslayer",
-        "pathfinder"
-      ]
     }
   ]
 }
@@ -21737,6 +21738,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-28 — The Mammoth God Is Happy With Us | Blood of the Wild S2 E2 | Pathfinder 2E Quest for the Frozen Flame
 - 2026-12-25 — Curtain Call | Call of Cthulhu Live! | Philadelphia Night One 2026 | Modern Call of Cthulhu — speakers: Quiet Horizon
 - 2026-12-25 — GCN Plays... Brindlewood Bay: Christmas Day — speakers: Brindlewood Bay
 - 2026-12-23 — Stakeout | Get in the Trunk Twilight Specter E6 | Delta Green — speakers: Trunk Twilight Specter
@@ -22736,4 +22738,3 @@
 - 2018-10-16 — The Ploy That Cried Wolf | The Glass Cannon Podcast Giantslayer E177 | Pathfinder 1E
 - 2018-10-09 — And the Disband Played On | The Glass Cannon Podcast Giantslayer E176 | Pathfinder 1E
 - 2018-10-02 — Something Wicker This Way Comes | The Glass Cannon Podcast Giantslayer E175 | Pathfinder 1E
-- 2018-09-25 — Acts of the Colossals | The Glass Cannon Podcast Giantslayer E174 | Pathfinder 1E

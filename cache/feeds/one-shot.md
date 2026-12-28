@@ -2,9 +2,9 @@
 
 - slug: `one-shot`
 - source: `https://rss.simplecast.com/podcasts/1559/rss`
-- fetched_at: `2026-12-22T19:26:11+00:00`
-- checked_at: `2026-12-22T19:26:11+00:00`
-- last_modified: `Tue, 22 Dec 2026 12:33:24 GMT`
+- fetched_at: `2026-12-28T11:47:07+00:00`
+- checked_at: `2026-12-28T11:47:07+00:00`
+- last_modified: `Mon, 28 Dec 2026 05:29:00 GMT`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "http://www.oneshotpodcast.com/category/one-shot/one-shot-podcast/",
   "description": "One Shot is a podcast about role playing games. Every month, host and Game Master Dillin Apelyan leads a group of players on a self-contained adventure. Every adventure will be wrapped up in 4-5 episodes in time for a new story, in a new system, with new players the following month. One Shot will explore every RP system possible to give listeners a sampling of the possibilities in the wide, world of roleplaying.",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/884b4be8-3e89-11ed-ac89-cf186a4a8a4c/image/8e75fc9d6dbbc2142cca11c14acfdea1.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-12-22T19:26:11+00:00",
+  "fetched_at": "2026-12-28T11:47:07+00:00",
   "owners": [
     "James D'Amato"
   ],
@@ -27,6 +27,27 @@
     "actual-play"
   ],
   "episodes": [
+    {
+      "key": "91ec8652e1e419f1627c827e50b5dc4aa35d4d1b",
+      "title": "677. Toll House Heist, Episode 1",
+      "published_at": "2026-12-28T05:29:00+00:00",
+      "link": null,
+      "description": "EPISODE SUMMARY An entire tavern full of patrons suddenly fall victim to amnesia, and one table of drinkers attempt to figure out what happened...and what they were planning to do before this event. SHOW NOTES Roll For Recall One Shot News & Updates One Shot Patreon One Shot TWITCH BUY ALL’S FAIR & RISE WIZAR DS Follow the cast here! Alan Linic - GM Waleed Mansour - Pudding Dillin Apelyan ⁠ - Ferguson Amelia Som - Dr. Irridya James D'Amato - Anuther ----------------------------------------------------- ICE Watch Find and call your representatives and be heard (US) Find and call your members of Parliament and be heard (Canada) Find and call your members of Parliament and be heard (UK) ---------------------------------------------------- Music Used in This Episode Spies on Duty, Adam Saban Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "image_url": null,
+      "enclosure_url": "https://traffic.megaphone.fm/OSPN4097460596.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "4380",
+      "speakers": [
+        "Toll House Heist",
+        "James D'Amato"
+      ],
+      "topics": [
+        "toll",
+        "house",
+        "heist"
+      ]
+    },
     {
       "key": "14f4bd24d102634faa472cc102999e26f8103315",
       "title": "676. The Wildsea, Episode 3",
@@ -13792,6 +13813,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-28 — 677. Toll House Heist, Episode 1 — speakers: Toll House Heist, James D'Amato
 - 2026-12-22 — 676. The Wildsea, Episode 3 — speakers: James D'Amato
 - 2026-12-14 — 675. The Wildsea, Episode 2 — speakers: James D'Amato
 - 2026-11-30 — 674. The Wildsea, Episode 1 — speakers: James D'Amato
