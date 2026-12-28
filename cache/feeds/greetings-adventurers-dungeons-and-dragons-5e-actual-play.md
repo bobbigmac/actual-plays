@@ -2,9 +2,9 @@
 
 - slug: `greetings-adventurers-dungeons-and-dragons-5e-actual-play`
 - source: `https://feeds.acast.com/public/shows/6148f0896701c5001adfa2ca`
-- fetched_at: `2026-12-21T21:08:29+00:00`
-- checked_at: `2026-12-21T21:08:29+00:00`
-- etag: `"djEuMi4wOjE3OTc4Njg4Mzk1ODA="`
+- fetched_at: `2026-12-28T22:37:56+00:00`
+- checked_at: `2026-12-28T22:37:56+00:00`
+- etag: `"djEuMi4wOjE3OTg0NzM2Mzk0Nzc="`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://geeklyinc.com/category/drunks-and-dragons/",
   "description": "The Dungeons and Dragons Podcast",
   "image_url": "https://assets.pippa.io/shows/6148f0896701c5001adfa2ca/1632230041219-5b24639a7e266102e10b24cda47ca8fa.jpeg",
-  "fetched_at": "2026-12-21T21:08:29+00:00",
+  "fetched_at": "2026-12-28T22:37:56+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -26,6 +26,33 @@
     "ttrpg/dnd"
   ],
   "episodes": [
+    {
+      "key": "1ebde6b63c1911baa70e133b38d27f196026e60d",
+      "title": "Plot Armor Special: The Port Bort Hootenanny Hall Glory Hole",
+      "published_at": "2026-12-28T16:00:00+00:00",
+      "link": "https://shows.acast.com/greetings-adventurers/episodes/plot-armor-special-the-port-bort-hootenanny-hall-glory-hole",
+      "description": "In the first special episode for the Plot Armor campaign, Bachmann weaves a story of mystery, intrigue and crime in the city of Port Bort. Set at Christmas, the Yuletide Investigation Squad is tasked by the Mayor to track down the city's festival ornaments, but little does he know that the 3 new arrivals in town do not know the meaning of the word restraint. A new adventure begins with Maggot Stinson ( Nika Howard , she/her ) , Peet Cigarette ( Jennifer Cheek , she/her ) , Hob Hawthorne ( Michael DiMauro , he/him ) , Tommy Cigarette ( Tim Lanning , he/him ) , and our Dungeon Master Mike Bachmann (he/him). Edited by Vincent. The amazing campaign artwork was created by Ben Draws Life ! Find more info by clicking right here - https://linktr.ee/GAPCast Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/6148f0896701c5001adfa2ca/1798468687177-a28b8108-bbea-4f7e-8805-a1c4b20d6a5a.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/open/s/6148f0896701c5001adfa2ca/e/6b3275f95079f14a4f5f5e57/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "92710468",
+      "itunes_duration": "1:04:21",
+      "speakers": [
+        "Plot Armor Special",
+        "Hootenanny Hall Glory Hole"
+      ],
+      "topics": [
+        "plot",
+        "armor",
+        "special",
+        "port",
+        "bort",
+        "hootenanny",
+        "hall",
+        "glory",
+        "hole"
+      ]
+    },
     {
       "key": "8c2f7ce218a8975cd690c1177ebddc7151178516",
       "title": "Plot Armor E6: Welcome to Port Bort",
@@ -12915,6 +12942,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-28 — Plot Armor Special: The Port Bort Hootenanny Hall Glory Hole — speakers: Plot Armor Special, Hootenanny Hall Glory Hole
 - 2026-12-21 — Plot Armor E6: Welcome to Port Bort — speakers: Plot Armor, Port Bo
 - 2026-12-14 — Plot Armor E5: A Suspicious Amount of Charity — speakers: Plot Armor, Suspicious Amount, Charity Obviously
 - 2026-12-07 — Plot Armor E4: Chunkcup's Revenge — speakers: Plot Armor, Revenge When
