@@ -2,9 +2,9 @@
 
 - slug: `roll-the-hard-20-podcast`
 - source: `https://www.rollthehard20podcast.com/podcast-episode?format=rss`
-- fetched_at: `2026-12-24T01:31:55+00:00`
-- checked_at: `2026-12-24T01:31:55+00:00`
-- etag: `W/"24e83ea0bfc9a318379c62a536e5030f"`
+- fetched_at: `2026-12-28T01:17:38+00:00`
+- checked_at: `2026-12-28T01:17:38+00:00`
+- etag: `W/"4dff9bdc5f4de4902e124349436b77b4"`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://www.rollthehard20podcast.com/podcast-episode/",
   "description": "Dungeons and Dragons weekly actual play and discussions",
   "image_url": "https://images.squarespace-cdn.com/content/v1/5acd2c8bf407b409c6386368/9d3b0539-1955-4096-946d-2fe71cf34e12/TheHardTwenty-DeltaGreen-Greens+2.jpg?format=1500w",
-  "fetched_at": "2026-12-24T01:31:55+00:00",
+  "fetched_at": "2026-12-28T01:17:38+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -25,6 +25,25 @@
     "actual-play"
   ],
   "episodes": [
+    {
+      "key": "290a94e5d653d355717cb383bcbcedb04707fb76",
+      "title": "DELTA GREEN: SUNDERED EPOCH: EP 4",
+      "published_at": "2026-12-27T22:27:13+00:00",
+      "link": "https://www.rollthehard20podcast.com/podcast-episode/2026/12/27/delta-green-sundered-epoch-ep-4",
+      "description": "The Agents must deal with a variable that shouldn’t exist in 2001. Listen to current and archived episodes of Roll The Hard 20 Podcast on Apple Podcasts, Spotify, iHeart Radio, Amazon Podcasts, Audible, and our website! And find us on YouTube at Roll The Hard 20! Find us on Apple Podcasts! https://podcasts.apple.com/us/podcast/roll-the-hard-20-podcast/id1408365472 Subscribe to our YouTube channel at: https://www.youtube.com/channel/UCOo3xgvuyt8p_u6HqysDATw/featured?view_as=subscriber Spotify: https://open.spotify.com/show/1kJ6KnJsQFsN4z86N6UjZo?si=6s15B9YuQPGksRzwZyVKLA Pandora https://pandora.app.link/WOmEP5Rf1Cb iHeart Radio: https://www.iheart.com/podcast/256-roll-the-hard-20-podcast-31128285/ Amazon Podcasts: https://www.amazon.com/ROLL-THE-HARD-20-PODCAST/dp/B08K585JWV/ref=sr_1_1?dchild=1&keywords=Roll+the+hard+20+podcast&qid=1618152633&s=audible&sr=1-1 We’re on Audible! https://www.audible.com/pd?asin=B08K55QSGF&source_code=ASSORAP0511160006&share_location=podcast_show_detail Also on Podbean https://www.podbean.com/podcast-detail/vkker-a5316/ROLL-THE-HARD-20-PODCAST/page/6 Contact your Trusted D.M. Brian! Visit the website at: https://www.rollthehard20podcast.com/ Email us at: rollthehard20podcast@gmail.com Want to represent the podcast? Check out our awesome shirts! https://www.amazon.com/ROLL-THE-HARD-20-PODCAST/dp/B07HMMRMMN?keywords=roll+the+hard+20+podcast&qid=1537974976&sr=8-1-fkmrnull&ref=mp_s_a_1_fkmrnull_1 \"Darkling\", \"Laser Groove\" Kevin MacLeod ( incompetech.com ) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/5acd2c8bf407b409c6386368/1798410412102-7USSEYQPN1FENC4UA9VM/TheHardTwenty-DeltaGreen-Greens.jpg?format=1500w",
+      "enclosure_url": "https://static1.squarespace.com/static/5acd2c8bf407b409c6386368/t/6b31907bb4cf66604f905b84/1798410398376/se+ep+4+-+12%3A27%3A26%2C+5.10%E2%80%AFPM.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "101588244",
+      "itunes_duration": "53:11",
+      "speakers": [],
+      "topics": [
+        "delta",
+        "green",
+        "sundered",
+        "epoch"
+      ]
+    },
     {
       "key": "3d0ce7518c666fa2ef1e4a81a116fc99dc0a0307",
       "title": "DELTA GREEN: SUNDERED EPOCH: EP 3",
@@ -5685,24 +5704,6 @@
         "time",
         "mind"
       ]
-    },
-    {
-      "key": "5f074459f359f57e4ee1faf37193d1df8971f8a4",
-      "title": "RIDERS ON THE STORM EP 38 (PT 2): SORRY TO INTERRUPT YOU",
-      "published_at": "2019-04-20T00:56:05+00:00",
-      "link": "https://www.rollthehard20podcast.com/podcast-episode/2019/4/19/riders-on-the-storm-ep-38-pt-2-sorry-to-interrupt-you",
-      "description": "Get in touch with the show! Visit the website at https://www.rollthehard20podcast.com/ Email us at Rollthehard20podcast@gmail.com Follow oursocial media footprints at https://m.facebook.com/groups/202767550592121 https://Twitter.com/RollTheHard20P1 And on Instagram @ Roll The Hard 20 Want to represent the podcast? Check out our awesome shirts at https://www.amazon.com/ROLL-THE-HARD-20-PODCAST/dp/B07HMMRMMN?keywords=roll+the+hard+20+podcast&qid=1537974976&sr=8-1-fkmrnull&ref=mp_s_a_1_fkmrnull_1 ROLL THE HARD 20 PODCAST https://play.google.com/music/listen?u=0#/ps/I6hmrdymr2wovuwdhe6oxwcll2a roll-the-hard-20-podcast https://podcasters.spotify.com/podcast/1kJ6KnJsQFsN4z86N6UjZo",
-      "image_url": "https://images.squarespace-cdn.com/content/v1/5acd2c8bf407b409c6386368/1561909060021-5URR4M7DB55DZ3GPEXL1/fav1.png?format=1500w",
-      "enclosure_url": "https://static1.squarespace.com/static/5acd2c8bf407b409c6386368/t/5cba6c5853450ac59299f2b5/1555721599754/Riders+on+the+Storm+EP+38+PT+2.mp3",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "95480604",
-      "itunes_duration": "1:06:18",
-      "speakers": [],
-      "topics": [
-        "rider",
-        "storm",
-        "interrupt"
-      ]
     }
   ]
 }
@@ -5711,6 +5712,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-27 — DELTA GREEN: SUNDERED EPOCH: EP 4
 - 2026-12-19 — DELTA GREEN: SUNDERED EPOCH: EP 3 — speakers: Nasa’s Deep Space Program
 - 2026-12-13 — DELTA GREEN: SUNDERED EPOCH: EP 2
 - 2026-12-05 — DELTA GREEN: SUNDERED EPOCH: EP 1
@@ -6010,4 +6012,3 @@
 - 2019-05-12 — THE CARRION CROWN EP 0: LAIR OF THE BEAST (PT 1)
 - 2019-05-04 — RIDERS ON THE STORM EP 40: HANGIN' BRAIN
 - 2019-04-27 — RIDERS ON THE STORM EP 39: TIME OUT OF MIND
-- 2019-04-20 — RIDERS ON THE STORM EP 38 (PT 2): SORRY TO INTERRUPT YOU

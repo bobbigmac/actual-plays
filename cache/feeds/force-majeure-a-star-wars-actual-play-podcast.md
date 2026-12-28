@@ -2,10 +2,10 @@
 
 - slug: `force-majeure-a-star-wars-actual-play-podcast`
 - source: `https://feeds.libsyn.com/110142/rss`
-- fetched_at: `2026-12-22T19:26:11+00:00`
-- checked_at: `2026-12-22T19:26:11+00:00`
-- etag: `"df39f6ff8881df9194ba16eb848647ad"`
-- last_modified: `Tue, 22 Dec 2026 14:56:31 GMT`
+- fetched_at: `2026-12-28T01:17:38+00:00`
+- checked_at: `2026-12-28T01:17:38+00:00`
+- etag: `"eeff27847e6d0a1b01a4316e505a89a7"`
+- last_modified: `Mon, 28 Dec 2026 00:34:53 GMT`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "http://forcemajeurepod.libsyn.com/website",
   "description": "A long time ago, in a galaxy far, far away, there were still stories waiting to be told... Force Majeure is an actual play Star Wars podcast, using FFG's Force and Destiny game system. We follow two groups of emergent Force sensitives, trying to survive the worse the Outer RIm and the Empire can throw at them. Find us online! linktr.ee/albertthellama",
   "image_url": "https://static.libsyn.com/p/assets/5/3/0/e/530eb7d3ea339571/Libsyn-Rebels-11032019.jpg",
-  "fetched_at": "2026-12-22T19:26:11+00:00",
+  "fetched_at": "2026-12-28T01:17:38+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -26,6 +26,27 @@
     "actual-play"
   ],
   "episodes": [
+    {
+      "key": "7ea9fde3899450c70c7f01964047e1711dc0c950",
+      "title": "A Shot At Redemption E24 - \"A lack of fear is just a failure to understand the situation\"",
+      "published_at": "2026-12-28T00:30:00+00:00",
+      "link": "https://forcemajeurepod.libsyn.com/a-shot-at-redemption-e24-a-lack-of-fear-is-just-a-failure-to-understand-the-situation",
+      "description": "As Tryk continues her labours alone, her friends set their priorities and continue their plans to get her back from her powerful and sinister owner... Cast! Adam Beltaine is your GM, and can be found on Bluesky as @maddambeltaine.bsky.social Lou plays Tryk C Rangavoon, and can be found on Bluesky at @magpiehound.bsky.social Mikey plays Jax Vorn, and can be found on Bluesky at @weaselpunk.bsky.social Tom plays Kip Kazian and can be found on Bluesky at @tcpatrick.bsky.social as well as GMing the wonderful Dice Company podcast Geoff plays Kalro Vatts, and sensibly has no social media presence Follow us on social media! All our links can now be found here: linktr.ee/albertthellama Support Albert the Llama Enterprises! If you like what we do and have some spare money, we have both a Patreon and a Ko-Fi account. We are extremely grateful for your support. https://www.patreon.com/forcemajeurepod ko-fi.com/forcemajeurepod Intro and Supplemental Music: Composed by Sly Fox Audio - check out more of her stuff on soundcloud.com/slyfoxaudio Additional Music: \"Infiltration (Music Only Patreon Exclusive Version)\" \"Infiltration (No Drips Ambient Only Patreon Exclusive Version)\" by Tabletop Audio ( www.tabletopaudio.com) \"Whiskey on the Mississippi\" \"Dirt Rhodes\" \"Southern Gothic\" all by Kevin MacLeod ( www.incompetech.com ) \"Mysterious String Quintet\" by Silverman Sound ( www.silvermansound.com ) \"Broken Inside (No Choir version)\" by Fesliyan Studios ( www.fesliyanstudios.com ) \"Big Man\" by Ketsa (courtesy of Free Music Archive https://freemusicarchive.org/music/Ketsa/ ) All used with gratitude under the Creative Commons licence",
+      "image_url": null,
+      "enclosure_url": "https://traffic.libsyn.com/secure/forcemajeurepod/Redemption_E24.mp3?dest-id=604132",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "34170206",
+      "itunes_duration": "45:08",
+      "speakers": [],
+      "topics": [
+        "shot",
+        "redemption",
+        "lack",
+        "fear",
+        "failure",
+        "situation"
+      ]
+    },
     {
       "key": "8d7e25646e5165e4678412bbad4ff9fa3cdb3665",
       "title": "A Shot At Redemption E23 - Welcome To Valkarin Ro",
@@ -4736,6 +4757,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-28 — A Shot At Redemption E24 - "A lack of fear is just a failure to understand the situation"
 - 2026-12-14 — A Shot At Redemption E23 - Welcome To Valkarin Ro — speakers: Valkarin Ro
 - 2026-11-30 — A Shot At Redemption E22 - Three Months Later
 - 2026-11-16 — A Shot At Redemption E21 - Ashes
