@@ -2,9 +2,9 @@
 
 - slug: `roll-britannia-a-british-dungeons-dragons-5e-podcast`
 - source: `https://feeds.acast.com/public/shows/68b7ebdab4b4b9b3d2c1a6d9`
-- fetched_at: `2026-12-23T10:20:55+00:00`
-- checked_at: `2026-12-23T10:20:55+00:00`
-- etag: `"djEuMi4wOjE3OTgwMTI4Mzk1Mzg="`
+- fetched_at: `2026-12-30T17:06:34+00:00`
+- checked_at: `2026-12-30T17:06:34+00:00`
+- etag: `"djEuMi4wOjE3OTg2MTc2Mzk4MTM="`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://www.rollbritannia.co.uk/",
   "description": "A British DnD 5e comedy podcast from 6 Brits, with little to no experience in dungeons or dragons. Join James (the DM), Tom (Keth Frostiron), Chip (Jeff Silverbow), Paul (Malrus Tosscoble), and Alex (Derek Normalbeard) on their pirate adventure, as...",
   "image_url": "https://assets.pippa.io/shows/68b7ebdab4b4b9b3d2c1a6d9/1759143365291-108eb10a-a959-46b8-804d-998001513db8.jpeg",
-  "fetched_at": "2026-12-23T10:20:55+00:00",
+  "fetched_at": "2026-12-30T17:06:34+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -26,6 +26,25 @@
     "ttrpg/dnd"
   ],
   "episodes": [
+    {
+      "key": "880effdac84ea43af66a34307169ab3fe12c6087",
+      "title": "Ep. 363: Lastlight in Time - Ho Ho Holy Shit | #DND",
+      "published_at": "2026-12-30T08:00:00+00:00",
+      "link": "https://www.rollbritannia.co.uk/",
+      "description": "In this Dungeons and Dragons adventure, the frozen heart of Hollyhock finally gives way to something stranger than any curse. Carried deep beneath the mountains, the party finds a hidden order, a broken relic, and a ritual tied to a darkness that seems to reach far beyond the forest. But as the Dice fall and the cavern erupts into fire, the true purpose of their journey begins to reveal itself. In true fashion, catastrophe gives way to something unexpectedly tender. The cold recedes, an old promise surfaces, and one companion is forced to confront a history measured not in years, but in ages. What first appeared to be a simple battle against winter becomes something far older, a passing of responsibility, a final journey, and the quiet beginning of a tradition that may outlive everyone involved. When the last flames die down, the party is left standing in the silence with questions, and a hat that carries far more weight than it should. Somewhere beyond the cavern, Last Light endures but for Milo, the end of one story may have just become the beginning of another. Who was Chris before the party ever met him? Why has Milo been chosen to carry on what came before? And how long has this moment been waiting to happen? There's only one way to find out, Grab your Dnd Dice, join Paul ( ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Milo⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ ), ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ Chip ( ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Jeff ), Sophie ( River ) led by James ( The Dungeon Master ) and Roll Britannia. LIVE Events https://www.rollbritannia.co.uk/live | Patreon ⁠⁠⁠⁠⁠⁠⁠⁠⁠http://www.patreon.com/rollbritannia⁠⁠⁠⁠⁠⁠⁠⁠⁠ | Feedspot https://podcast.feedspot.com/dnd_podcasts/ | Sound & music by Syrinscape: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://syrinscape.com/attributions/?id=142440 ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ | Roll Britannia is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast ©Wizards of the Coast LLC. Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/68b7ebdab4b4b9b3d2c1a6d9/1796674904207-7cf83925-d4dc-4245-b36f-e70bb63b4cde.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/open/s/68b7ebdab4b4b9b3d2c1a6d9/e/6b14b4ec8bb2c8f3b084d7ad/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "72713318",
+      "itunes_duration": "50:04",
+      "speakers": [],
+      "topics": [
+        "lastlight",
+        "time",
+        "holy",
+        "shit"
+      ]
+    },
     {
       "key": "c2b018395272812f147c2063e11b23c4eddf7027",
       "title": "Ep. 362: Lastlight in Time - Wolves with Thumbs | #DND",
@@ -8406,6 +8425,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-30 — Ep. 363: Lastlight in Time - Ho Ho Holy Shit | #DND
 - 2026-12-23 — Ep. 362: Lastlight in Time - Wolves with Thumbs | #DND
 - 2026-12-16 — Ep. 361: Lastlight in Time - Please Mind The Timeline | #DND
 - 2026-12-09 — Ep. 360: Jammed - The Ratings Have Never Been Higher | #DND
