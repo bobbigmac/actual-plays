@@ -2,10 +2,10 @@
 
 - slug: `nerd-poker`
 - source: `http://brianposehnsnerdpoker.libsyn.com/rss`
-- fetched_at: `2026-12-24T10:35:55+00:00`
-- checked_at: `2026-12-24T10:35:55+00:00`
-- etag: `"2a92cb2cb32cc1f1d92728d588b3decf"`
-- last_modified: `Thu, 24 Dec 2026 05:16:05 GMT`
+- fetched_at: `2027-01-01T07:09:02+00:00`
+- checked_at: `2027-01-01T07:09:02+00:00`
+- etag: `"b108d56d87f34b8c202119905e2c3998"`
+- last_modified: `Fri, 01 Jan 2027 04:30:16 GMT`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "http://www.nerdpokerpod.com",
   "description": "Each week, under dark of night, in a dining room in Encino, a group of warriors led by Brian Posehn plays Dungeons & Dragons and you're invited to attend!",
   "image_url": "https://static.libsyn.com/p/assets/c/f/1/3/cf137200d33ffa65d959afa2a1bf1c87/NerdPokerLogo1-20241126-9cdxr13i44.png",
-  "fetched_at": "2026-12-24T10:35:55+00:00",
+  "fetched_at": "2027-01-01T07:09:02+00:00",
   "owners": [
     "Brian Posehn"
   ],
@@ -28,6 +28,26 @@
     "actual-play"
   ],
   "episodes": [
+    {
+      "key": "df5d0e67b0a897b26b869a9049a4921c6e0b13db",
+      "title": "The Cavern Campaign - Episode 20",
+      "published_at": "2027-01-01T04:28:00+00:00",
+      "link": "https://brianposehnsnerdpoker.libsyn.com/the-cavern-campaign-episode-20",
+      "description": "We are excited to invite John Ross Bowie into an installment of our main campaign, where we actually get through an entire puzzle?! Happy new year! For 3 bonus episodes a month and more, subscribe to our Patreon at patreon.com/nerdpoker. For merch, social media, and more, be sure to head to nerdpokerpod.com",
+      "image_url": null,
+      "enclosure_url": "https://traffic.libsyn.com/secure/brianposehnsnerdpoker/NERD-S8-020-20261222-Bowie-SKv01.mp3?dest-id=510364",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "172918208",
+      "itunes_duration": "01:12:03",
+      "speakers": [
+        "John Ross Bowie",
+        "Brian Posehn"
+      ],
+      "topics": [
+        "cavern",
+        "campaign"
+      ]
+    },
     {
       "key": "950842ab7dc871854657de1fa74a8ef3e3880aae",
       "title": "The Cavern Campaign - Episode 19",
@@ -9490,6 +9510,7 @@
 
 ## Episodes (newest first)
 
+- 2027-01-01 — The Cavern Campaign - Episode 20 — speakers: John Ross Bowie, Brian Posehn
 - 2026-12-24 — The Cavern Campaign - Episode 19 — speakers: Brian Posehn
 - 2026-12-15 — The Cavern Campaign - Episode 18 — speakers: Brian Posehn
 - 2026-12-10 — The Cavern Campaign - Episode 17 — speakers: Brian Posehn

@@ -2,10 +2,10 @@
 
 - slug: `the-glass-cannon-podcast`
 - source: `https://feeds.megaphone.fm/QCD8414694967`
-- fetched_at: `2026-12-30T06:44:35+00:00`
-- checked_at: `2026-12-30T06:44:35+00:00`
-- etag: `"5c56ad0781df44c146a7cd6242e38e07"`
-- last_modified: `Wed, 30 Dec 2026 05:15:32 GMT`
+- fetched_at: `2027-01-01T07:09:02+00:00`
+- checked_at: `2027-01-01T07:09:02+00:00`
+- etag: `"2fdd13db8d3cc4b76c9b9064e3d9a7d1"`
+- last_modified: `Fri, 01 Jan 2027 05:00:47 GMT`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://the-glass-cannon-podcast.simplecast.com",
   "description": "Welcome to the Glass Cannon Podcast! In the spirit of old-school D&D, a collection of comedians, actors and super-nerds come together to create what is widely considered to be the gold standard of actual play podcasts. Interweaving immersive storytelling with irreverent, improvised humor, the Glass Cannon Podcast delivers, like no other, the experience of what it's really like to sit around a table rolling dice and busting chops with your best buds. Here you will find our original 326 plus episode complete campaign of the Pathfinder 1E Giantslayer Adventure Path, our brand new and highly anticipated Shadowdark campaign, our complete Pathfinder 2E Gatewalkers campaign, our Call of Cthulhu 7E Masks of Nyarlathotep series Time For Chaos currently in its third season, our 2025 Glass Cannon Live! tour featuring the Pathfinder 2E homebrew Ascension campaign, our ongoing Glass Cannon Live! tour of the Pathfinder 1E Strange Aeons Adventure Path converted halfway through to Pathfinder 2E and so much more!",
   "image_url": "https://image.simplecastcdn.com/images/8205897d-9648-4dfc-b506-ebc10f4e89c8/46109deb-f36d-4541-b12d-b5599c7ce340/3000x3000/gcp_sotb_podcast_platforms_graphic.jpg?aid=rss_feed",
-  "fetched_at": "2026-12-30T06:44:35+00:00",
+  "fetched_at": "2027-01-01T07:09:02+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -26,6 +26,27 @@
     "actual-play"
   ],
   "episodes": [
+    {
+      "key": "445cbafccd536705514c33a5acbd5c6ecf1498aa",
+      "title": "Seen and Not Heard | Call of Cthulhu Live! | Philadelphia Night Two 2026 | Modern Call of Cthulhu",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/seen-and-not-heard-call-of-cthulhu-live-philadelphia-night-two-2026-modern-call-of-cthulhu-WcslhfzB",
+      "description": "A group of strangers brought together by a clandestine organization known as Quiet Horizon investigates a 19th-century schoolhouse in search of the components needed to perform a mysterious ritual. Cast: Paula Deming, Rob Kerkovich, Skid Maher, Joe O'Brien, and Troy Lavallee Watch the video here: https://youtu.be/v8CWr3Dfy3o Access ad-free episodes, exclusive podcasts, and more at ⁠⁠⁠⁠jointhenaish.com⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "image_url": "https://image.simplecastcdn.com/images/8205897d-9648-4dfc-b506-ebc10f4e89c8/a23391c4-3764-4953-b49f-2337a9f1671f/3000x3000/callofcthulhulivepodcastphiladelphianighttwo.jpg?aid=rss_feed",
+      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/19e7221d-eca3-4e54-b5d6-9b3917b0b12d/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=19e7221d-eca3-4e54-b5d6-9b3917b0b12d&feed=UTUNOAis",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "158778318",
+      "itunes_duration": "02:45:21",
+      "speakers": [
+        "Quiet Horizon"
+      ],
+      "topics": [
+        "cthulhu",
+        "philadelphia",
+        "night",
+        "modern"
+      ]
+    },
     {
       "key": "274d6fdc61155525221057fd3b7a0e557c5f12bd",
       "title": "Ignes Fatui | Get in the Trunk Twilight Specter E9 | Delta Green",
@@ -21712,28 +21733,6 @@
         "giantslayer",
         "pathfinder"
       ]
-    },
-    {
-      "key": "a62fb805119a70379fc90e6b7601ee44765b3aa4",
-      "title": "Trilling Them Softly | The Glass Cannon Podcast Giantslayer E180 | Pathfinder 1E",
-      "published_at": "2018-11-06T05:00:00+00:00",
-      "link": "https://the-glass-cannon-podcast.simplecast.com/episodes/trilling-them-softly-the-glass-cannon-podcast-giantslayer-e180-pathfinder-1e-mDo13NEe",
-      "description": "With another room cleared, the party stumbles upon a collapsed wall opening to a series of tunnels within the tomb. For more podcasts and livestreams, visit glasscannonnetwork.com . To become an official member of the Naish, subscribe today at http://www.jointhenaish.com . Want to be a part of Glass Cannon Nation? Follow us at twitter.com/glasscannonpod instagram.com/theglasscannon facebook.com/glasscannonnetwork tiktok.com/@glasscannonnetwork Get the best apparel and gaming accessories in the biz at https://glasscannonnetwork.com/store If you enjoyed this, we have several other series featuring Call of Cthulhu - Time For Chaos Delta Green - Get in the Trunk Pathfinder 2E - Glass Cannon Live! Strange Aeons Pathfinder 1E - Legacy of the Ancients Traveller - Voyagers of the Jump and so much more! Join us every Thursday night for Campaign Two of The Glass Cannon Podcast – a playthrough of the Pathfinder 2E Gatewalkers Adventure Path! Videos premiere on YouTube Thursday nights at 8PM ET with a companion podcast available at midnight. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "image_url": null,
-      "enclosure_url": "https://mgln.ai/e/495/mgln.ai/e/433/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/realm.simplecastaudio.com/d8213321-1501-4d6e-ae03-71d634765f3e/episodes/62d9a781-04be-4f74-98c0-7ebac4250ca4/audio/128/default.mp3?aid=rss_feed&awCollectionId=d8213321-1501-4d6e-ae03-71d634765f3e&awEpisodeId=62d9a781-04be-4f74-98c0-7ebac4250ca4&feed=UTUNOAis",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "65910804",
-      "itunes_duration": "01:08:04",
-      "speakers": [
-        "room cleared"
-      ],
-      "topics": [
-        "glass",
-        "cannon",
-        "podcast",
-        "giantslayer",
-        "pathfinder"
-      ]
     }
   ]
 }
@@ -21742,6 +21741,7 @@
 
 ## Episodes (newest first)
 
+- 2027-01-01 — Seen and Not Heard | Call of Cthulhu Live! | Philadelphia Night Two 2026 | Modern Call of Cthulhu — speakers: Quiet Horizon
 - 2026-12-30 — Ignes Fatui | Get in the Trunk Twilight Specter E9 | Delta Green — speakers: Ignes Fatui
 - 2026-12-30 — The Past Is Not Forgotten | Get in the Trunk Twilight Specter E8 | Delta Green — speakers: Trunk Twilight Specter
 - 2026-12-30 — The Green Box | Get in the Trunk Twilight Specter E7 | Delta Green — speakers: Trunk Twilight Specter, Delta Green Elise, Delta Green
@@ -22741,4 +22741,3 @@
 - 2018-11-27 — Romancing the Bones | The Glass Cannon Podcast Giantslayer E183 | Pathfinder 1E
 - 2018-11-20 — Trilling Them Softly Part 3 – License to Trill | The Glass Cannon Podcast Giantslayer E182 | Pathfinder 1E
 - 2018-11-13 — Trilling Them Softly Part 2 – A View to a Trill | The Glass Cannon Podcast Giantslayer E181 | Pathfinder 1E
-- 2018-11-06 — Trilling Them Softly | The Glass Cannon Podcast Giantslayer E180 | Pathfinder 1E — speakers: room cleared
