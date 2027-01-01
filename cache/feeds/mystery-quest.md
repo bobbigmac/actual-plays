@@ -2,9 +2,9 @@
 
 - slug: `mystery-quest`
 - source: `https://feeds.megaphone.fm/NSR3713660967`
-- fetched_at: `2026-12-25T18:47:39+00:00`
-- checked_at: `2026-12-25T18:47:39+00:00`
-- last_modified: `Fri, 25 Dec 2026 17:07:57 GMT`
+- fetched_at: `2027-01-01T17:33:36+00:00`
+- checked_at: `2027-01-01T17:33:36+00:00`
+- last_modified: `Fri, 01 Jan 2027 17:07:23 GMT`
 - max_episodes_per_feed: `1000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://feeds.megaphone.fm/NSR3713660967",
   "description": "Welcome to Mystery Quest! A roleplaying podcast where we play a variety of one-shot roleplaying games with a rolling cast of special guests.",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/591c75f0-15ce-11ee-aa07-eba063920870/image/MQ_Hero_art.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-12-25T18:47:39+00:00",
+  "fetched_at": "2027-01-01T17:33:36+00:00",
   "owners": [
     "Tom Bates"
   ],
@@ -26,6 +26,26 @@
     "games"
   ],
   "episodes": [
+    {
+      "key": "d14fcab25c2d3d3185f0df915c79fc05f6e166a3",
+      "title": "Troika | In the Face of Embarrassment #1",
+      "published_at": "2027-01-01T17:00:00+00:00",
+      "link": null,
+      "description": "Welcome to Troika, a system where worlds collide and almost anything you can imagine is possible! Attendees gather from across the spheres for Freed the Dragon's grand birthday celebrations at the rainbow castle in the heart of Ostemalm's bustling metropolis, but what gift is fit for a dragon who has it all? Join: https://www.youtube.com/channel/UCd5_xAWJ4yX6NZ5cZaccqPw/join Community Discord: https://discord.gg/z2NW53APFa Merch: https://mystery-quest-shop.fourthwall.com/en-gbp Check out Troika here: https://www.melsonia.com/products/troika Scenario: https://www.drivethrurpg.com/en/product/324964/in-the-face-of-embarrassment-for-troika Podcast: https://www.pickaxe.uk/mystery-quest Patreon link: https://www.patreon.com/MysteryQuest Follow the Cast: Tom: https://www.youtube.com/angorytom Lydia: https://twitch.tv/squidgame Ravs: @Ravs_ Harry: https://www.twitch.tv/hrry Editing & Sound Design: Oscar Henderson Thumbnail Art: Jack Bailey Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": null,
+      "enclosure_url": "https://www.podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/LRepwp5qpb5gFHpx2dD7/traffic.megaphone.fm/NSR2804330237.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "5042",
+      "speakers": [
+        "Tom Bates"
+      ],
+      "topics": [
+        "troika",
+        "face",
+        "embarrassment"
+      ]
+    },
     {
       "key": "8d6f0559eb8c7c68beda81b962b17f5d7994738c",
       "title": "Mystery Quest Awards 2026",
@@ -3660,6 +3680,7 @@
 
 ## Episodes (newest first)
 
+- 2027-01-01 — Troika | In the Face of Embarrassment #1 — speakers: Tom Bates
 - 2026-12-25 — Mystery Quest Awards 2026 — speakers: Mystery Quest Awards, Mystery Quest, Tom Bates
 - 2026-12-18 — DREAD : Jingle Royale — speakers: Fly Gary, Tom Bates
 - 2026-12-11 — Call of Cthulhu | Eyes of Oblivion #4 — speakers: Tom Bates
