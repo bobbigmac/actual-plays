@@ -245,13 +245,13 @@
       "consecutive_failures": 0
     },
     "dungeons-and-daddies": {
-      "last_checked_at": "2027-01-02T06:40:17+00:00",
-      "last_checked_unix": 1798872019,
+      "last_checked_at": "2027-01-02T16:23:29+00:00",
+      "last_checked_unix": 1798907012,
       "etag": "\"djEuMi4wOjE3OTczNTQwMzk2NzI=\""
     },
     "worlds-beyond-number": {
-      "last_checked_at": "2027-01-02T06:40:17+00:00",
-      "last_checked_unix": 1798872019,
+      "last_checked_at": "2027-01-02T16:23:29+00:00",
+      "last_checked_unix": 1798907012,
       "etag": "\"d2757b52973f0b03f44493f20eb4e18d\"",
       "last_modified": "Tue, 22 Dec 2026 16:52:24 GMT"
     },
@@ -308,8 +308,8 @@
       "last_modified": "Mon, 28 Dec 2026 00:34:53 GMT"
     },
     "friends-at-the-table": {
-      "last_checked_at": "2027-01-02T06:40:17+00:00",
-      "last_checked_unix": 1798872020,
+      "last_checked_at": "2027-01-02T16:23:29+00:00",
+      "last_checked_unix": 1798907012,
       "etag": "\"f2d426a03af6f5f8741a40d14f4bafc3\"",
       "last_modified": "Thu, 24 Dec 2026 07:02:31 GMT"
     },
@@ -409,8 +409,8 @@
       "last_modified": "Sat, 06 Dec 2025 17:09:19 GMT"
     },
     "legendlark": {
-      "last_checked_at": "2027-01-02T06:40:17+00:00",
-      "last_checked_unix": 1798872020,
+      "last_checked_at": "2027-01-02T16:23:29+00:00",
+      "last_checked_unix": 1798907013,
       "etag": "W/\"12341e-nT0zTWrDKxOBU5onRLN1jasZ+UQ\"",
       "consecutive_failures": 0,
       "last_modified": "Thu, 24 Dec 2026 22:05:59 GMT"
@@ -422,8 +422,8 @@
       "last_modified": "Fri, 01 Jan 2027 04:30:16 GMT"
     },
     "not-another-d-d-podcast": {
-      "last_checked_at": "2027-01-02T06:40:17+00:00",
-      "last_checked_unix": 1798872020,
+      "last_checked_at": "2027-01-02T16:23:29+00:00",
+      "last_checked_unix": 1798907012,
       "last_modified": "Fri, 18 Dec 2026 01:14:53 GMT",
       "consecutive_failures": 0
     },
@@ -486,8 +486,8 @@
       "consecutive_failures": 0
     },
     "role-radio-a-5e-actual-play-dungeons-dragons-podcast": {
-      "last_checked_at": "2027-01-02T06:40:17+00:00",
-      "last_checked_unix": 1798872020
+      "last_checked_at": "2027-01-02T16:23:29+00:00",
+      "last_checked_unix": 1798907012
     },
     "roll-britannia-a-british-dungeons-dragons-5e-podcast": {
       "last_checked_at": "2026-12-30T17:06:34+00:00",
@@ -565,8 +565,8 @@
       "last_modified": "Mon, 11 May 2026 10:05:55 GMT"
     },
     "tales-from-the-stinky-dragon": {
-      "last_checked_at": "2027-01-02T06:40:17+00:00",
-      "last_checked_unix": 1798872020,
+      "last_checked_at": "2027-01-02T16:23:29+00:00",
+      "last_checked_unix": 1798907013,
       "last_modified": "Wed, 23 Dec 2026 08:00:09 GMT"
     },
     "taking-initiative": {
@@ -576,8 +576,8 @@
       "last_modified": "Fri, 29 May 2026 14:51:13 GMT"
     },
     "the-adventure-zone": {
-      "last_checked_at": "2027-01-02T06:40:17+00:00",
-      "last_checked_unix": 1798872020,
+      "last_checked_at": "2027-01-02T16:23:29+00:00",
+      "last_checked_unix": 1798907013,
       "etag": "\"a143f5755d6e659ae461c828a8c1455a\"",
       "last_modified": "Thu, 10 Dec 2026 12:00:40 GMT"
     },
@@ -606,8 +606,8 @@
       "consecutive_failures": 0
     },
     "the-damage-guild-a-pathfinder-2e-podcast": {
-      "last_checked_at": "2027-01-02T06:40:17+00:00",
-      "last_checked_unix": 1798872021,
+      "last_checked_at": "2027-01-02T16:23:29+00:00",
+      "last_checked_unix": 1798907013,
       "last_modified": "Mon, 21 Dec 2026 05:01:00 GMT",
       "consecutive_failures": 0
     },
@@ -623,8 +623,8 @@
       "etag": "W/\"49394-93rvOhz/mk4TnDZc3ZR9MzxFgjI\""
     },
     "the-glass-cannon-podcast": {
-      "last_checked_at": "2027-01-02T06:40:17+00:00",
-      "last_checked_unix": 1798872020,
+      "last_checked_at": "2027-01-02T16:23:29+00:00",
+      "last_checked_unix": 1798907013,
       "last_modified": "Fri, 01 Jan 2027 05:00:47 GMT",
       "etag": "\"2fdd13db8d3cc4b76c9b9064e3d9a7d1\""
     },
@@ -660,8 +660,8 @@
       "last_modified": "Fri, 01 Jan 2027 17:07:23 GMT"
     },
     "natural-six": {
-      "last_checked_at": "2027-01-02T06:40:17+00:00",
-      "last_checked_unix": 1798872020,
+      "last_checked_at": "2027-01-02T16:23:29+00:00",
+      "last_checked_unix": 1798907013,
       "etag": "\"djEuMi4wOjE3OTc5Njk2MzkyOTM=\""
     },
     "the-apocalypse-players": {
@@ -728,8 +728,8 @@
       "last_modified": "Thu, 29 Oct 2026 17:39:44 GMT"
     },
     "who-lives-who-dice": {
-      "last_checked_at": "2027-01-02T06:40:17+00:00",
-      "last_checked_unix": 1798872021,
+      "last_checked_at": "2027-01-02T16:23:29+00:00",
+      "last_checked_unix": 1798907013,
       "etag": "\"38cf2556dc0e6bb49281209eb5974297\"",
       "last_modified": "Sun, 03 May 2026 08:52:08 GMT",
       "consecutive_failures": 0
@@ -741,5 +741,5 @@
       "etag": "W/\"b031b-LD7/U/lZqze7YJg7MAgKzhv4Rjg\""
     }
   },
-  "updated_at": "2027-01-02T06:40:17+00:00"
+  "updated_at": "2027-01-02T16:23:29+00:00"
 }
